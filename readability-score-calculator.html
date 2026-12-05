@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readability Score Calculator – Flesch, Fog, SMOG | WordCounterPro</title>
+<meta name="description" content="Free readability score calculator. Check Flesch Reading Ease, Flesch–Kincaid grade, Gunning Fog, SMOG, ARI and Coleman–Liau on your own text as you type.">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Readability Score Calculator – Flesch, Fog and SMOG">
+<meta property="og:description" content="Paste your text to see six readability formulas at once, with a plain-language verdict for each score and advice on what to change.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Readability Score Calculator – WordCounterPro">
+<meta name="twitter:description" content="Six readability formulas, one paste: Flesch Reading Ease, Flesch–Kincaid, Gunning Fog, SMOG, ARI and Coleman–Liau.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Readability Score Calculator","url":"https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html","description":"Free browser-based readability checker covering Flesch Reading Ease, Flesch–Kincaid grade, Gunning Fog, SMOG, ARI and Coleman–Liau.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WordCounterPro","url":"https://burrell001-max.github.io/WordCounterPro/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is a good Flesch Reading Ease score?","acceptedAnswer":{"@type":"Answer","text":"For general web content, 60 to 70 is a comfortable target, which corresponds to plain English at about an eighth-grade level. Anything above 70 is easy to read; below 50 starts to feel dense for a general audience."}},{"@type":"Question","name":"Why do the formulas disagree?","acceptedAnswer":{"@type":"Answer","text":"Each formula weighs a different feature. Flesch uses syllables per word, ARI and Coleman–Liau use characters, and Gunning Fog counts words of three syllables or more. A text full of short but unfamiliar words can score well on one formula and badly on another."}},{"@type":"Question","name":"Do readability scores work for other languages?","acceptedAnswer":{"@type":"Answer","text":"Not directly. All six formulas were built and calibrated for English. Syllable counts and word lengths in other languages follow different patterns, so the scores are only a rough signal there."}},{"@type":"Question","name":"Does a low score mean my writing is bad?","acceptedAnswer":{"@type":"Answer","text":"No. Academic papers, legal documents and literary fiction are often deliberately dense. A score tells you who the text is easy for, not whether the ideas are good. Match the score to the audience you are writing for."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://burrell001-max.github.io/WordCounterPro/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://burrell001-max.github.io/WordCounterPro/tools.html"},{"@type":"ListItem","position":3,"name":"Readability Score Calculator","item":"https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</div></nav>
+
+<main class="wrap" id="main">
+  <div class="intro" data-i18n-region="intro">
+    <h1>Readability Score Calculator</h1>
+    <p>Paste a draft to see six readability formulas at once, each with a plain-language verdict. Scores update as you type and nothing leaves your browser.</p>
+  </div>
+<div class="quicktools" role="navigation" aria-label="Main tools" data-i18n-aria-label="quicktools.label">
+  <a class="qt" href="index.html#editor" data-focus-editor><strong data-i18n="tool.counter">Word &amp; character counter</strong><span data-i18n="tool.counter.hint">Live counts, reading time, Flow Score</span></a>
+  <a class="qt" href="keyword-density-analyzer.html"><strong data-i18n="tool.keyword">Keyword density</strong><span data-i18n="tool.keyword.hint">Repeated words and phrases</span></a>
+  <a class="qt" href="readability-score-calculator.html" aria-current="page"><strong data-i18n="tool.readability">Readability score</strong><span data-i18n="tool.readability.hint">Flesch, Fog, SMOG and ARI</span></a>
+  <a class="qt" href="case-converter.html"><strong data-i18n="tool.case">Case &amp; text cleaner</strong><span data-i18n="tool.case.hint">Fix capitals and stray formatting</span></a>
+</div>
+
+  <section class="card tool-card" aria-labelledby="rsc-editor">
+    <div class="tool-body">
+      <h2 id="rsc-editor" class="visually-hidden" data-i18n="rsc.editor">Text to score</h2>
+      <label for="rsc-text" data-i18n="rsc.label">Your text</label>
+      <textarea id="rsc-text" spellcheck="true" placeholder="Paste an article, a lesson, a report or any draft…" data-i18n-placeholder="rsc.placeholder"></textarea>
+      <div class="btnrow">
+        <button type="button" class="primary" id="rsc-clear" data-i18n="ui.clear">Clear</button>
+        <button type="button" id="rsc-copy" data-i18n="rsc.copy">Copy results</button>
+      </div>
+
+      <div class="stat-grid" aria-live="polite">
+        <div class="stat"><b id="rsc-fre" class="num">–</b><span data-i18n="rsc.fre">Flesch Reading Ease</span><i class="chip" id="rsc-v-fre" hidden style="font-style:normal;margin-top:8px">–</i></div>
+        <div class="stat"><b id="rsc-fk" class="num">–</b><span data-i18n="rsc.fk">Flesch–Kincaid grade</span><i class="chip" id="rsc-v-fk" hidden style="font-style:normal;margin-top:8px">–</i></div>
+        <div class="stat"><b id="rsc-fog" class="num">–</b><span data-i18n="rsc.fog">Gunning Fog index</span><i class="chip" id="rsc-v-fog" hidden style="font-style:normal;margin-top:8px">–</i></div>
+        <div class="stat"><b id="rsc-smog" class="num">–</b><span data-i18n="rsc.smog">SMOG grade</span><i class="chip" id="rsc-v-smog" hidden style="font-style:normal;margin-top:8px">–</i></div>
+        <div class="stat"><b id="rsc-ari" class="num">–</b><span data-i18n="rsc.ari">Automated Readability Index</span><i class="chip" id="rsc-v-ari" hidden style="font-style:normal;margin-top:8px">–</i></div>
+        <div class="stat"><b id="rsc-cli" class="num">–</b><span data-i18n="rsc.cli">Coleman–Liau index</span><i class="chip" id="rsc-v-cli" hidden style="font-style:normal;margin-top:8px">–</i></div>
+      </div>
+
+      <p style="margin:16px 0 0"><strong data-i18n="rsc.verdictlabel">Overall verdict</strong> <span id="rsc-chip" class="chip">–</span></p>
+      <p class="visually-hidden" aria-hidden="true">
+        <span id="rsc-l-plain" data-i18n="rsc.plain">Plain English</span>
+        <span id="rsc-l-fair" data-i18n="rsc.fairlyhard">Fairly difficult</span>
+        <span id="rsc-l-hard" data-i18n="rsc.difficult">Difficult</span>
+        <span id="rsc-l-none" data-i18n="rsc.nodata">Add some text</span>
+      </p>
+
+      <div class="stat-grid">
+        <div class="stat"><b id="rsc-words" class="num">0</b><span data-i18n="rsc.words">Words</span></div>
+        <div class="stat"><b id="rsc-sentences" class="num">0</b><span data-i18n="rsc.sentences">Sentences</span></div>
+        <div class="stat"><b id="rsc-syllables" class="num">0</b><span data-i18n="rsc.syllables">Syllables</span></div>
+        <div class="stat"><b id="rsc-wps" class="num">0</b><span data-i18n="rsc.wps">Words per sentence</span></div>
+        <div class="stat"><b id="rsc-spw" class="num">0</b><span data-i18n="rsc.spw">Syllables per word</span></div>
+        <div class="stat"><b id="rsc-complex" class="num">0</b><span data-i18n="rsc.complex">Complex words</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small data-i18n="ui.advertisement">Advertisement</small></div>
+
+  <section class="card prose" data-i18n-region="how" style="margin-top:18px">
+    <h2>How each score is built</h2>
+    <p>Readability formulas are arithmetic, not judgement. Each one divides your text into words and sentences, measures something about those units, and returns a number. Knowing which measurement a formula uses explains why two scores can disagree about the same paragraph.</p>
+    <table>
+      <thead><tr><th>Formula</th><th>What it measures</th><th>How to read the result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch Reading Ease</td><td>Words per sentence and syllables per word</td><td>0–100, higher is easier. 60–70 is plain English.</td></tr>
+        <tr><td>Flesch–Kincaid grade</td><td>The same two measures, rescaled</td><td>A US school grade. 8 means a 13–14 year old can follow it.</td></tr>
+        <tr><td>Gunning Fog</td><td>Words per sentence and words of three or more syllables</td><td>A grade. 12 or below suits a general audience.</td></tr>
+        <tr><td>SMOG</td><td>Polysyllables across sentences</td><td>A grade. Built for health material, and deliberately cautious.</td></tr>
+        <tr><td>Automated Readability Index</td><td>Characters per word and words per sentence</td><td>A grade. Useful when syllable counting is unreliable.</td></tr>
+        <tr><td>Coleman–Liau</td><td>Letters and sentences per 100 words</td><td>A grade. Ignores syllables entirely.</td></tr>
+      </tbody>
+    </table>
+    <h3>Where the numbers come from</h3>
+    <p>Sentences are counted at full stops, question marks and exclamation marks. Words are runs of letters or digits, with internal apostrophes and hyphens kept together. Syllables are estimated with an English rule set: vowel groups are counted, a silent final “e” is dropped, and words ending in a consonant plus “le” keep that last syllable.</p>
+    <h3>Why syllable counts are estimates</h3>
+    <p>English spelling does not record pronunciation. “Thorough” is two syllables, “business” is two, “fire” is often one and sometimes two depending on the speaker. The heuristic gets most common words right and misses some loanwords, names and technical terms. Treat small differences between runs as noise.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="ranges" style="margin-top:18px">
+    <h2>What score should you aim for?</h2>
+    <p>Match the target to the reader, not to a leaderboard. A score that is too high can read as thin; one that is too low loses people at the first paragraph.</p>
+    <table>
+      <thead><tr><th>Audience</th><th>Flesch Reading Ease</th><th>Grade</th></tr></thead>
+      <tbody>
+        <tr><td>Public information, instructions, health leaflets</td><td>70–90</td><td>5–7</td></tr>
+        <tr><td>General web articles and blog posts</td><td>60–70</td><td>7–9</td></tr>
+        <tr><td>Broadsheet news, trade press</td><td>50–60</td><td>9–12</td></tr>
+        <tr><td>Academic and technical writing</td><td>30–50</td><td>12–16</td></tr>
+      </tbody>
+    </table>
+    <h3>What to change when a score is low</h3>
+    <p>Long sentences and long words both push the grade up. Split a sentence at its second idea, not at a random comma. Replace a three-syllable verb with a shorter one where the meaning survives. Remove clauses that repeat what the previous sentence already said. Then re-score: the effect of a single edit is small, so change a paragraph at a time.</p>
+    <p>If the score is high but the piece feels childish, the problem is usually vagueness rather than vocabulary. Specific nouns and concrete examples raise the interest without raising the grade. Our <a href="index.html">word counter</a> measures sentence rhythm alongside reading level, which catches the separate problem of every sentence being the same length.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="faq" style="margin-top:18px">
+    <h2>Frequently asked questions</h2>
+    <h3>What is a good Flesch Reading Ease score?</h3>
+    <p>For general web content, 60 to 70 is a comfortable target, which corresponds to plain English at about an eighth-grade level. Anything above 70 is easy to read; below 50 starts to feel dense for a general audience.</p>
+    <h3>Why do the formulas disagree?</h3>
+    <p>Each formula weighs a different feature. Flesch uses syllables per word, ARI and Coleman–Liau use characters, and Gunning Fog counts words of three syllables or more. A text full of short but unfamiliar words can score well on one formula and badly on another.</p>
+    <h3>Do readability scores work for other languages?</h3>
+    <p>Not directly. All six formulas were built and calibrated for English. Syllable counts and word lengths in other languages follow different patterns, so the scores are only a rough signal there.</p>
+    <h3>Does a low score mean my writing is bad?</h3>
+    <p>No. Academic papers, legal documents and literary fiction are often deliberately dense. A score tells you who the text is easy for, not whether the ideas are good.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="more" style="margin-top:18px">
+    <h2>Related tools</h2>
+    <ul>
+      <li><a href="index.html">Word Counter &amp; Character Counter</a> – live counts, reading time and a Flow Score for sentence variety.</li>
+      <li><a href="syllable-counter.html">Character &amp; Syllable Counter</a> – per-word syllable counts and character totals.</li>
+      <li><a href="keyword-density-analyzer.html">Keyword Density Analyzer</a> – how often each word and phrase appears.</li>
+      <li><a href="blog-flesch-kincaid-readability.html">Understanding Flesch–Kincaid readability</a> – what the grade actually means.</li>
+      <li><a href="tools.html">All tools</a> – the full set in one place.</li>
+    </ul>
+  </section>
+</main>
+
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p data-i18n="footer.tagline">A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh" data-i18n="footer.links">Links</p><span class="fl"><a href="about.html" data-i18n="footer.about">about us</a> | <a href="sitemap.html" data-i18n="footer.sitemap">sitemap</a> | <a href="terms.html" data-i18n="footer.terms">terms of use</a> | <a href="privacy.html" data-i18n="footer.privacy">privacy policy</a> | <a href="contact.html" data-i18n="footer.contact">contact</a> | <a href="contact.html?type=bug" data-i18n="footer.bug">report a bug</a> | <a href="tools.html" data-i18n="footer.tools">more tools</a></span></section>
+</div></footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var text = document.getElementById('rsc-text');
+  var copyButton = document.getElementById('rsc-copy');
+  var lastResult = '';
+
+  function splitSentences(source) {
+    var clean = source.replace(/\s+/g, ' ').trim();
+    if (!clean) return [];
+    var parts = clean.match(/[^.!?]+[.!?]+(?:["'”’)\]]+)?|[^.!?]+$/g) || [];
+    return parts.map(function (part) { return part.trim(); }).filter(Boolean);
+  }
+
+  function wordsOf(source) {
+    return source.match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu) || [];
+  }
+
+  function syllablesIn(word) {
+    var w = word.toLowerCase().replace(/[^a-z]/g, '');
+    if (!w) return 0;
+    if (w.length <= 3) return 1;
+    var groups = w.match(/[aeiouy]+/g);
+    var count = groups ? groups.length : 1;
+    if (/[^aeiouy]e$/.test(w) && !/[^aeiouy]le$/.test(w)) count -= 1;
+    if (/\ble$/.test(w)) count = Math.max(count, 1);
+    if (/(?:[^laeiouy]es|ed)$/.test(w)) count -= 1;
+    return Math.max(1, count);
+  }
+
+  function label(kind) {
+    var ids = { plain: 'rsc-l-plain', fair: 'rsc-l-fair', hard: 'rsc-l-hard', none: 'rsc-l-none' };
+    var node = document.getElementById(ids[kind]);
+    return node ? node.textContent : '';
+  }
+
+  function verdictGrade(grade) {
+    if (grade <= 8) return { kind: 'plain', cls: 'good' };
+    if (grade <= 12) return { kind: 'fair', cls: 'warn' };
+    return { kind: 'hard', cls: 'bad' };
+  }
+
+  function verdictEase(ease) {
+    if (ease >= 60) return { kind: 'plain', cls: 'good' };
+    if (ease >= 35) return { kind: 'fair', cls: 'warn' };
+    return { kind: 'hard', cls: 'bad' };
+  }
+
+  function setChip(id, verdict) {
+    var chip = document.getElementById(id);
+    if (!chip) return;
+    if (!verdict) { chip.hidden = true; return; }
+    chip.hidden = false;
+    chip.className = 'chip ' + verdict.cls;
+    chip.style.fontStyle = 'normal';
+    chip.style.marginTop = '8px';
+    chip.textContent = label(verdict.kind);
+  }
+
+  function round(n, places) {
+    if (!isFinite(n)) return 0;
+    var factor = Math.pow(10, places);
+    return Math.round(n * factor) / factor;
+  }
+
+  function analyse() {
+    var source = text.value || '';
+    var words = wordsOf(source);
+    var sentences = splitSentences(source);
+    var letterCount = (source.match(/[A-Za-z]/g) || []).length;
+    var totalSyllables = 0;
+    var complex = 0;
+
+    words.forEach(function (word) {
+      var count = syllablesIn(word);
+      totalSyllables += count;
+      if (count >= 3) complex += 1;
+    });
+
+    var wordCount = words.length;
+    var sentenceCount = Math.max(1, sentences.length);
+    var wps = wordCount / sentenceCount;
+    var spw = wordCount ? totalSyllables / wordCount : 0;
+    var charsPerWord = wordCount ? (source.replace(/\s/g, '').length / wordCount) : 0;
+
+    var fre = 206.835 - (1.015 * wps) - (84.6 * spw);
+    var fk = (0.39 * wps) + (11.8 * spw) - 15.59;
+    var fog = 0.4 * (wps + (100 * (wordCount ? complex / wordCount : 0)));
+    var smog = 1.0430 * Math.sqrt(Math.max(1, complex) * (30 / sentenceCount)) + 3.1291;
+    var ari = (4.71 * charsPerWord) + (0.5 * wps) - 21.43;
+    var lettersPer100 = wordCount ? (letterCount / wordCount) * 100 : 0;
+    var sentencesPer100 = wordCount ? (sentenceCount / wordCount) * 100 : 0;
+    var cli = (0.0588 * lettersPer100) - (0.296 * sentencesPer100) - 15.8;
+
+    function put(id, value) {
+      document.getElementById(id).textContent = wordCount ? String(round(value, 1)) : '–';
+    }
+    put('rsc-fre', Math.max(0, Math.min(100, fre)));
+    put('rsc-fk', Math.max(0, fk));
+    put('rsc-fog', Math.max(0, fog));
+    put('rsc-smog', Math.max(0, smog));
+    put('rsc-ari', Math.max(0, ari));
+    put('rsc-cli', Math.max(0, cli));
+
+    document.getElementById('rsc-words').textContent = wordCount.toLocaleString();
+    document.getElementById('rsc-sentences').textContent = String(sentences.length);
+    document.getElementById('rsc-syllables').textContent = totalSyllables.toLocaleString();
+    document.getElementById('rsc-wps').textContent = wordCount ? round(wps, 1).toString() : '0';
+    document.getElementById('rsc-spw').textContent = wordCount ? round(spw, 2).toString() : '0';
+    document.getElementById('rsc-complex').textContent = complex.toLocaleString();
+
+    var chip = document.getElementById('rsc-chip');
+    var grade = Math.max(0, fk);
+
+    if (!wordCount) {
+      chip.className = 'chip';
+      chip.textContent = label('none');
+      ['rsc-v-fre', 'rsc-v-fk', 'rsc-v-fog', 'rsc-v-smog', 'rsc-v-ari', 'rsc-v-cli'].forEach(function (id) {
+        var node = document.getElementById(id);
+        if (node) node.hidden = true;
+      });
+      lastResult = '';
+      return;
+    }
+
+    var overall = verdictGrade(grade);
+    chip.className = 'chip ' + overall.cls;
+    chip.textContent = label(overall.kind);
+
+    setChip('rsc-v-fre', verdictEase(fre));
+    setChip('rsc-v-fk', verdictGrade(fk));
+    setChip('rsc-v-fog', verdictGrade(fog));
+    setChip('rsc-v-smog', verdictGrade(smog));
+    setChip('rsc-v-ari', verdictGrade(ari));
+    setChip('rsc-v-cli', verdictGrade(cli));
+
+    lastResult = [
+      'Flesch Reading Ease: ' + round(Math.max(0, Math.min(100, fre)), 1),
+      'Flesch-Kincaid grade: ' + round(Math.max(0, fk), 1),
+      'Gunning Fog: ' + round(Math.max(0, fog), 1),
+      'SMOG: ' + round(Math.max(0, smog), 1),
+      'ARI: ' + round(Math.max(0, ari), 1),
+      'Coleman-Liau: ' + round(Math.max(0, cli), 1),
+      'Words: ' + wordCount,
+      'Sentences: ' + sentences.length,
+      'Syllables: ' + totalSyllables,
+      'Verdict: ' + label(overall.kind)
+    ].join('\n');
+  }
+
+  var timer = null;
+  text.addEventListener('input', function () {
+    clearTimeout(timer);
+    timer = setTimeout(analyse, 160);
+  });
+
+  document.getElementById('rsc-clear').addEventListener('click', function () {
+    text.value = '';
+    analyse();
+    text.focus();
+  });
+
+  copyButton.addEventListener('click', function () {
+    if (!lastResult) return;
+    var label = copyButton.textContent;
+    function done() {
+      copyButton.textContent = '✓';
+      setTimeout(function () { copyButton.textContent = label; }, 1200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(lastResult).then(done, done);
+    } else {
+      var area = document.createElement('textarea');
+      area.value = lastResult;
+      document.body.appendChild(area);
+      area.select();
+      try { document.execCommand('copy'); } catch (e) { /* ignore */ }
+      document.body.removeChild(area);
+      done();
+    }
+  });
+
+  document.addEventListener('wcplang', analyse);
+  analyse();
+})();
+</script>
+</body>
+</html>

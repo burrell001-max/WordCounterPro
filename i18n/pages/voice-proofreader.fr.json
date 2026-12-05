@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Correcteur vocal – Écoutez vos écrits lus à haute voix | Compteur de motsPro",
+  "description": "Écoutez vos écrits lus à haute voix avec la voix intégrée de votre navigateur pour détecter les fautes de frappe, les mots répétés et les formulations maladroites. Vitesse gratuite, privée et réglable.",
+  "ogTitle": "Correcteur vocal – Écoutez votre écriture lue à haute voix",
+  "ogDescription": "Écoutez vos écrits lus à haute voix avec la voix intégrée de votre navigateur pour détecter les fautes de frappe, les mots répétés et les formulations maladroites.",
+  "twitterTitle": "Correcteur vocal – WordCounterPro",
+  "twitterDescription": "Écoutez votre brouillon lu à haute voix pour détecter les fautes de frappe et les formulations maladroites."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Correcteur vocal</h1>\r\n    <p>Écoutez votre texte lu à haute voix pour détecter les phrases maladroites, les mots répétés et les fautes de frappe que vos yeux ignorent. La voix provient de votre propre navigateur.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Comment utiliser le correcteur vocal</h2>\r\n    <p>Votre oreille détecte les problèmes, vos yeux ignorent. Lorsque vous lisez en silence, votre cerveau comble les mots manquants et adoucit les phrases maladroites. Lorsque vous entendez le texte à voix haute, ces problèmes ressortent. Le correcteur vocal lit votre brouillon à haute voix à l’aide de la voix vocale intégrée à votre navigateur.</p>\r\n    <ol>\r\n      <li><strong>Collez ou saisissez votre texte</strong> dans la case ci-dessus.</li>\r\n      <li><strong>Réglez la vitesse</strong> avec le curseur, de 0,5 (lent) à 2 (rapide). La vitesse est appliquée au démarrage de la lecture, alors arrêtez-vous et recommencez pour la modifier.</li>\r\n      <li><strong>Cliquez sur Commencer la lecture à voix haute.</strong> Suivez-nous à l'écran pendant que vous écoutez.</li>\r\n      <li><strong>Mettez en pause ou arrêtez</strong> chaque fois que vous souhaitez réparer quelque chose, puis recommencez après l'édition.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Que faut-il écouter</h2>\r\n    <ul>\r\n      <li><strong>Mots manquants ou répétés.</strong> Les mots doublés comme « le » et les mots supprimés sont faciles à entendre et à manquer sur la page.</li>\r\n      <li><strong>Phrases interminables.</strong> Si vous êtes essoufflé avant la fin de la phrase, elle est probablement trop longue. Divisez-le.</li>\r\n      <li><strong>Rythme maladroit.</strong> Un passage qui semble plat ou saccadé peut nécessiter des phrases de différentes longueurs. Notre guide sur <a href=\"blog-sentence-flow-rhythm.html\">l'utilisation de Flow Score pour corriger l'écriture monotone</a> montre comment.</li>\r\n      <li><strong>Mots et phrases répétés.</strong> Utiliser le même mot trois fois en quelques lignes devient évident lorsqu'il est prononcé.</li>\r\n      <li><strong>Mots tronqués.</strong> Une faute de frappe est souvent mal prononcée, ce qui la rend facile à repérer.</li>\r\n    </ul>\r\n    <h3>Ce que l'écoute ne captera pas</h3>\r\n    <p>Les mots qui se ressemblent, tels que « leur », « là-bas » et « ils sont », sont prononcés de la même manière, vous ne pouvez donc pas entendre la différence. Vérifiez-les à l’œil nu. La voix lit également exactement ce qui est écrit, elle ne vous dira donc pas si votre grammaire ou vos faits sont corrects.</p>\r\n    <h3>Notes sur le navigateur et la confidentialité</h3>\r\n    <p>L'outil utilise la voix vocale intégrée à votre navigateur et à votre appareil, le son et la qualité en dépendent donc. Si rien ne joue, vérifiez votre volume, essayez un autre navigateur ou assurez-vous que votre appareil dispose d'une fonction de synthèse vocale. Certains navigateurs utilisent des voix en ligne, auquel cas le texte peut être traité par le service vocal du fabricant du navigateur. Pour les textes sensibles, utilisez un navigateur ou une voix qui fonctionne hors ligne. Notre <a href=\"privacy.html\">politique de confidentialité</a> contient plus de détails.</p>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Questions fréquemment posées</h2>\r\n    <h3>Le correcteur vocal vérifie-t-il la grammaire ou l’orthographe ?</h3>\r\n    <p>Non, il lit uniquement votre texte à haute voix. Il ne corrige, ne met en évidence ou ne signale rien, alors c’est vous qui écoutez.</p>\r\n    <h3>Puis-je changer la voix ?</h3>\r\n    <p>Pas sur cette page. Il utilise la voix par défaut de votre navigateur. Vous pouvez généralement modifier cela dans les paramètres vocaux de votre appareil ou de votre navigateur.</p>\r\n    <h3>Puis-je modifier la vitesse pendant la lecture ?</h3>\r\n    <p>La vitesse est réglée au début de la lecture. Pour le modifier, cliquez sur Arrêter, ajustez le curseur et recommencez.</p>\r\n    <h3>Pourquoi rien ne joue ?</h3>\r\n    <p>Assurez-vous que la zone de texte n'est pas vide, que votre volume est augmenté et que votre appareil dispose d'une voix de synthèse vocale. Si cela ne fonctionne toujours pas, essayez un autre navigateur.</p>\r\n    <h3>Mon SMS est-il envoyé quelque part ?</h3>\r\n    <p>Cette page n'envoie pas votre texte à nos serveurs. En fonction de votre navigateur et de la voix qu'il utilise, le texte peut être traité par le service vocal du navigateur.</p>\r\n    <h3>Quelle quantité de texte peut-il lire à la fois ?</h3>\r\n    <p>Cela dépend de votre navigateur. Si la lecture s'arrête prématurément sur un long brouillon, essayez de le coller dans des sections plus petites.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Plus d'outils d'écriture</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – comprend la lecture à haute voix, la saisie vocale et le Flow Score.</li>\r\n      <li><a href=\"text-cleaner.html\">Text Cleaner</a> – supprime les espaces supplémentaires et les lignes vides avant de lire.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – modifier la capitalisation.</li>\r\n      <li><a href=\"goal-tracker.html\">Goal Tracker</a> – suivez une cible de nombre de mots.</li>\r\n      <li><a href=\"readability-score-calculator.html\">Calculateur de score de lisibilité</a> – vérifiez la facilité de lecture de votre brouillon.</li>\r\n    </ul>\r\n    <h3>Des guides à lire</h3>\r\n    <ul>\r\n      <li><a href=\"blog-speech-writing-timing.html\">Rédaction de discours : timing et nombre de mots</a></li>\r\n      <li><a href=\"blog-improving-academic-essays.html\">Structuration d'essais académiques et de documents de recherche</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript and a speech synthesis voice": "Nécessite JavaScript et une voix de synthèse vocale",
+  "Free browser-based voice proofreader that reads your writing aloud using the device speech voice.": "Correcteur vocal gratuit basé sur un navigateur qui lit vos écrits à haute voix à l'aide de la voix vocale de l'appareil.",
+  "Voice Proofreader": "Correcteur vocal",
+  "That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.": "Cela dépend de votre navigateur. Si la lecture s'arrête prématurément sur un long brouillon, essayez de le coller dans des sections plus petites.",
+  "How much text can it read at once?": "Quelle quantité de texte peut-il lire à la fois ?",
+  "This page does not send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser's speech service.": "Cette page n'envoie pas votre texte à nos serveurs. En fonction de votre navigateur et de la voix qu'il utilise, le texte peut être traité par le service vocal du navigateur.",
+  "Is my text sent anywhere?": "Mon SMS est-il envoyé quelque part ?",
+  "Make sure the text box is not empty, your volume is up and your device has a text-to-speech voice. If it still does not work, try a different browser.": "Assurez-vous que la zone de texte n'est pas vide, que votre volume est augmenté et que votre appareil dispose d'une voix de synthèse vocale. Si cela ne fonctionne toujours pas, essayez un autre navigateur.",
+  "Why is nothing playing?": "Pourquoi rien ne joue ?",
+  "The speed is set when reading starts. To change it, click Stop, adjust the slider and start again.": "La vitesse est réglée au début de la lecture. Pour le modifier, cliquez sur Arrêter, ajustez le curseur et recommencez.",
+  "Can I change the speed while it is reading?": "Puis-je modifier la vitesse pendant la lecture ?",
+  "Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings.": "Pas sur cette page. Il utilise la voix par défaut de votre navigateur. Vous pouvez généralement modifier cela dans les paramètres vocaux de votre appareil ou de votre navigateur.",
+  "Can I change the voice?": "Puis-je changer la voix ?",
+  "No. It only reads your text aloud. It does not correct, highlight or flag anything, so you do the listening.": "Non, il lit uniquement votre texte à haute voix. Il ne corrige, ne met en évidence ou ne signale rien, c'est donc vous qui faites l'écoute.",
+  "Does the Voice Proofreader check grammar or spelling?": "Le correcteur vocal vérifie-t-il la grammaire ou l’orthographe ?",
+  "All tools": "Tous les outils"
+ }
+}

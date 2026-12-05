@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Convertisseur de casse – Majuscules, Minuscules, Casse de titre | Compteur de motsPro",
+  "description": "Convertissez le texte en MAJUSCULES, minuscules, casse de titre ou casse de phrase en un seul clic. Gratuit, privé et s'exécute dans votre navigateur sans télécharger un mot.",
+  "ogTitle": "Convertisseur de casse – Majuscules, Minuscules, Casse de titre",
+  "ogDescription": "Convertissez le texte en MAJUSCULES, minuscules, casse de titre ou casse de phrase en un seul clic. Gratuit, privé et basé sur un navigateur.",
+  "twitterTitle": "Convertisseur de cas – WordCounterPro",
+  "twitterDescription": "Changez le texte en majuscules, minuscules, casse de titre ou casse de phrase en un seul clic."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Convertisseur de cas</h1>\r\n    <p>Collez votre texte et cliquez sur un bouton pour modifier instantanément sa majuscule. MAJUSCULES, minuscules, casse du titre et casse de la phrase, le tout dans votre navigateur.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Comment utiliser le convertisseur de cas</h2>\r\n    <p>Le convertisseur modifie la majuscule de votre texte en un clic. Utilisez-le pour corriger un paragraphe saisi avec le verrouillage des majuscules activé, formater un titre ou rendre cohérent le texte provenant de différentes sources. La conversion s'effectue dans votre navigateur et le texte que vous saisissez n'est pas envoyé à nos serveurs.</p>\r\n    <ol>\r\n      <li><strong>Ajoutez votre texte.</strong> Tapez ou collez-le dans la case ci-dessus.</li>\r\n      <li><strong>Cliquez sur un bouton de casse.</strong> Choisissez MAJUSCULE, minuscule, casse du titre ou casse de la phrase. Le texte dans la zone est immédiatement remplacé.</li>\r\n      <li><strong>Vérifiez le résultat.</strong> Il n'y a pas de bouton d'annulation, alors conservez une copie de votre texte original si vous souhaitez le récupérer.</li>\r\n      <li><strong>Copiez-le.</strong> Cliquez sur Copier le texte pour placer le texte converti dans votre presse-papiers, puis collez-le là où vous en avez besoin.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Ce que fait chaque option</h2>\r\n    <table>\r\n      <thead><tr><th>Bouton</th><th>Résultat</th></tr></thead>\r\n      <tbody>\r\n        <tr><td>MAJUSCULE</td><td>Chaque lettre devient une majuscule.</td></tr>\r\n        <tr><td>minuscule</td><td>Chaque lettre devient une petite lettre.</td></tr>\r\n        <tr><td>Cas de titre</td><td>Convertit d'abord tout en minuscules, puis met en majuscule la première lettre de chaque mot, y compris les mots courts tels que « et », « de » et « le ». Chaque partie d'un mot avec trait d'union est également en majuscule.</td></tr>\r\n        <tr><td>Cas de peine</td><td>Convertit d'abord tout en minuscules, puis met en majuscule la première lettre du texte et de chaque phrase qui suit un point, un point d'interrogation ou un point d'exclamation.</td></tr>\r\n      </tbody>\r\n    </table>\r\n    <h3>Choses à vérifier après la conversion</h3>\r\n    <ul>\r\n      <li><strong>Petits mots dans les titres.</strong> Les guides de style tels que AP, APA et Chicago conservent des mots courts comme « a », « le » et « de » en minuscules. Cet outil met chaque mot en majuscule, alors ajustez-les à la main si votre guide de style l'exige.</li>\r\n      <li><strong>Noms et acronymes.</strong> La casse de la phrase met tout en minuscules avant le début de la phrase en majuscule, donc les noms, lieux, acronymes tels que NASA et le mot « I » devront être recapitalisés.</li>\r\n      <li><strong>Règles de langue.</strong> L'outil fonctionne avec des lettres de nombreux alphabets, mais il n'applique pas de règles de casse spécifiques à la langue.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Questions fréquemment posées</h2>\r\n    <h3>Quelle est la différence entre la casse du titre et la casse de la phrase ?</h3>\r\n    <p>La casse du titre met en majuscule la première lettre de chaque mot, comme dans un titre. La casse de la phrase met uniquement en majuscule le premier mot de chaque phrase, comme dans l'écriture normale.</p>\r\n    <h3>La casse du titre met-elle en majuscule des mots comme « et » et « le » ?</h3>\r\n    <p>Oui. Cet outil met chaque mot en majuscule. Si votre guide de style conserve les petits mots en minuscules, modifiez-les manuellement après la conversion.</p>\r\n    <h3>Puis-je annuler une conversion ?</h3>\r\n    <p>Il n'y a pas de bouton d'annulation sur cette page. Copiez votre texte original quelque part avant de le convertir si vous souhaitez le conserver.</p>\r\n    <h3>Mon texte est-il téléchargé ou stocké ?</h3>\r\n    <p>Non. La conversion s'exécute dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs et ne l'enregistre pas.</p>\r\n    <h3>Pourquoi les noms et les acronymes sont-ils devenus en minuscules après l'affaire Sentence ?</h3>\r\n    <p>L'outil met d'abord tout le texte en minuscules, puis met en majuscule les débuts de phrase, donc tout ce qui doit être en majuscule au milieu d'une phrase, comme les noms et les acronymes, doit être corrigé à la main.</p>\r\n    <h3>Est-ce que ça marche avec des langues autres que l'anglais ?</h3>\r\n    <p>Il fonctionne avec des lettres de nombreux alphabets, mais il n’applique pas les règles de casse spéciales de certaines langues. Vérifiez le résultat si vous convertissez du texte non anglais.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Plus d'outils d'écriture</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – compte, temps de lecture, niveau de lecture et score de flux au fur et à mesure que vous tapez.</li>\r\n      <li><a href=\"text-cleaner.html\">Text Cleaner</a> – supprime les espaces supplémentaires, les lignes vides et les balises HTML.</li>\r\n      <li><a href=\"goal-tracker.html\">Goal Tracker</a> – suivez un nombre de mots cible avec une barre de progression en direct.</li>\r\n      <li><a href=\"voice-proofreader.html\">Lecteur vocal</a> – écoutez vos écrits lus à haute voix.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – la page sur laquelle vous vous trouvez.</li>\r\n    </ul>\r\n    <h3>Des guides à lire</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Réduire un brouillon à une limite stricte de mots</a></li>\r\n      <li><a href=\"blog-sentence-flow-rhythm.html\">Utiliser Flow Score pour corriger l'écriture monotone</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Nécessite JavaScript",
+  "Free browser-based case converter for uppercase, lowercase, Title Case and Sentence case.": "Convertisseur de casse gratuit basé sur un navigateur pour les majuscules, les minuscules, la casse du titre et la casse de la phrase.",
+  "Case Converter": "Convertisseur de cas",
+  "It works with letters from many alphabets, but it does not apply special casing rules that some languages have. Check the result if you convert non-English text.": "Il fonctionne avec des lettres de nombreux alphabets, mais il n'applique pas de règles de casse spéciales comme celles de certaines langues. Vérifiez le résultat si vous convertissez du texte non anglais.",
+  "Does it work with languages other than English?": "Est-ce que ça marche avec des langues autres que l'anglais ?",
+  "The tool lowercases all text first and then capitalises sentence starts, so anything that should be capitalised mid-sentence, such as names and acronyms, needs fixing by hand.": "L'outil met d'abord tout le texte en minuscules, puis met en majuscule les débuts de phrase, donc tout ce qui doit être en majuscule au milieu d'une phrase, comme les noms et les acronymes, doit être corrigé à la main.",
+  "Why did names and acronyms turn lowercase after Sentence case?": "Pourquoi les noms et les acronymes sont-ils devenus en minuscules après l'affaire Sentence ?",
+  "No. The conversion runs in your browser, and this page does not send your text to our servers or save it.": "Non. La conversion s'exécute dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs et ne l'enregistre pas.",
+  "Is my text uploaded or stored?": "Mon texte est-il téléchargé ou stocké ?",
+  "There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it.": "Il n'y a pas de bouton d'annulation sur cette page. Copiez votre texte original quelque part avant de le convertir si vous souhaitez le conserver.",
+  "Can I undo a conversion?": "Puis-je annuler une conversion ?",
+  "Yes. This tool capitalises every word. If your style guide keeps small words lowercase, change them manually after converting.": "Oui. Cet outil met chaque mot en majuscule. Si votre guide de style conserve les petits mots en minuscules, modifiez-les manuellement après la conversion.",
+  "Does Title Case capitalise words like and and the?": "La casse du titre met-elle en majuscule des mots comme et et le ?",
+  "Title Case capitalises the first letter of every word, as in a headline. Sentence case capitalises only the first word of each sentence, as in normal writing.": "La casse du titre met en majuscule la première lettre de chaque mot, comme dans un titre. La casse de la phrase met uniquement en majuscule le premier mot de chaque phrase, comme dans l'écriture normale.",
+  "What is the difference between Title Case and Sentence case?": "Quelle est la différence entre la casse du titre et la casse de la phrase ?",
+  "All tools": "Tous les outils"
+ }
+}

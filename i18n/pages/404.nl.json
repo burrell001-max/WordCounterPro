@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Pagina niet gevonden – WordCounterPro",
+  "description": "Deze pagina kan niet worden gevonden. Gebruik de woordenteller of de sitemap om de tool of gids te vinden waarnaar u op zoek was.",
+  "ogTitle": "Pagina niet gevonden – WordCounterPro",
+  "ogDescription": "Deze pagina kan niet worden gevonden."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\"><h1>Pagina niet gevonden</h1><p class=\"lead\">Die pagina bestaat niet, of is verplaatst.</p><p><a href=\"index.html\">Ga naar de woordenteller</a> of <a href=\"sitemap.html\">blader door de sitemap</a>.</p></article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Een gratis, privéwoordenteller die in uw browser wordt uitgevoerd. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Koppelingen</p><span class=\"fl\"><a href=\"about.html\">over ons</a> | <a href=\"sitemap.html\">sitemap</a> | <a href=\"terms.html\">gebruiksvoorwaarden</a> | <a href=\"privacy.html\">privacybeleid</a> | <a href=\"contact.html\">contacteer</a> | <a href=\"contact.html?type=bug\">rapporteer een bug</a> | <a href=\"tools.html\">meer tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

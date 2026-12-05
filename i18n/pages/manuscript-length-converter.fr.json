@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Convertisseur de longueur de manuscrit – Mots en pages | Compteur de motsPro",
+  "description": "Convertissez un nombre de mots en pages manuscrites, temps de lecture, temps de parole et temps d'écriture manuscrite. Choisissez la taille de la page, la taille de la police et l'espacement, et ajustez chaque vitesse.",
+  "ogTitle": "Convertisseur de longueur de manuscrit – Mots en pages",
+  "ogDescription": "Transformez un nombre de mots en pages, temps de lecture, temps de parole et temps d'écriture manuscrite, avec une taille de page, une taille de police et des mots par page réglables.",
+  "twitterTitle": "Convertisseur de longueur de manuscrit – WordCounterPro",
+  "twitterDescription": "Mots en pages, temps de lecture et temps de parole, avec votre propre taille de page, taille de police et vitesses."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Convertisseur de longueur de manuscrit</h1>\n    <p>Entrez un nombre de mots pour voir combien de pages il remplit, combien de temps il faut pour lire, dire à voix haute et écrire à la main. Chaque paramètre ci-dessous est réglable.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Comment fonctionne la conversion</h2>\n    <p>Les éditeurs, les agents et les journaux parlent encore de la longueur des pages, même si la plupart des écrits se font dans un traitement de texte. La norme dont ils parlent est un manuscrit à double interligne en caractères de 12 points avec des marges d'un pouce : environ 250 mots par page. Ce chiffre est une moyenne, et c'est celui à partir duquel ce convertisseur part.</p>\n    <h3>Qu'est-ce qui change le nombre de pages</h3>\n    <ul>\n      <li><strong>Espacement.</strong> L'espacement simple réduit environ de moitié le nombre de pages, car il y a deux fois plus de lignes.</li>\n      <li><strong>Taille de la police.</strong> Passer de 12 pts à 11 pts correspond à environ un dixième de mots supplémentaires sur chaque page.</li>\n      <li><strong>Taille de la page.</strong> Le format A4 est légèrement plus grand et plus étroit que le format Lettre américain, et contient un peu plus de texte dans les mêmes marges.</li>\n      <li><strong>Mots par page.</strong> Remplacez le chiffre lorsque votre modèle ou votre éditeur en indique un, par exemple 300 mots pour un rapport commercial.</li>\n    </ul>\n    <h3>Estimations de temps</h3>\n    <p>Le temps de lecture divise votre nombre de mots par une vitesse de lecture silencieuse de 238 mots par minute. Le temps de parole utilise 150 mots par minute, un rythme confortable pour une présentation ou un livre audio. Le temps d'écriture manuscrite utilise 20 mots par minute. Tous les trois sont modulables ci-dessus, car un scénario technique, une scène riche en dialogues et une argumentation dense ne prennent pas le même temps à lire.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Longueurs typiques des manuscrits</h2>\n    <p>Ces plages sont des conventions de publication plutôt que des règles. Le genre, le public et le marché les émeuvent.</p>\n    <table>\n      <thead><tr><th>Formulaire</th><th>Nombre de mots</th><th>Pages à 250 mots</th></tr></thead>\n      <tbody>\n        <tr><td>Nouvelle</td><td>1 000 à 7 500</td><td>4-30</td></tr>\n        <tr><td>Nouvelle</td><td>7 500 à 17 500</td><td>30-70</td></tr>\n        <tr><td>Nouvelle</td><td>17 500 à 40 000</td><td>70-160</td></tr>\n        <tr><td>Roman</td><td>40 000 à 100 000</td><td>160-400</td></tr>\n        <tr><td>Essai</td><td>500 à 5 000</td><td>2 à 20</td></tr>\n        <tr><td>Mémoire de maîtrise</td><td>20 000 à 50 000</td><td>80-200</td></tr>\n        <tr><td>Thèse de doctorat</td><td>50 000 à 100 000</td><td>200-400</td></tr>\n      </tbody>\n    </table>\n    <p>Le nombre de mots voyage mieux que le nombre de pages. Un document rédigé dans une police différente ou avec des marges plus larges peut gagner des pages sans gagner un seul mot, et c'est pourquoi la plupart des directives de soumission demandent des mots. Utilisez la figure de la page pour la planification, pas pour la conformité.</p>\n    <p>Pour mesurer un projet réel plutôt qu'un projet hypothétique, collez-le dans le <a href=\"index.html\">compteur de mots</a> et lisez les totaux dans le panneau Détails. Si vous préparez un discours, le <a href=\"blog-speech-writing-timing.html\">guide pour chronométrer un discours</a> explique où ralentir.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Questions fréquemment posées</h2>\n    <h3>Combien de mots y a-t-il sur une page à double interligne ?</h3>\n    <p>Une page à double interligne en caractères 12 points sur papier US Letter contient environ 250 mots avec des marges d’un pouce. L’espacement simple double ce chiffre à environ 500 mots. Le papier A4 tient légèrement plus avec les mêmes paramètres.</p>\n    <h3>Pourquoi le nombre de pages de mon traitement de texte est-il différent ?</h3>\n    <p>Les traitements de texte comptent les pages réelles, donc les dialogues, les paragraphes courts, les titres et les lignes vides modifient le total. Ce convertisseur utilise une moyenne constante, ce que veulent dire les éditeurs lorsqu'ils demandent une longueur en pages.</p>\n    <h3>Combien de temps faut-il pour lire 1 000 mots ?</h3>\n    <p>À une vitesse de lecture silencieuse de 238 mots par minute, soit environ quatre minutes. La lecture à haute voix à 150 mots par minute prend plus de sept minutes.</p>\n    <h3>Dois-je citer mon nombre de mots ou mon nombre de pages ?</h3>\n    <p>Citez le nombre de mots à moins que les directives ne demandent des pages. Le nombre de mots ne change pas selon la police, la marge ou le format du papier, c'est pourquoi la plupart des éditeurs, agents et revues le demandent.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Outils associés</h2>\n    <ul>\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – comptez un vrai brouillon et voyez son temps de lecture et son niveau de lecture.</li>\n      <li><a href=\"syllable-counter.html\">Compteur de caractères et de syllabes</a> – caractères, syllabes et répartitions par mot.</li>\n      <li><a href=\"readability-score-calculator.html\">Calculateur de score de lisibilité</a> – la difficulté à lire le texte final.</li>\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">Combien de temps doit durer un article de blog ?</a> – conseils de longueur pour la rédaction en ligne.</li>\n      <li><a href=\"tools.html\">Tous les outils</a> – tous les outils du site.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Nécessite JavaScript",
+  "Convert a word count into manuscript pages, reading time, speaking time and handwriting time.": "Convertissez un nombre de mots en pages manuscrites, temps de lecture, temps de parole et temps d'écriture manuscrite.",
+  "Manuscript Length Converter": "Convertisseur de longueur de manuscrit",
+  "Quote the word count unless the guidelines ask for pages. Word counts do not change with font, margin or paper size, which is why most publishers, agents and journals ask for them.": "Citez le nombre de mots à moins que les directives ne demandent des pages. Le nombre de mots ne change pas selon la police, la marge ou le format du papier, c'est pourquoi la plupart des éditeurs, agents et revues le demandent.",
+  "Should I quote my word count or my page count?": "Dois-je citer mon nombre de mots ou mon nombre de pages ?",
+  "At a silent reading speed of 238 words per minute, about four minutes. Reading aloud at 150 words per minute takes closer to seven minutes.": "À une vitesse de lecture silencieuse de 238 mots par minute, soit environ quatre minutes. La lecture à haute voix à 150 mots par minute prend plus de sept minutes.",
+  "How long does it take to read 1,000 words?": "Combien de temps faut-il pour lire 1 000 mots ?",
+  "Word processors count real pages, so dialogue, short paragraphs, headings and blank lines change the total. This converter uses a steady average, which is what publishers mean when they ask for a length in pages.": "Les traitements de texte comptent les pages réelles, donc les dialogues, les paragraphes courts, les titres et les lignes vides modifient le total. Ce convertisseur utilise une moyenne constante, ce que veulent dire les éditeurs lorsqu'ils demandent une longueur en pages.",
+  "Why is my word processor's page count different?": "Pourquoi le nombre de pages de mon traitement de texte est-il différent ?",
+  "A double-spaced page in 12-point type on US Letter paper holds about 250 words with one-inch margins. Single spacing doubles that to roughly 500 words. A4 paper holds slightly more at the same settings.": "Une page à double interligne en caractères 12 points sur papier US Letter contient environ 250 mots avec des marges d’un pouce. L’espacement simple double ce chiffre à environ 500 mots. Le papier A4 tient légèrement plus avec les mêmes paramètres.",
+  "How many words are on a double-spaced page?": "Combien de mots y a-t-il sur une page à double interligne ?",
+  "All tools": "Tous les outils"
+ }
+}

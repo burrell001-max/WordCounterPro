@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Rastreador de metas de escrita – Barra de progresso de contagem de palavras ao vivo | WordCounterPro",
+  "description": "Defina uma meta de contagem de palavras e observe uma barra de progresso ao vivo preencher enquanto você escreve. Gratuito, privado, sem inscrição e funciona inteiramente no seu navegador.",
+  "ogTitle": "Rastreador de metas de escrita – Barra de progresso de contagem de palavras ao vivo",
+  "ogDescription": "Defina uma meta de contagem de palavras e observe uma barra de progresso ao vivo preencher enquanto você escreve. Gratuito, privado e baseado em navegador.",
+  "twitterTitle": "Rastreador de metas de escrita – WordCounterPro",
+  "twitterDescription": "Defina um alvo de palavras e observe uma barra de progresso ao vivo preencher enquanto você digita."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Escrevendo rastreador de metas</h1>\n    <p>Defina o número de palavras que deseja escrever e observe a barra de progresso preencher conforme você digita. Sem inscrição, sem upload, sem cópia salva em nossos servidores.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Como usar o rastreador de metas</h2>\n    <p>O rastreador de metas transforma uma contagem de palavras em um alvo que você pode ver. Defina o número de palavras que deseja escrever e observe a barra de progresso preencher conforme você digita. Ele roda no seu navegador e não envia seu texto para nossos servidores.</p>\n    <ol>\n      <li><strong>Insira sua palavra-alvo.</strong> O padrão é 500. Use um número acima de zero.</li>\n      <li><strong>Comece a escrever ou cole seu texto.</strong> A linha de status é atualizada ao vivo, mostrando suas palavras, sua meta e a porcentagem concluída.</li>\n      <li><strong>Observe a barra.</strong> Quando ela estiver cheia, você alcançou seu objetivo. Se você continuar escrevendo, a contagem de palavras continuará aumentando, mas a porcentagem parará em 100%.</li>\n      <li><strong>Copie seu trabalho antes de sair.</strong> Esta página não salva seu texto ou seu destino, então atualizá-la ou fechá-la limpa tudo. Para documentos salvos automaticamente, use o <a href=\"index.html\">editor principal</a>.</li>\n    </ol>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Como as palavras são contadas</h2>\n    <p>O rastreador de metas conta palavras da mesma forma que o contador principal do WordCounterPro. Uma palavra começa com uma letra ou número e pode incluir apóstrofos e hífens, portanto, “não” e “bem conhecido” contam como uma palavra. Outra pontuação termina uma palavra, portanto, um número como 3,5 ou um endereço da web é contado como várias palavras.</p>\n    <p>Outros programas podem contar de forma diferente, por isso, se você estiver trabalhando dentro de um limite estrito definido por uma escola, editora ou empregador, verifique como essa organização conta.</p>\n    <h3>Escolhendo um alvo de palavra</h3>\n    <ul>\n      <li><strong>250 palavras:</strong> um hábito diário gentil, cerca de um ou dois parágrafos curtos.</li>\n      <li><strong>500 palavras:</strong> uma meta diária constante ou uma seção de postagem no blog.</li>\n      <li><strong>1.000 palavras:</strong> uma meta diária séria para escritores experientes.</li>\n      <li><strong>1.667 palavras:</strong> o ritmo diário necessário para escrever um rascunho de romance de 50.000 palavras em 30 dias.</li>\n      <li><strong>Um limite de tarefas:</strong> insira o tamanho necessário e use os guias abaixo para dividi-lo por seção.</li>\n    </ul>\n    <h3>Pontas</h3>\n    <ul>\n      <li><strong>Comece menor do que você pensa.</strong> Uma meta que você atinge todos os dias é melhor do que uma grande que você pula.</li>\n      <li><strong>Defina uma meta por seção.</strong> Nosso guia para <a href=\"blog-improving-academic-essays.html\">estruturar redações acadêmicas</a> mostra como distribuir palavras em uma redação.</li>\n      <li><strong>Use-o como limite.</strong> Se você tiver um máximo, insira-o como meta. Uma barra cheia significa que você a alcançou, então verifique o número na linha de status para ver se você ultrapassou.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Perguntas frequentes</h2>\n    <h3>O rastreador de metas salva meu progresso?</h3>\n    <p>Não. Seu texto e destino não estão salvos nesta página, então copie seu trabalho antes de fechá-lo ou atualizá-lo. O editor principal pode salvar automaticamente seus documentos no seu navegador.</p>\n    <h3>Ele rastreia caracteres ou páginas?</h3>\n    <p>Não, esta ferramenta rastreia apenas palavras. O contador de palavras principal mostra caracteres, frases, parágrafos e muito mais.</p>\n    <h3>Por que minha contagem é diferente de outra ferramenta?</h3>\n    <p>As ferramentas seguem diferentes regras de contagem, especialmente para palavras hifenizadas, contrações, números e símbolos. Verifique qual regra sua escola ou editora usa.</p>\n    <h3>O que acontece se eu ultrapassar minha meta?</h3>\n    <p>A barra permanece cheia e a porcentagem permanece em 100%, mas a contagem de palavras na linha de status continua aumentando, para que você possa ver o quão longe você está.</p>\n    <h3>E se eu deixar o alvo vazio ou defini-lo como zero?</h3>\n    <p>O rastreador trata isso como meta 1, então a barra será preenchida assim que você escrever uma palavra. Insira um número acima de zero para uma meta útil.</p>\n    <h3>Meu texto foi carregado?</h3>\n    <p>Não. A contagem acontece no seu navegador e esta página não envia seu texto para nossos servidores.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Mais ferramentas de escrita</h2>\n    <ul>\n      <li><a href=\"index.html\">Contador de palavras e contador de caracteres</a> – contagens, caracteres, nível de leitura, pontuação de fluxo e documentos salvos.</li>\n      <li><a href=\"case-converter.html\">Case Converter</a> – alterar a capitalização.</li>\n      <li><a href=\"text-cleaner.html\">Limpador de texto</a> – remova espaços extras e linhas em branco.</li>\n      <li><a href=\"voice-proofreader.html\">Revisor de voz</a> – ouça sua escrita lida em voz alta.</li>\n      <li><a href=\"manuscript-length-converter.html\">Conversor de comprimento de manuscrito</a> – transforme a contagem de palavras em páginas e tempo de leitura.</li>\n    </ul>\n    <h3>Guias que valem a pena ler</h3>\n    <ul>\n      <li><a href=\"blog-cutting-word-limits.html\">Reduzindo um rascunho a um limite estrito de palavras</a></li>\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">Qual deve ser a duração de uma postagem de blog para SEO?</a></li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Um contador de palavras privado e gratuito que é executado no seu navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Ligações</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nós</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa do site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">termos de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidade</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contato</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">relatar um bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">mais ferramentas</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requer JavaScript",
+  "Free browser-based writing goal tracker with a live word-count progress bar.": "Rastreador de metas de escrita gratuito baseado em navegador com uma barra de progresso de contagem de palavras ao vivo.",
+  "Writing Goal Tracker": "Escrevendo rastreador de metas",
+  "No. The count happens in your browser, and this page does not send your text to our servers.": "Não. A contagem acontece no seu navegador, e esta página não envia seu texto para nossos servidores.",
+  "Is my text uploaded?": "Meu texto foi carregado?",
+  "The tracker treats it as a target of 1, so the bar fills as soon as you write a word. Enter a number above zero for a useful goal.": "O rastreador o trata como meta 1, então a barra é preenchida assim que você escreve uma palavra. Insira um número acima de zero para uma meta útil.",
+  "What if I leave the target empty or set it to zero?": "E se eu deixar o alvo vazio ou defini-lo como zero?",
+  "The bar stays full and the percentage stays at 100 percent, but the word count in the status line keeps rising, so you can see how far over you are.": "A barra permanece cheia e a porcentagem permanece em 100 por cento, mas a contagem de palavras na linha de status continua aumentando, para que você possa ver o quão longe você está.",
+  "What happens if I go over my target?": "O que acontece se eu ultrapassar minha meta?",
+  "Tools follow different counting rules, especially for hyphenated words, contractions, numbers and symbols. Check which rule your school or publisher uses.": "As ferramentas seguem diferentes regras de contagem, especialmente para palavras hifenizadas, contrações, números e símbolos. Verifique qual regra sua escola ou editora usa.",
+  "Why is my count different from another tool?": "Por que minha contagem é diferente de outra ferramenta?",
+  "No, this tool tracks words only. The main word counter shows characters, sentences, paragraphs and more.": "Não, esta ferramenta rastreia apenas palavras. O contador de palavras principal mostra caracteres, frases, parágrafos e muito mais.",
+  "Does it track characters or pages?": "Ele rastreia caracteres ou páginas?",
+  "No. Your text and target are not saved on this page, so copy your work before closing or refreshing it. The main editor can auto-save your documents in your browser.": "Não. Seu texto e destino não estão salvos nesta página, então copie seu trabalho antes de fechá-lo ou atualizá-lo. O editor principal pode salvar automaticamente seus documentos no seu navegador.",
+  "Does the Goal Tracker save my progress?": "O Goal Tracker salva meu progresso?",
+  "Goal Tracker": "Rastreador de metas",
+  "All tools": "Todas as ferramentas"
+ }
+}

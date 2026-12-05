@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Lese-, Sprech- und Handschriftzeit – WordCounterPro",
+  "description": "Wie die Lese-, Sprech- und Handschriftzeiten anhand einer Wortanzahl geschätzt werden und wie Sie diese für Sie anpassen können.",
+  "ogTitle": "Wie lange wird es dauern? Lese-, Sprech- und Handschriftzeit – WordCounterPro",
+  "ogDescription": "Wie die Lese-, Sprech- und Handschriftzeiten anhand einer Wortanzahl geschätzt werden und wie Sie diese für Sie anpassen können."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Alle Artikel</a> · Aktualisiert am 13. November 2026</p>\r\n<h1>Wie lange wird es dauern? Lese-, Sprech- und Handschriftzeit</h1>\r\n<p class=\"lead\">Wenn Sie das Timing einer Rede, eines Videoskripts oder eines Blogbeitrags festlegen, lässt sich die Wortzahl mit einer einfachen Faustregel in Minuten umrechnen.</p>\r\n<h2>Typische Geschwindigkeiten</h2>\r\n<ul><li><strong>Stilles Lesen:</strong> etwa 238 Wörter pro Minute für Erwachsene, die Sachbücher lesen, laut einer Studie, die häufig für Schätzungen der Lesezeit herangezogen wird.</li>\r\n<li><strong>Sprechen:</strong> oft 130–170 Wörter pro Minute in Präsentationen. WordCounterPro verwendet 150.</li>\r\n<li><strong>Handschrift:</strong> viel langsamer, üblicherweise mit etwa 20 Wörtern pro Minute zum Kopieren von Text angegeben.</li></ul>\r\n<h2>Die Zeit ausrechnen</h2>\r\n<p>Teilen Sie Ihre Wortzahl durch die Geschwindigkeit. Ein Artikel mit 1.500 Wörtern, der lautlos mit 238 Wörtern pro Minute gelesen wird, dauert etwa sechs Minuten und 18 Sekunden. Mit 150 Wörtern pro Minute gesprochen dauert es zehn Minuten.</p>\r\n<h2>Passen Sie an, dass es zu Ihnen passt</h2>\r\n<p>Du bist kein Durchschnitt. Lesen Sie einen Absatz mit einem Timer laut vor, berechnen Sie Ihre eigenen Wörter pro Minute und geben Sie sie in den Einstellungen ein, sodass jede Schätzung mit Ihrem tatsächlichen Lesen, Sprechen oder Schreiben übereinstimmt. Denken Sie daran, dass Pausen, Folien, Fachbegriffe und schwieriges Material dazu führen, dass die realen Zeiten die Schätzung übersteigen.</p>\r\n<h2>Nutze es gut</h2>\r\n<p>Zielen Sie für ein Gespräch etwas unter Ihren Schlitz, damit Sie Luft zum Atmen haben. Bei Webinhalten ist die Lesezeit ein hilfreicher Hinweis für den Leser, sie sollte jedoch niemals gute Überschriften und einen klaren ersten Absatz ersetzen.</p>\r\n<p><a href=\"../index.html\">Probieren Sie den Wortzähler aus »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">Über uns</a> | <a href=\"../sitemap.html\">Sitemap</a> | <a href=\"../terms.html\">Nutzungsbedingungen</a> | <a href=\"../privacy.html\">Datenschutzerklärung</a> | <a href=\"../contact.html\">Kontakt</a> | <a href=\"../contact.html?type=bug\">Fehler melden</a> | <a href=\"../tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "How reading, speaking and handwriting times are estimated from a word count, and how to adjust them for you.": "Wie die Lese-, Sprech- und Handschriftzeiten anhand einer Wortanzahl geschätzt werden und wie Sie diese für Sie anpassen können.",
+  "How Long Will It Take? Reading, Speaking and Handwriting Time": "Wie lange wird es dauern? Lese-, Sprech- und Handschriftzeit"
+ }
+}

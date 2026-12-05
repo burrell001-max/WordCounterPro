@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Rythme de phrase : utiliser Flow Score pour corriger l'écriture monotone – WordCounterPro",
+  "description": "Pourquoi les longueurs de phrases variées se lisent mieux et comment utiliser les surlignages de phrases pour corriger un brouillon plat.",
+  "ogTitle": "Rythme de phrase : utiliser Flow Score pour corriger l'écriture monotone – WordCounterPro",
+  "ogDescription": "Pourquoi les longueurs de phrases variées se lisent mieux et comment utiliser les surlignages de phrases pour corriger un brouillon plat."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Tous les articles</a> · Mis à jour le 13 novembre 2026</p>\r\n<h1>Rythme de phrase : utiliser Flow Score pour corriger l'écriture monotone</h1>\r\n<p class=\"lead\">Deux brouillons peuvent contenir des idées identiques et sembler complètement différents à lire. La différence réside souvent dans le rythme.</p>\r\n<h2>Que signifie le rythme</h2>\r\n<p>Le rythme vient du mélange de phrases longues et courtes. Cinq phrases d'une quinzaine de mots chacune se lisent comme un métronome. Mélangez une courte avec une plus longue qui déroule une idée, puis une moyenne, et le lecteur reste alerte.</p>\r\n<h2>Comment Flow Score lit votre texte</h2>\r\n<p>Flow Score trie chaque phrase dans l'une des six bandes de longueur : 1 à 5, 6 à 10, 11 à 15, 16 à 25, 26 à 35 et 36 mots ou plus. Chaque bande a sa propre couleur dans la vue en surbrillance. Le score augmente lorsque vos phrases s'étalent sur plusieurs bandes et diminue lorsque vous en empilez plusieurs de longueur similaire à la suite. Ces tracés sont soulignés d'un trait ondulé.</p>\r\n<h2>Réparer un passage plat</h2>\r\n<ul><li>Trouvez une phrase soulignée et divisez sa phrase la plus longue en deux.</li>\r\n<li>Joignez deux phrases courtes et liées par une virgule et une conjonction, ou un tiret.</li>\r\n<li>Mettez une phrase très courte après une longue lorsque vous souhaitez mettre l'accent.</li></ul>\r\n<h2>Une mise en garde</h2>\r\n<p>Un score élevé ne signifie pas une bonne écriture. Les textes juridiques, les instructions et les écrits techniques peuvent à juste titre utiliser des phrases régulières et régulières. Traitez le score comme une invitation à regarder à nouveau et faites confiance à votre oreille pour le chiffre.</p>\r\n<p><a href=\"../index.html\">Essayez le compteur de mots »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">à propos de nous</a> | <a href=\"../sitemap.html\">plan du site</a> | <a href=\"../terms.html\">conditions d'utilisation</a> | <a href=\"../privacy.html\">politique de confidentialité</a> | <a href=\"../contact.html\">contacter</a> | <a href=\"../contact.html?type=bug\">signaler un bug</a> | <a href=\"../tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Why varied sentence lengths read better, and how to use sentence highlights to fix a flat draft.": "Pourquoi les longueurs de phrases variées se lisent mieux et comment utiliser les surlignages de phrases pour corriger un brouillon plat.",
+  "Sentence Rhythm: Using Flow Score to Fix Monotone Writing": "Rythme de phrase : utiliser Flow Score pour corriger l'écriture monotone"
+ }
+}

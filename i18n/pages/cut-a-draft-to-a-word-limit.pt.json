@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Como reduzir um rascunho até um limite de palavras – WordCounterPro",
+  "description": "Maneiras práticas de reduzir um ensaio ou artigo até o limite de palavras sem perder o objetivo.",
+  "ogTitle": "Como reduzir um rascunho até um limite de palavras – WordCounterPro",
+  "ogDescription": "Maneiras práticas de reduzir um ensaio ou artigo até o limite de palavras sem perder o objetivo."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Todos os artigos</a> · Atualizado em 13 de novembro de 2026</p>\r\n<h1>Como cortar um rascunho até um limite de palavras</h1>\r\n<p class=\"lead\">Ter 200 palavras acima do limite parece pior do que realmente é. A maioria dos rascunhos contém muito mais de 200 palavras de preenchimento.</p>\r\n<h2>Comece com os números</h2>\r\n<p>Cole o rascunho no contador e anote quantas palavras você precisa perder. Transforme isso em uma meta por parágrafo. Cortar dez palavras de cada um dos vinte parágrafos é mais fácil do que cortar um parágrafo que você adora.</p>\r\n<h2>Corte nesta ordem</h2>\r\n<ol><li><strong>Aberturas para limpar a garganta.</strong> Frases como “É importante observar que” não acrescentam nada. Exclua-os e comece com o ponto.</li>\r\n<li><strong>Palavras duplas.</strong> “Claro e óbvio”, “planos e objetivos”. Mantenha a palavra mais forte.</li>\r\n<li><strong>Intensificadores fracos.</strong> Palavras como “muito”, “realmente” e “bastante” raramente ajudam.</li>\r\n<li><strong>Pontos repetidos.</strong> Se duas frases dizem a mesma coisa, mantenha a melhor.</li>\r\n<li><strong>Introduções longas.</strong> “No caso de” se tornar “se”. “Devido ao fato de que” se torna “porque”.</li></ol>\r\n<h2>Use as ferramentas</h2>\r\n<p>A densidade de palavras-chave mostra as palavras que você usa demais, e localizar e substituir permite que você encontre um hábito como “isso” ou “apenas” e decida, um por um, se cada um é necessário. Defina uma meta máxima para que a barra de progresso informe o momento em que você está dentro do limite.</p>\r\n<h2>Saiba quando parar</h2>\r\n<p>Não corte até que a escrita pareça ofegante. Se você ainda tiver terminado, corte um exemplo ou seção inteira em vez de espremer cada frase. Leia o resultado em voz alta com Proof read para verificar se ainda parece natural.</p>\r\n<p><a href=\"../index.html\">Experimente o contador de palavras »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Um contador de palavras privado e gratuito que é executado no seu navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Ligações</p><span class=\"fl\"><a href=\"../about.html\">sobre nós</a> | <a href=\"../sitemap.html\">mapa do site</a> | <a href=\"../terms.html\">termos de uso</a> | <a href=\"../privacy.html\">política de privacidade</a> | <a href=\"../contact.html\">contato</a> | <a href=\"../contact.html?type=bug\">relatar um bug</a> | <a href=\"../tools.html\">mais ferramentas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Practical ways to trim an essay or article to a word limit without losing your point.": "Maneiras práticas de reduzir um ensaio ou artigo até o limite de palavras sem perder o objetivo.",
+  "How to Cut a Draft to a Word Limit": "Como cortar um rascunho até um limite de palavras"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Tous les outils d'écriture gratuits – WordCounterPro",
+  "description": "Compteur de mots, analyseur de densité de mots clés, calculateur de lisibilité, compteur de syllabes, convertisseur de casse, nettoyeur de texte, suivi d'objectifs et correcteur vocal. Gratuit et privé.",
+  "ogTitle": "Tous les outils d'écriture gratuits – WordCounterPro",
+  "ogDescription": "Compteur de mots, analyseur de densité de mots clés, calculateur de lisibilité, compteur de syllabes, convertisseur de casse, nettoyeur de texte, suivi d'objectifs et correcteur vocal. Gratuit et privé.",
+  "twitterTitle": "Tous les outils d'écriture gratuits – WordCounterPro",
+  "twitterDescription": "Compteur de mots, analyseur de densité de mots clés, calculateur de lisibilité, compteur de syllabes, convertisseur de casse, nettoyeur de texte, suivi d'objectifs et correcteur vocal. Gratuit et privé."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\n  <div class=\"intro\">\n    <h1>Tous les outils</h1>\n    <p>Chaque outil s'exécute dans votre navigateur et ne demande aucun compte. Choisissez-en un pour l'ouvrir ; votre texte n'est jamais téléchargé.</p>\n  </div>\n  <section class=\"card\" style=\"padding:22px\">\n    <div class=\"cards\"><a href=\"index.html\"><strong>Compteur de mots et compteur de caractères</strong><span>Mots, caractères, phrases, paragraphes, temps et niveau de lecture, score de flux et densité des mots clés au fur et à mesure que vous tapez.</span></a>\n    <a href=\"keyword-density-analyzer.html\"><strong>Analyseur de densité de mots clés</strong><span>Découvrez la fréquence d'apparition de chaque mot et expression, en pourcentage et pour 1 000 mots.</span></a>\n    <a href=\"readability-score-calculator.html\"><strong>Calculateur de score de lisibilité</strong><span>Flesch Reading Ease, Flesch–Kincaid, Gunning Fog, SMOG, ARI et Coleman–Liau, avec un verdict en langage clair.</span></a>\n    <a href=\"syllable-counter.html\"><strong>Compteur de caractères et de syllabes</strong><span>Caractères avec et sans espaces, lettres, chiffres, syllabes et syllabes par mot.</span></a>\n    <a href=\"manuscript-length-converter.html\"><strong>Convertisseur de longueur de manuscrit</strong><span>Transformez un nombre de mots en pages, temps de lecture, temps de parole et temps d'écriture manuscrite.</span></a>\n    <a href=\"case-converter.html\"><strong>Convertisseur de casse</strong><span>MAJUSCULES, minuscules, casse de titre et casse de phrase en un seul clic.</span></a>\n    <a href=\"text-cleaner.html\"><strong>Nettoyeur de texte</strong><span>Supprimez les espaces supplémentaires, les lignes vides, les sauts de ligne, les balises HTML, les lignes en double et les emoji.</span></a>\n    <a href=\"goal-tracker.html\"><strong>Goal Tracker</strong><span>Définissez un mot ou un caractère cible et regardez une barre de progression pendant que vous écrivez.</span></a>\n    <a href=\"voice-proofreader.html\"><strong>Recteur d'épreuves vocales</strong><span>Écoutez votre brouillon lu à haute voix pour détecter les formulations maladroites et les mots manquants.</span></a></div>\n  </section>\n  <div class=\"adslot\" data-slot=\"inarticle\" aria-label=\"Advertisement\"><small data-i18n=\"ui.advertisement\">Publicité</small></div>\n  <section class=\"card prose\" style=\"margin-top:18px\">\n    <h2>Limites de longueur pratiques</h2>\n    <div class=\"tablewrap\"><table><thead><tr><th>Où</th><th>Limite typique</th></tr></thead><tbody><tr><td>Publication X (Twitter), comptes standards</td><td>280 caractères</td></tr><tr><td>Légende Instagram</td><td>2 200 caractères</td></tr><tr><td>Publication LinkedIn</td><td>3 000 caractères</td></tr><tr><td>Titre de la vidéo YouTube</td><td>100 caractères</td></tr><tr><td>SMS (caractères GSM de base)</td><td>160 caractères par message</td></tr><tr><td>Titre de la page (SEO)</td><td>environ 50 à 60 caractères avant de pouvoir être coupé</td></tr><tr><td>Méta description (SEO)</td><td>environ 150 à 160 caractères avant de pouvoir être coupé</td></tr><tr><td>Essai d'application commun</td><td>250 à 650 mots, selon l'invite</td></tr></tbody></table></div>\n    <p class=\"meta\">Les plateformes modifient ces chiffres de temps en temps, alors vérifiez les règles actuelles avant de publier.</p>\n    <h2>Quel outil dois-je utiliser ?</h2>\n    <p>Pour un décompte rapide, utilisez le <a href=\"index.html\">compteur de mots</a>. Pour vérifier si une page répète une phrase trop souvent, utilisez l'<a href=\"keyword-density-analyzer.html\">analyseur de densité de mots clés</a>. Pour voir si l'écriture est trop dense pour son public, utilisez le <a href=\"readability-score-calculator.html\">calculateur de lisibilité</a>. Commencez par détecter les majuscules accidentelles et les formats parasites avec le <a href=\"text-cleaner.html\">nettoyeur de texte</a> et le <a href=\"case-converter.html\">convertisseur de casse</a>.</p>\n  </section>\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Word counter, keyword density analyzer, readability calculator, syllable counter, case converter, text cleaner, goal tracker and voice proofreader. Free and private.": "Compteur de mots, analyseur de densité de mots clés, calculateur de lisibilité, compteur de syllabes, convertisseur de casse, nettoyeur de texte, suivi d'objectifs et correcteur vocal. Gratuit et privé.",
+  "All Free Writing Tools – WordCounterPro": "Tous les outils d'écriture gratuits – WordCounterPro",
+  "Voice Proofreader": "Correcteur vocal",
+  "Goal Tracker": "Suivi des objectifs",
+  "Text Cleaner": "Nettoyeur de texte",
+  "Case Converter": "Convertisseur de cas",
+  "Manuscript Length Converter": "Convertisseur de longueur de manuscrit",
+  "Character & Syllable Counter": "Compteur de caractères et de syllabes",
+  "Readability Score Calculator": "Calculateur de score de lisibilité",
+  "Keyword Density Analyzer": "Analyseur de densité de mots clés",
+  "Word Counter & Character Counter": "Compteur de mots et compteur de caractères",
+  "All tools": "Tous les outils"
+ }
+}

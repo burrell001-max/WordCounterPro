@@ -1,134 +1,243 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voice Proofreader: Listen to Your Writing Read Aloud – WordCounterPro</title>
-<meta name="description" content="Listen to your writing read aloud with your browser's built-in voice to catch typos, repeated words, and awkward phrasing.">
-<link rel="canonical" href="https://www.YOURDOMAIN.com/voice-proofreader.html">
+<title>Voice Proofreader – Hear Your Writing Read Aloud | WordCounterPro</title>
+<meta name="description" content="Listen to your writing read aloud with your browser's built-in voice to catch typos, repeated words and awkward phrasing. Free, private and adjustable speed.">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Voice Proofreader – Hear Your Writing Read Aloud">
+<meta property="og:description" content="Listen to your writing read aloud with your browser's built-in voice to catch typos, repeated words and awkward phrasing.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Voice Proofreader: Listen to Your Writing Read Aloud – WordCounterPro">
-<meta property="og:description" content="Listen to your writing read aloud with your browser's built-in voice to catch typos, repeated words, and awkward phrasing.">
-<meta property="og:url" content="https://www.YOURDOMAIN.com/voice-proofreader.html">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Voice Proofreader – WordCounterPro">
+<meta name="twitter:description" content="Hear your draft read aloud to catch typos and clumsy phrasing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#eef1f6;--panel:#fff;--ink:#14213d;--muted:#5b6785;--line:#d5dbe8;--accent:#f2a900;--on-accent:#14213d;--nav:#14213d;--on-nav:#eef1f6}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",sans-serif}
-nav{background:var(--nav);color:var(--on-nav);padding:14px 20px}
-nav > div{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.logo{font:700 24px "Newsreader",serif;text-decoration:none;color:inherit}.logo b{background:var(--accent);color:var(--on-accent);padding:2px 6px;border-radius:4px}
-.wrap{max-width:1000px;margin:30px auto;padding:0 20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,0.03)}
-h1{font:600 36px "Newsreader",serif;margin:0 0 10px}
-textarea{width:100%;min-height:260px;padding:16px;font:18px/1.6 "Newsreader",serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
-.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0}
-button{padding:10px 18px;border:0;background:var(--accent);color:var(--on-accent);font-weight:600;border-radius:6px;cursor:pointer}
-button:hover{opacity:0.9}
-footer{background:var(--nav);color:var(--on-nav);text-align:center;padding:20px;margin-top:60px;font-size:14px}
-.card + .card{margin-top:24px}
-.info h2{font:600 26px "Newsreader",serif;margin:0 0 10px}
-.info h3{font:600 17px "Instrument Sans",sans-serif;margin:18px 0 4px}
-.info p,.info li{max-width:72ch}.info ol,.info ul{padding-left:22px}.info li{margin:6px 0}
-.info a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
-.info table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
-.info th,.info td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.info th{background:var(--bg)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:inherit;text-decoration:none;font-weight:500}
-footer a{color:inherit}.fl{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:8px}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Voice Proofreader","url":"https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html","description":"Free browser-based voice proofreader that reads your writing aloud using the device speech voice.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and a speech synthesis voice","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WordCounterPro","url":"https://burrell001-max.github.io/WordCounterPro/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does the Voice Proofreader check grammar or spelling?","acceptedAnswer":{"@type":"Answer","text":"No. It only reads your text aloud. It does not correct, highlight or flag anything, so you do the listening."}},{"@type":"Question","name":"Can I change the voice?","acceptedAnswer":{"@type":"Answer","text":"Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings."}},{"@type":"Question","name":"Can I change the speed while it is reading?","acceptedAnswer":{"@type":"Answer","text":"The speed is set when reading starts. To change it, click Stop, adjust the slider and start again."}},{"@type":"Question","name":"Why is nothing playing?","acceptedAnswer":{"@type":"Answer","text":"Make sure the text box is not empty, your volume is up and your device has a text-to-speech voice. If it still does not work, try a different browser."}},{"@type":"Question","name":"Is my text sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"This page does not send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser's speech service."}},{"@type":"Question","name":"How much text can it read at once?","acceptedAnswer":{"@type":"Answer","text":"That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://burrell001-max.github.io/WordCounterPro/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://burrell001-max.github.io/WordCounterPro/tools.html"},{"@type":"ListItem","position":3,"name":"Voice Proofreader","item":"https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html"}]}</script>
 </head>
 <body>
-<nav><div><a class="logo" href="index.html">WordCounter<b>Pro</b></a><span class="navlinks"><a href="index.html">« Back to Main Counter</a><a href="index.html#more-tools">Tools</a><a href="index.html#blog">Blog</a></span></div></nav>
-<main class="wrap">
-<div class="card">
-  <h1>Voice Proofreader Tool</h1>
-  <p style="color:var(--muted);">Listen to your text read aloud to quickly identify awkward phrasing and typos.</p>
-  <textarea id="box" placeholder="Paste your text draft here to read aloud..."></textarea>
-  <div class="btns">
-    <button id="playBtn" onclick="toggleRead()">Start Reading Aloud</button>
-    <label style="font-size:14px;color:var(--muted);">Speed: 
-      <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
-    </label>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul>
+    </div>
   </div>
-</div>
+</div></nav>
 
-<section class="card info">
-  <h2>How to Use the Voice Proofreader</h2>
-  <p>Your ear catches problems your eyes skip. When you read silently, your brain fills in missing words and smooths over clumsy sentences. When you hear the text out loud, those problems stand out. The Voice Proofreader reads your draft aloud using your browser's built-in speech voice.</p>
-  <ol>
-    <li><strong>Paste or type your text</strong> into the box above.</li>
-    <li><strong>Set the speed</strong> with the slider, from 0.5 (slow) to 2 (fast). The speed is applied when reading starts, so stop and start again to change it.</li>
-    <li><strong>Click Start Reading Aloud.</strong> Follow along on screen while you listen.</li>
-    <li><strong>Click Stop Reading</strong> whenever you want to pause and fix something, then start again after editing.</li>
-  </ol>
-</section>
+<main class="wrap" id="main">
+  <div class="intro" data-i18n-region="intro">
+    <h1>Voice Proofreader</h1>
+    <p>Listen to your text read aloud to catch awkward phrasing, repeated words and typos your eyes skip over. The voice comes from your own browser.</p>
+  </div>
 
-<section class="card info">
-  <h2>What to Listen For</h2>
-  <ul>
-    <li><strong>Missing or repeated words.</strong> Doubled words like "the the" and dropped words are easy to hear and easy to miss on the page.</li>
-    <li><strong>Run-on sentences.</strong> If you would run out of breath before the sentence ends, it is probably too long. Split it.</li>
-    <li><strong>Awkward rhythm.</strong> A passage that sounds flat or choppy may need sentences of different lengths. Our guide to <a href="blog-sentence-flow-rhythm.html">using Flow Score to fix monotone writing</a> shows how.</li>
-    <li><strong>Repeated words and phrases.</strong> Using the same word three times in a few lines becomes obvious when spoken.</li>
-    <li><strong>Garbled words.</strong> A typo is often mispronounced, which makes it easy to spot.</li>
-  </ul>
-  <h3>What listening won't catch</h3>
-  <p>Words that sound alike, such as "their," "there" and "they're," are pronounced identically, so you can't hear the difference. Check those by eye. The voice also reads exactly what is written, so it won't tell you whether your grammar or facts are correct.</p>
-</section>
+  <section class="card tool-card" aria-labelledby="vpr-heading">
+    <div class="tool-body">
+      <h2 id="vpr-heading" class="visually-hidden" data-i18n="vpr.editor">Text to read aloud</h2>
+      <label for="vpr-box" data-i18n="vpr.label">Your text</label>
+      <textarea id="vpr-box" spellcheck="true" placeholder="Paste your draft here to hear it read aloud…" data-i18n-placeholder="vpr.placeholder"></textarea>
+      <div class="row2" style="margin-top:14px">
+        <div>
+          <label for="vpr-rate" data-i18n="vpr.rate">Speaking speed <span id="vpr-rateout" class="num">1.0×</span></label>
+          <input id="vpr-rate" type="range" min="0.5" max="2" step="0.1" value="1" style="width:100%">
+        </div>
+        <div>
+          <label for="vpr-words" data-i18n="vpr.length">Length</label>
+          <p id="vpr-words" class="num" style="margin:0;padding:10px 0;font:600 18px 'Instrument Sans',sans-serif">0 words</p>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button type="button" class="primary" id="vpr-play" data-i18n="vpr.play">Start reading aloud</button>
+        <button type="button" id="vpr-pause" data-i18n="vpr.pause" aria-pressed="false">Pause / resume</button>
+        <button type="button" id="vpr-stop" data-i18n="vpr.stop">Stop</button>
+      </div>
+      <p class="chip warn" id="vpr-unsupported" hidden data-i18n="vpr.unsupported">This browser has no speech voice available. Try Chrome, Edge or Safari, or install a voice in your system settings.</p>
+      <span id="vpr-words-label" data-i18n="vpr.wordsuffix" hidden>words</span>
+      <span id="vpr-reading-label" data-i18n="vpr.reading" hidden>Reading…</span>
+      <span id="vpr-paused-label" data-i18n="vpr.paused" hidden>Paused.</span>
+      <p class="meta" id="vpr-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
 
-<section class="card info">
-  <h2>Tips for Better Proofreading</h2>
-  <ul>
-    <li><strong>Slow down.</strong> A speed of about 0.8 to 0.9 makes mistakes easier to notice.</li>
-    <li><strong>Work in sections.</strong> For long drafts, paste in a few paragraphs at a time. Some browsers stop reading very long text partway through.</li>
-    <li><strong>Watch the screen.</strong> Follow along with your eyes while you listen. You are matching what you hear to what is written.</li>
-    <li><strong>Expect odd pronunciations.</strong> Numbers, abbreviations, acronyms and unusual names may be read strangely. That doesn't mean your text is wrong.</li>
-    <li><strong>Read it yourself too.</strong> Reading aloud in your own voice works well for catching rhythm problems, and the tool is a good second pass.</li>
-  </ul>
-  <h3>Browser and privacy notes</h3>
-  <p>The tool uses the speech voice built into your browser and device, so the sound and quality depend on them. If nothing plays, check your volume, try another browser, or make sure your device has a text-to-speech voice installed. Some browsers use online voices, in which case the text may be processed by the browser maker's speech service. For sensitive text, use a browser or voice that works offline. Our <a href="privacy.html">Privacy Policy</a> has more details.</p>
-</section>
+  <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small data-i18n="ui.advertisement">Advertisement</small></div>
 
-<section class="card info">
-  <h2>Frequently Asked Questions</h2>
-  <h3>Does the Voice Proofreader check grammar or spelling?</h3>
-<p>No. It only reads your text aloud. It doesn't correct, highlight or flag anything, so you do the listening.</p>
-<h3>Can I change the voice?</h3>
-<p>Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings.</p>
-<h3>Can I change the speed while it is reading?</h3>
-<p>The speed is set when reading starts. To change it, click Stop Reading, adjust the slider, and start again.</p>
-<h3>Why isn't anything playing?</h3>
-<p>Make sure the text box isn't empty, your volume is up, and your device has a text-to-speech voice. If it still doesn't work, try a different browser.</p>
-<h3>Is my text sent anywhere?</h3>
-<p>This page doesn't send your text to our servers. However, depending on your browser and the voice it uses, the text may be handled by the browser's speech service.</p>
-<h3>How much text can it read at once?</h3>
-<p>That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.</p>
+  <section class="card prose" data-i18n-region="how" style="margin-top:18px">
+    <h2>How to use the voice proofreader</h2>
+    <p>Your ear catches problems your eyes skip. When you read silently, your brain fills in missing words and smooths over clumsy sentences. When you hear the text out loud, those problems stand out. The voice proofreader reads your draft aloud using your browser’s built-in speech voice.</p>
+    <ol>
+      <li><strong>Paste or type your text</strong> into the box above.</li>
+      <li><strong>Set the speed</strong> with the slider, from 0.5 (slow) to 2 (fast). The speed is applied when reading starts, so stop and start again to change it.</li>
+      <li><strong>Click Start reading aloud.</strong> Follow along on screen while you listen.</li>
+      <li><strong>Pause or stop</strong> whenever you want to fix something, then start again after editing.</li>
+    </ol>
+  </section>
 
-</section>
+  <section class="card prose" data-i18n-region="ranges" style="margin-top:18px">
+    <h2>What to listen for</h2>
+    <ul>
+      <li><strong>Missing or repeated words.</strong> Doubled words like “the the” and dropped words are easy to hear and easy to miss on the page.</li>
+      <li><strong>Run-on sentences.</strong> If you would run out of breath before the sentence ends, it is probably too long. Split it.</li>
+      <li><strong>Awkward rhythm.</strong> A passage that sounds flat or choppy may need sentences of different lengths. Our guide to <a href="blog-sentence-flow-rhythm.html">using Flow Score to fix monotone writing</a> shows how.</li>
+      <li><strong>Repeated words and phrases.</strong> Using the same word three times in a few lines becomes obvious when spoken.</li>
+      <li><strong>Garbled words.</strong> A typo is often mispronounced, which makes it easy to spot.</li>
+    </ul>
+    <h3>What listening won’t catch</h3>
+    <p>Words that sound alike, such as “their”, “there” and “they’re”, are pronounced identically, so you can’t hear the difference. Check those by eye. The voice also reads exactly what is written, so it won’t tell you whether your grammar or facts are correct.</p>
+    <h3>Browser and privacy notes</h3>
+    <p>The tool uses the speech voice built into your browser and device, so the sound and quality depend on them. If nothing plays, check your volume, try another browser, or make sure your device has a text-to-speech voice installed. Some browsers use online voices, in which case the text may be processed by the browser maker’s speech service. For sensitive text, use a browser or voice that works offline. Our <a href="privacy.html">privacy policy</a> has more details.</p>
+  </section>
 
-<section class="card info">
-  <h2>More Writing Tools and Guides</h2>
-  <ul><li><a href="index.html">Main Word Counter</a> – includes a Read Aloud feature, voice typing and Flow Score</li><li><a href="text-cleaner.html">Text Cleaner</a> – remove extra spaces and blank lines</li><li><a href="case-converter.html">Case Converter</a> – change capitalization</li><li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target</li><li><a href="blog-speech-writing-timing.html">Speech Writing: Timing and Word Counts</a> – write and time a speech</li><li><a href="blog-improving-academic-essays.html">Structuring Academic Essays and Research Papers</a> – revise in layers</li></ul>
-</section>
+  <section class="card prose" data-i18n-region="faq" style="margin-top:18px">
+    <h2>Frequently asked questions</h2>
+    <h3>Does the voice proofreader check grammar or spelling?</h3>
+    <p>No. It only reads your text aloud. It doesn’t correct, highlight or flag anything, so you do the listening.</p>
+    <h3>Can I change the voice?</h3>
+    <p>Not on this page. It uses your browser’s default voice. You can usually change that in your device or browser speech settings.</p>
+    <h3>Can I change the speed while it is reading?</h3>
+    <p>The speed is set when reading starts. To change it, click Stop, adjust the slider and start again.</p>
+    <h3>Why is nothing playing?</h3>
+    <p>Make sure the text box isn’t empty, your volume is up and your device has a text-to-speech voice. If it still doesn’t work, try a different browser.</p>
+    <h3>Is my text sent anywhere?</h3>
+    <p>This page doesn’t send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser’s speech service.</p>
+    <h3>How much text can it read at once?</h3>
+    <p>That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="more" style="margin-top:18px">
+    <h2>More writing tools</h2>
+    <ul>
+      <li><a href="index.html">Word Counter &amp; Character Counter</a> – includes read aloud, voice typing and Flow Score.</li>
+      <li><a href="text-cleaner.html">Text Cleaner</a> – remove extra spaces and blank lines before reading.</li>
+      <li><a href="case-converter.html">Case Converter</a> – change capitalisation.</li>
+      <li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target.</li>
+      <li><a href="readability-score-calculator.html">Readability Score Calculator</a> – check how easy your draft is to read.</li>
+    </ul>
+    <h3>Guides worth reading</h3>
+    <ul>
+      <li><a href="blog-speech-writing-timing.html">Speech writing: timing and word counts</a></li>
+      <li><a href="blog-improving-academic-essays.html">Structuring academic essays and research papers</a></li>
+    </ul>
+  </section>
 </main>
-<footer>
-  <div class="fl"><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="sitemap.html">Sitemap</a></div>
-  <p>© 2026 WordCounterPro. All rights reserved.</p>
-</footer>
+
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p data-i18n="footer.tagline">A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh" data-i18n="footer.links">Links</p><span class="fl"><a href="about.html" data-i18n="footer.about">about us</a> | <a href="sitemap.html" data-i18n="footer.sitemap">sitemap</a> | <a href="terms.html" data-i18n="footer.terms">terms of use</a> | <a href="privacy.html" data-i18n="footer.privacy">privacy policy</a> | <a href="contact.html" data-i18n="footer.contact">contact</a> | <a href="contact.html?type=bug" data-i18n="footer.bug">report a bug</a> | <a href="tools.html" data-i18n="footer.tools">more tools</a></span></section>
+</div></footer>
+
 <script>
-const b=document.getElementById('box'),btn=document.getElementById('playBtn'),rate=document.getElementById('rate');
-let playing=false;
-function toggleRead(){
-  if(playing){window.speechSynthesis.cancel();playing=false;btn.textContent="Start Reading Aloud";return;}
-  if(!b.value.trim())return;
-  const ut=new SpeechSynthesisUtterance(b.value);
-  ut.rate=parseFloat(rate.value);
-  ut.onend=()=>{playing=false;btn.textContent="Start Reading Aloud";};
-  window.speechSynthesis.speak(ut);
-  playing=true;
-  btn.textContent="Stop Reading";
-}
+(function () {
+  'use strict';
+  var box = document.getElementById('vpr-box');
+  var rate = document.getElementById('vpr-rate');
+  var rateOut = document.getElementById('vpr-rateout');
+  var play = document.getElementById('vpr-play');
+  var pause = document.getElementById('vpr-pause');
+  var stop = document.getElementById('vpr-stop');
+  var status = document.getElementById('vpr-status');
+  var unsupported = document.getElementById('vpr-unsupported');
+  var utterance = null;
+  var state = 'idle';
+
+  var speech = window.speechSynthesis;
+  if (!speech || typeof window.SpeechSynthesisUtterance !== 'function') {
+    unsupported.hidden = false;
+    play.disabled = true;
+    pause.disabled = true;
+    stop.disabled = true;
+  }
+
+  function refresh() {
+    var words = (box.value.match(/[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu) || []).length;
+    var unit = document.getElementById('vpr-words-label').textContent;
+    document.getElementById('vpr-words').textContent = words.toLocaleString() + ' ' + unit;
+  }
+
+  function setState(next) {
+    state = next;
+    play.disabled = state === 'speaking' || state === 'paused';
+    stop.disabled = state === 'idle';
+    pause.setAttribute('aria-pressed', state === 'paused' ? 'true' : 'false');
+    function label(id) {
+      var el = document.getElementById(id);
+      return el ? el.textContent : '';
+    }
+    if (state === 'idle') status.textContent = '';
+    if (state === 'speaking') status.textContent = label('vpr-reading-label');
+    if (state === 'paused') status.textContent = label('vpr-paused-label');
+  }
+
+  function speak() {
+    if (!speech) return;
+    var text = box.value.trim();
+    if (!text) { box.focus(); return; }
+    speech.cancel();
+    utterance = new SpeechSynthesisUtterance(text);
+    utterance.rate = parseFloat(rate.value) || 1;
+    utterance.onend = function () { utterance = null; setState('idle'); };
+    utterance.onerror = function () { utterance = null; setState('idle'); };
+    speech.speak(utterance);
+    setState('speaking');
+  }
+
+  play.addEventListener('click', speak);
+
+  pause.addEventListener('click', function () {
+    if (!speech) return;
+    if (state === 'speaking') { speech.pause(); setState('paused'); }
+    else if (state === 'paused') { speech.resume(); setState('speaking'); }
+  });
+
+  stop.addEventListener('click', function () {
+    if (!speech) return;
+    speech.cancel();
+    utterance = null;
+    setState('idle');
+  });
+
+  rate.addEventListener('input', function () {
+    rateOut.textContent = parseFloat(rate.value).toFixed(1) + '×';
+  });
+
+  box.addEventListener('input', refresh);
+  window.addEventListener('beforeunload', function () { if (speech) speech.cancel(); });
+  refresh();
+})();
 </script>
 </body>
 </html>

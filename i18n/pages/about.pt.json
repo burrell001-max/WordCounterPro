@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Sobre WordCounterPro",
+  "description": "WordCounterPro é um contador de palavras privado e gratuito criado para escritores, estudantes e editores. Saiba o que faz, como funciona e como é financiado.",
+  "ogTitle": "Sobre WordCounterPro",
+  "ogDescription": "WordCounterPro é um contador de palavras privado e gratuito criado para escritores, estudantes e editores. Saiba o que faz, como funciona e como é financiado."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Sobre WordCounterPro</h1>\r\n<p class=\"lead\">WordCounterPro é uma ferramenta de escrita gratuita que mostra os números atrás do texto enquanto você digita.</p>\r\n<h2>Por que existe</h2>\r\n<p>As pessoas verificam a contagem de palavras constantemente: estudantes em relação aos limites das redações, profissionais de marketing em relação aos limites de caracteres, editores em relação a um briefing. A maioria dos contadores faz o trabalho básico e para. Queríamos um local que também cuidasse das tarefas seguintes, como organizar o texto colado, definir um intervalo-alvo, ouvir seu rascunho ser lido em voz alta e verificar se todas as suas frases soam iguais.</p>\r\n<h2>Privado por design</h2>\r\n<p>A contagem e a análise são executadas no seu navegador. Sua escrita não é carregada em nossos servidores e não há contas. Os documentos salvos ficam no armazenamento local do seu navegador em seu próprio dispositivo e você pode excluí-los a qualquer momento.</p>\r\n<h2>O que não faz</h2>\r\n<p>Contagens, estimativas e destaques do WordCounterPro. Não verifica gramática, ortografia ou plágio, pois estes necessitam de serviços externos que teriam que receber seu texto. O nível de leitura, o tempo de leitura e a pontuação de fluxo são estimativas, e as contagens podem diferir ligeiramente de outras ferramentas porque não existe uma definição oficial única de uma palavra.</p>\r\n<h2>Como o site é financiado</h2>\r\n<p>A ferramenta é de uso gratuito. Para cobrir o tempo de hospedagem e desenvolvimento, o site poderá exibir publicidade do Google AdSense. Os anúncios nunca leem seu texto. Consulte nossa <a href=\"privacy.html\">política de privacidade</a> para saber como funcionam os cookies de publicidade e como desativar anúncios personalizados.</p>\r\n<h2>Quem escreve aqui</h2>\n<p>As ferramentas e guias são escritos e mantidos por Kent Williams. Cada guia é verificado em relação à ferramenta que descreve, e os números citados (velocidade de leitura, limites de caracteres, tamanhos de página) são declarados com suas suposições para que você possa julgá-los. Os guias são revisados ​​quando uma plataforma altera seus limites, e a data no topo de cada artigo mostra a última revisão.</p>\n<h2>Como mantemos a precisão</h2>\n<p>As contagens são estimativas por definição: não existe uma definição oficial única de uma palavra e as fórmulas de legibilidade foram projetadas para o inglês. Onde um número depende de uma escolha, como palavras por página ou palavras por minuto, você pode alterá-lo em Configurações e a página indica qual valor foi usado. Se você encontrar algo que parece errado, o <a href=\"contact.html?type=bug\">formulário de relatório de bug</a> é a maneira mais rápida de nos informar.</p>\n<h2>Entre em contato</h2>\r\n<p>Perguntas, ideias e relatórios de bugs são bem-vindos na <a href=\"contact.html\">página de contato</a>.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Um contador de palavras privado e gratuito que é executado no seu navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Ligações</p><span class=\"fl\"><a href=\"about.html\">sobre nós</a> | <a href=\"sitemap.html\">mapa do site</a> | <a href=\"terms.html\">termos de uso</a> | <a href=\"privacy.html\">política de privacidade</a> | <a href=\"contact.html\">contato</a> | <a href=\"contact.html?type=bug\">relatar um bug</a> | <a href=\"tools.html\">mais ferramentas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

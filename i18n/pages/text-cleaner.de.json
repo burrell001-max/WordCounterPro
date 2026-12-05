@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Textreiniger – Überschüssige Leerzeichen und Leerzeilen entfernen | WordCounterPro",
+  "description": "Bereinigen Sie eingefügten Text: Reduzieren Sie wiederholte Leerzeichen, kürzen Sie Linienränder, entfernen Sie Leerzeilen, HTML-Tags, doppelte Zeilen und Emojis. Kostenlos, privat und browserbasiert.",
+  "ogTitle": "Textreiniger – Entfernen Sie zusätzliche Leerzeichen und Leerzeilen",
+  "ogDescription": "Bereinigen Sie eingefügten Text mit einem Klick: wiederholte Leerzeichen, Leerzeilen, HTML-Tags, geschweifte Anführungszeichen, doppelte Zeilen und Emojis. Kostenlos und privat.",
+  "twitterTitle": "Textreiniger – WordCounterPro",
+  "twitterDescription": "Entfernen Sie zusätzliche Leerzeichen, Leerzeilen, HTML-Tags und doppelte Zeilen aus eingefügtem Text."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Textreiniger</h1>\n    <p>Entfernen Sie unerwünschte Formatierungen aus eingefügtem Text: wiederholte Leerzeichen, Leerzeilen, HTML-Tags, geschweifte Anführungszeichen, doppelte Zeilen und Emojis. Nichts verlässt Ihren Browser.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So verwenden Sie den Textreiniger</h2>\n    <p>Aus PDFs, E-Mails, Webseiten und alten Dokumenten kopierter Text weist häufig zusätzliche Leerzeichen, vereinzelte Tabulatoren und große Lücken zwischen den Absätzen auf. Der Textreiniger schafft hier Ordnung. Es ändert nur Leerzeichen und Unordnung, niemals Ihre Worte, und es läuft in Ihrem Browser, sodass Ihr Text nicht an unsere Server gesendet wird.</p>\n    <ol>\n      <li><strong>Fügen Sie Ihren Text</strong> in das Feld oben ein.</li>\n      <li><strong>Klicken Sie auf die gewünschten Aufräumarbeiten.</strong> Die ersten drei sind standardmäßig aktiviert: wiederholte Leerzeichen, Zeilenränder und Leerzeilen.</li>\n      <li><strong>Klicken Sie auf Text bereinigen.</strong> Verwenden Sie die beiden Verknüpfungsschaltflächen, wenn Sie nur eine Aufgabe erledigen müssen.</li>\n      <li><strong>Überprüfen Sie das Ergebnis</strong> und klicken Sie dann auf Text kopieren. Ein Rückgängigmachen ist nicht möglich. Bewahren Sie daher eine Kopie des Originals auf, falls Sie diese benötigen.</li>\n    </ol>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Was jede Option bewirkt</h2>\n    <table>\n      <thead><tr><th>Option</th><th>Was es bewirkt</th></tr></thead>\n      <tbody>\n        <tr><td>Reduzieren Sie wiederholte Leerzeichen</td><td>Ersetzt jede Reihe von Leerzeichen oder Tabulatoren durch ein einzelnes Leerzeichen. Zwei Leerzeichen nach einem Punkt werden zu einem, und ein Tabulator wird zu einem Leerzeichen. Zeilenumbrüche werden nicht berührt.</td></tr>\n        <tr><td>Leerzeichen an den Linienrändern kürzen</td><td>Entfernt Leerzeichen und Tabulatoren am Anfang und Ende jeder Zeile, einschließlich Einrückungen.</td></tr>\n        <tr><td>Leerzeilen entfernen</td><td>Löscht leere Zeilen vollständig, einschließlich der einzelnen Leerzeile zwischen Absätzen. Lassen Sie es weg, wenn Sie Absatzumbrüche benötigen.</td></tr>\n        <tr><td>Entfernen Sie alle Zeilenumbrüche</td><td>Fügt den Text zu einem Absatz zusammen. Nützlich, wenn jede Zeile einer PDF-Einfügung mit einem Umbruch endet.</td></tr>\n        <tr><td></td><td>Wandelt typografische Anführungszeichen, Bindestriche und Ellipsen in einfache Tastaturzeichen um.</td></tr>\n        <tr><td>Entfernen Sie HTML-Tags</td><td>Entfernt Tags wie <code><p></code> und <code><br></code>, behält aber die Wörter dazwischen bei.</td></tr>\n        <tr><td>Entfernen Sie doppelte Zeilen</td><td>Behält das erste Auftreten jeder Zeile bei und löscht später exakte Wiederholungen.</td></tr>\n        <tr><td>Emoji entfernen</td><td>Löscht Emojis und piktografische Symbole und hinterlässt Buchstaben, Zahlen und Satzzeichen.</td></tr>\n      </tbody>\n    </table>\n    <h3>Was es nicht tut</h3>\n    <ul>\n      <li><strong>Es korrigiert weder Rechtschreibung noch Grammatik.</strong> Es ändert nur das Layout und die Zeichen, die Sie entfernen möchten.</li>\n      <li><strong>Es wird möglicherweise nicht jedes unsichtbare Zeichen erfasst.</strong> Sonderzeichen wie geschützte Leerzeichen in der Mitte einer Zeile können die Reinigung überleben.</li>\n      <li><strong>Die Formatierung wird nicht fortgesetzt.</strong> Das Feld enthält reinen Text, daher sind Fettschrift, Kursivschrift und Links beim Einfügen bereits verschwunden.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Verändert der Textreiniger meine Wörter?</h3>\n    <p>Nein. Es werden nur Leerzeichen, Tabulatoren, Leerzeilen und Abstände an den Zeilenrändern geändert. Ihre Wörter und Zeichensetzung bleiben gleich.</p>\n    <h3>Warum sind einige meiner Zeilenumbrüche immer noch vorhanden?</h3>\n    <p>Das Tool reduziert Leerzeilen, entfernt jedoch keine Zeilenumbrüche innerhalb eines Absatzes, es sei denn, Sie aktivieren die Option „Alle Zeilenumbrüche entfernen“.</p>\n    <h3>Ändert sich durch die Reinigung meine Wortzahl?</h3>\n    <p>Ihre Wortanzahl bleibt gleich, da sich keine Wörter ändern, aber Ihre Zeichenanzahl kann sinken, weil zusätzliche Leerzeichen entfernt werden.</p>\n    <h3>Entfernt es Fett- und Kursivschrift oder Links?</h3>\n    <p>Das Feld enthält reinen Text, sodass beim Einfügen bereits Formatierungen wie Fett- und Kursivschrift und Links gelöscht werden. Nur der Text selbst bleibt übrig.</p>\n    <h3>Kann ich die Reinigung rückgängig machen?</h3>\n    <p>Auf dieser Seite gibt es keine Schaltfläche zum Rückgängigmachen. Kopieren Sie Ihren Originaltext vor der Reinigung, wenn Sie ihn behalten möchten.</p>\n    <h3>Wird mein Text hochgeladen oder gespeichert?</h3>\n    <p>Nein. Die Bereinigung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server oder speichert ihn.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Weitere Schreibwerkzeuge</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – Anzahl, Lesezeit, Leseniveau und Flow-Score.</li>\n      <li><a href=\"case-converter.html\">Groß-/Kleinschreibung</a> – Text in Großbuchstaben, Kleinbuchstaben, Titel- oder Satzbuchstaben umwandeln.</li>\n      <li><a href=\"goal-tracker.html\">Zielverfolgung</a> – Verfolgen Sie ein Wortanzahlziel.</li>\n      <li><a href=\"keyword-density-analyzer.html\">Keyword Density Analyzer</a> – Wiederholung nach der Reinigung prüfen.</li>\n      <li><a href=\"voice-proofreader.html\">Sprachkorrektor</a> – Hören Sie sich Ihre Texte vorlesen.</li>\n    </ul>\n    <h3>Lesenswerte Ratgeber</h3>\n    <ul>\n      <li><a href=\"blog-cutting-word-limits.html\">Einen Entwurf auf eine strikte Wortbeschränkung kürzen</a></li>\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Keyword-Stuffing vermeiden</a></li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Free browser-based text cleaner for extra spaces, blank lines, HTML tags, duplicate lines and emoji.": "Kostenloser browserbasierter Textreiniger für zusätzliche Leerzeichen, Leerzeilen, HTML-Tags, doppelte Zeilen und Emojis.",
+  "Text Cleaner": "Textreiniger",
+  "No. Cleaning happens in your browser, and this page does not send your text to our servers or save it.": "Nein. Die Bereinigung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server oder speichert ihn.",
+  "Is my text uploaded or saved?": "Wird mein Text hochgeladen oder gespeichert?",
+  "There is no undo button on this page. Copy your original text before cleaning if you want to keep it.": "Auf dieser Seite gibt es keine Schaltfläche zum Rückgängigmachen. Kopieren Sie Ihren Originaltext vor der Reinigung, wenn Sie ihn behalten möchten.",
+  "Can I undo the cleaning?": "Kann ich die Reinigung rückgängig machen?",
+  "The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.": "Das Feld enthält reinen Text, sodass beim Einfügen bereits Formatierungen wie Fett- und Kursivschrift und Links gelöscht werden. Nur der Text selbst bleibt übrig.",
+  "Does it remove bold, italics or links?": "Entfernt es Fett- und Kursivschrift oder Links?",
+  "Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.": "Ihre Wortanzahl bleibt gleich, da sich keine Wörter ändern, aber Ihre Zeichenanzahl kann sinken, weil zusätzliche Leerzeichen entfernt werden.",
+  "Will cleaning change my word count?": "Ändert sich durch die Reinigung meine Wortzahl?",
+  "The tool reduces runs of blank lines but does not remove line breaks inside a paragraph unless you tick Remove all line breaks.": "Das Tool reduziert Leerzeilen, entfernt jedoch keine Zeilenumbrüche innerhalb eines Absatzes, es sei denn, Sie aktivieren die Option „Alle Zeilenumbrüche entfernen“.",
+  "Why are some of my line breaks still there?": "Warum sind einige meiner Zeilenumbrüche immer noch vorhanden?",
+  "No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.": "Nein. Es werden nur Leerzeichen, Tabulatoren, Leerzeilen und Abstände an den Zeilenrändern geändert. Ihre Wörter und Zeichensetzung bleiben gleich.",
+  "Does the Text Cleaner change my words?": "Verändert der Text Cleaner meine Wörter?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

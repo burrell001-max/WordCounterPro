@@ -1,26 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Word Counter & Character Counter – WordCounterPro</title>
 <meta name="description" content="Free online word counter and character counter. Count words, characters, sentences and paragraphs as you type, with reading time, keyword density, goals and Flow Score.">
-<link rel="canonical" href="https://YOUR-DOMAIN.com/index.html">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/index.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#14213d">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:title" content="Word Counter & Character Counter – WordCounterPro">
 <meta property="og:description" content="Free online word counter and character counter. Count words, characters, sentences and paragraphs as you type, with reading time, keyword density, goals and Flow Score.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://YOUR-DOMAIN.com/index.html">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/index.html">
 <meta property="og:site_name" content="WordCounterPro">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
 <script src="assets/site.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "WordCounterPro", "url": "https://YOUR-DOMAIN.com/", "description": "Free online word counter and character counter with reading time, keyword density, Flow Score, goals, find and replace, and voice tools. Runs in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "WordCounterPro", "url": "https://burrell001-max.github.io/WordCounterPro/", "description": "Free online word counter and character counter with reading time, keyword density, Flow Score, goals, find and replace, and voice tools. Runs in your browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does WordCounterPro count words?", "acceptedAnswer": {"@type": "Answer", "text": "A word is any run of letters or digits, and it may include apostrophes and hyphens inside it. So “don’t” and “well-known” each count as one word. Numbers such as 2026 count as words too."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Counting, Flow Score, find and replace, PDF creation and every other tool run in your browser. Your text is not sent to our servers. The one exception is the optional Talk to Type feature, which uses your browser’s own speech service. See the privacy policy for details."}}, {"@type": "Question", "name": "Where are my documents saved?", "acceptedAnswer": {"@type": "Answer", "text": "With auto-save on, your documents are stored in your browser’s local storage on this device. Clearing your browser data or switching browsers or devices means they won’t be there. Download a .txt or PDF copy of anything important."}}, {"@type": "Question", "name": "How is reading time worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Reading time divides your word count by a reading speed of 238 words per minute, a commonly used average for silent reading. Speaking time uses 150 words per minute and handwriting time uses 20. You can change all three in Settings."}}, {"@type": "Question", "name": "What is the Flow Score?", "acceptedAnswer": {"@type": "Answer", "text": "Flow Score looks at how much your sentence lengths vary across six length bands, and penalises long runs of similar-length sentences. A high score means a varied rhythm. It is a rough guide to readability, not a grade."}}, {"@type": "Question", "name": "What is the publisher word count?", "acceptedAnswer": {"@type": "Answer", "text": "Some publishers and editors estimate length from characters instead of counting words, using characters with spaces divided by six. It can differ from the normal word count, so it is shown as a separate figure in the Details panel."}}, {"@type": "Question", "name": "Does it check grammar or plagiarism?", "acceptedAnswer": {"@type": "Answer", "text": "No. Those checks need outside services that would have to receive your text. WordCounterPro focuses on counting, timing, keyword density and sentence rhythm."}}]}</script>
 </head>
 <body>
@@ -45,26 +47,53 @@
  <symbol id="i-clr" viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></symbol>
 </svg>
 
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
 <nav aria-label="Main"><div>
-  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small>Every Word Counts</small></a>
-  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
   <div class="navlinks" id="navlinks">
-    <a href="index.html">Home</a><a href="blog.html">Blog</a>
-    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true">More ▾</button>
-      <ul><li><a href="tools.html">More tools</a></li><li><a href="index.html#how">How it works</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html?type=bug">Report a bug</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="tools.html" data-i18n="nav.tools.all">More tools</a></li>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul></div>
   </div>
 </div></nav>
 
 <main class="wrap" id="main">
-<h1 class="pagetitle">Word Counter &amp; Character Counter</h1>
+<h1 class="pagetitle" data-i18n="home.h1">Word Counter &amp; Character Counter</h1>
+<div class="quicktools" role="navigation" aria-label="Main tools" data-i18n-aria-label="quicktools.label">
+  <a class="qt" href="#editor" aria-current="page" data-focus-editor><strong data-i18n="tool.counter">Word &amp; character counter</strong><span data-i18n="tool.counter.hint">Live counts, reading time, Flow Score</span></a>
+  <a class="qt" href="keyword-density-analyzer.html"><strong data-i18n="tool.keyword">Keyword density</strong><span data-i18n="tool.keyword.hint">Repeated words and phrases</span></a>
+  <a class="qt" href="readability-score-calculator.html"><strong data-i18n="tool.readability">Readability score</strong><span data-i18n="tool.readability.hint">Flesch, Fog, SMOG and ARI</span></a>
+  <a class="qt" href="case-converter.html"><strong data-i18n="tool.case">Case &amp; text cleaner</strong><span data-i18n="tool.case.hint">Fix capitals and stray formatting</span></a>
+</div>
+
 <div class="top">
   <div class="big" aria-live="polite"><span id="hw">0</span> <span class="u">words</span> <span id="hc">0</span> <span class="u">characters</span></div>
   <p>Type or paste below. Counting happens in your browser only.</p>
 </div>
 <div class="layout">
 <div>
-<section class="card" aria-label="Editor">
+<section class="card" id="editor" aria-label="Editor">
   <div class="tools" role="toolbar" aria-label="Editor tools">
     <button id="paste"><svg class="i"><use href="#i-paste"/></svg>Paste</button>
     <button id="upload"><svg class="i"><use href="#i-upload"/></svg>Upload</button>
@@ -119,7 +148,7 @@
   <div class="adslot" data-slot="sidebar" aria-label="Advertisement"><small>Advertisement</small></div>
 </aside>
 </div>
-<div class="seo">
+<div class="seo" data-i18n-region="seo">
 <article class="card" id="whatis">
   <h2>A free word counter and character counter for writers</h2>
   <p class="lead">Paste or type your text above and WordCounterPro shows your word count, character count, sentences and paragraphs immediately, with no sign-up.</p>
@@ -148,9 +177,9 @@
 </article>
 </div>
 </main>
-<footer><div>
-  <section><h4>WordCounterPro</h4><p>A free, private word counter that runs in your browser. &copy; <span data-year>2026</span> WordCounterPro.</p></section>
-  <section><h4>Links</h4><span class="fl"><a href="about.html">about us</a> | <a href="sitemap.html">sitemap</a> | <a href="terms.html">terms of use</a> | <a href="privacy.html">privacy policy</a> | <a href="contact.html">contact</a> | <a href="contact.html?type=bug">report a bug</a> | <a href="tools.html">more tools</a></span></section>
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p>A free, private word counter that runs in your browser. &copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh">Links</p><span class="fl"><a href="about.html">about us</a> | <a href="sitemap.html">sitemap</a> | <a href="terms.html">terms of use</a> | <a href="privacy.html">privacy policy</a> | <a href="contact.html">contact</a> | <a href="contact.html?type=bug">report a bug</a> | <a href="tools.html">more tools</a></span></section>
 </div></footer>
 
 
@@ -207,7 +236,7 @@
   <label style="margin-top:14px">Show in the Details panel</label><div class="setgrid" id="setdetails"></div>
   <div class="acts"><button class="line" id="setreset">Reset to defaults</button><button class="solid" id="setok">Done</button></div></dialog>
 
-<div id="printarea"><h1 id="ptitle"></h1><div id="pbody"></div></div>
+<div id="printarea"><p class="ptitle" id="ptitle"></p><div id="pbody"></div></div>
 <input type="file" id="file" accept=".txt,.text,.md,text/plain" hidden>
 
 <script src="assets/app.js"></script>

@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Conversor de mayúsculas y minúsculas, mayúsculas y títulos | Contador de palabrasPro",
+  "description": "Convierta texto a MAYÚSCULAS, minúsculas, título o oración con un solo clic. Gratis, privado y se ejecuta en tu navegador sin cargar una palabra.",
+  "ogTitle": "Convertidor de mayúsculas y minúsculas, mayúsculas y minúsculas",
+  "ogDescription": "Convierta texto a MAYÚSCULAS, minúsculas, título o oración con un solo clic. Gratis, privado y basado en navegador.",
+  "twitterTitle": "Conversor de casos – WordCounterPro",
+  "twitterDescription": "Cambie el texto a mayúsculas, minúsculas, título o oración con un solo clic."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Convertidor de cajas</h1>\r\n    <p>Pegue su texto y haga clic en un botón para cambiar su capitalización al instante. MAYÚSCULAS, minúsculas, título y oración, todo en su navegador.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Cómo utilizar el convertidor de casos</h2>\r\n    <p>El convertidor cambia las mayúsculas de su texto con un solo clic. Úselo para corregir un párrafo escrito con Bloq Mayús activado, dar formato a un título o hacer que el texto de diferentes fuentes sea coherente. La conversión ocurre en su navegador y el texto que ingresa no se envía a nuestros servidores.</p>\r\n    <ol>\r\n      <li><strong>Agrega tu texto.</strong> Escríbelo o pégalo en el cuadro de arriba.</li>\r\n      <li><strong>Haga clic en un botón de mayúsculas y minúsculas.</strong> Elija MAYÚSCULAS, minúsculas, título o oración. El texto del cuadro se reemplaza de inmediato.</li>\r\n      <li><strong>Comprueba el resultado.</strong> No hay un botón para deshacer, así que guarda una copia del texto original si quieres recuperarlo.</li>\r\n      <li><strong>Cópialo.</strong> Haz clic en Copiar texto para colocar el texto convertido en tu portapapeles y luego pégalo donde lo necesites.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Qué hace cada opción</h2>\r\n    <table>\r\n      <thead><tr><th>Botón</th><th>Resultado</th></tr></thead>\r\n      <tbody>\r\n        <tr><td>MAYÚSCULAS</td><td>Cada letra se convierte en mayúscula.</td></tr>\r\n        <tr><td>minúscula</td><td>Cada letra se convierte en una letra minúscula.</td></tr>\r\n        <tr><td>Caso de título</td><td>Primero convierte todo a minúsculas y luego pone en mayúscula la primera letra de cada palabra, incluidas palabras cortas como \"y\", \"de\" y \"the\". Cada parte de una palabra con guión también está en mayúscula.</td></tr>\r\n        <tr><td>Caso de sentencia</td><td>Primero convierte todo a minúsculas, luego pone en mayúscula la primera letra del texto y de cada oración que sigue a un punto, signo de interrogación o de exclamación.</td></tr>\r\n      </tbody>\r\n    </table>\r\n    <h3>Cosas que hay que comprobar después de la conversión</h3>\r\n    <ul>\r\n      <li><strong>Palabras pequeñas en los títulos.</strong> Las guías de estilo como AP, APA y Chicago mantienen las palabras cortas como “a”, “the” y “of” en minúsculas. Esta herramienta pone en mayúscula cada palabra, así que ajústalas manualmente si tu guía de estilo así lo requiere.</li>\r\n      <li><strong>Nombres y acrónimos.</strong> Las oraciones se escriben en minúsculas antes de que comience la oración en mayúscula, por lo que los nombres, lugares, acrónimos como NASA y la palabra \"I\" deberán volver a escribirse en mayúsculas.</li>\r\n      <li><strong>Reglas de idioma.</strong> La herramienta funciona con letras de muchos alfabetos, pero no aplica reglas de mayúsculas y minúsculas específicas del idioma.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Preguntas frecuentes</h2>\r\n    <h3>¿Cuál es la diferencia entre el caso de título y el caso de sentencia?</h3>\r\n    <p>Título Caso pone en mayúscula la primera letra de cada palabra, como en un título. El caso de la oración escribe en mayúscula solo la primera palabra de cada oración, como en la escritura normal.</p>\r\n    <h3>¿El título escribe en mayúscula palabras como “y” y “el”?</h3>\r\n    <p>Sí. Esta herramienta pone en mayúscula cada palabra. Si su guía de estilo mantiene las palabras pequeñas en minúsculas, cámbielas manualmente después de la conversión.</p>\r\n    <h3>¿Puedo deshacer una conversión?</h3>\r\n    <p>No hay ningún botón para deshacer en esta página. Copie su texto original en algún lugar antes de convertirlo si desea conservarlo.</p>\r\n    <h3>¿Mi texto se carga o almacena?</h3>\r\n    <p>No. La conversión se ejecuta en su navegador y esta página no envía su texto a nuestros servidores ni lo guarda.</p>\r\n    <h3>¿Por qué los nombres y siglas se ponen en minúsculas después de la oración?</h3>\r\n    <p>La herramienta pone todo el texto en minúsculas primero y luego pone en mayúscula el inicio de las oraciones, por lo que cualquier cosa que deba escribirse en mayúscula a mitad de la oración, como nombres y acrónimos, debe arreglarse a mano.</p>\r\n    <h3>¿Funciona con idiomas distintos al inglés?</h3>\r\n    <p>Funciona con letras de muchos alfabetos, pero no aplica reglas especiales de mayúsculas y minúsculas que tienen algunos idiomas. Verifique el resultado si convierte texto que no está en inglés.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Más herramientas de escritura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a>: cuenta, tiempo de lectura, nivel de lectura y puntuación de flujo a medida que escribe.</li>\r\n      <li><a href=\"text-cleaner.html\">Limpiador de texto</a> – elimina espacios adicionales, líneas en blanco y etiquetas HTML.</li>\r\n      <li><a href=\"goal-tracker.html\">Rastreador de objetivos</a>: realiza un seguimiento de un objetivo de conteo de palabras con una barra de progreso en vivo.</li>\r\n      <li><a href=\"voice-proofreader.html\">Corrector de pruebas por voz</a>: escuche su escritura leída en voz alta.</li>\r\n      <li><a href=\"case-converter.html\">Convertidor de casos</a> – la página en la que se encuentra.</li>\r\n    </ul>\r\n    <h3>Guías que vale la pena leer</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Recortar un borrador a un límite estricto de palabras</a></li>\r\n      <li><a href=\"blog-sentence-flow-rhythm.html\">Usando Flow Score para arreglar la escritura monótona</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Free browser-based case converter for uppercase, lowercase, Title Case and Sentence case.": "Conversor de mayúsculas, minúsculas, títulos y oraciones gratuito basado en navegador.",
+  "Case Converter": "Convertidor de cajas",
+  "It works with letters from many alphabets, but it does not apply special casing rules that some languages have. Check the result if you convert non-English text.": "Funciona con letras de muchos alfabetos, pero no aplica reglas especiales de mayúsculas y minúsculas que tienen algunos idiomas. Verifique el resultado si convierte texto que no está en inglés.",
+  "Does it work with languages other than English?": "¿Funciona con idiomas distintos al inglés?",
+  "The tool lowercases all text first and then capitalises sentence starts, so anything that should be capitalised mid-sentence, such as names and acronyms, needs fixing by hand.": "La herramienta pone todo el texto en minúsculas primero y luego pone en mayúscula el inicio de las oraciones, por lo que cualquier cosa que deba escribirse en mayúscula a mitad de la oración, como nombres y acrónimos, debe arreglarse a mano.",
+  "Why did names and acronyms turn lowercase after Sentence case?": "¿Por qué los nombres y siglas se ponen en minúsculas después de la oración?",
+  "No. The conversion runs in your browser, and this page does not send your text to our servers or save it.": "No. La conversión se ejecuta en su navegador y esta página no envía su texto a nuestros servidores ni lo guarda.",
+  "Is my text uploaded or stored?": "¿Mi texto se carga o almacena?",
+  "There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it.": "No hay ningún botón para deshacer en esta página. Copie su texto original en algún lugar antes de convertirlo si desea conservarlo.",
+  "Can I undo a conversion?": "¿Puedo deshacer una conversión?",
+  "Yes. This tool capitalises every word. If your style guide keeps small words lowercase, change them manually after converting.": "Sí. Esta herramienta pone en mayúscula cada palabra. Si su guía de estilo mantiene las palabras pequeñas en minúsculas, cámbielas manualmente después de la conversión.",
+  "Does Title Case capitalise words like and and the?": "¿El título escribe en mayúscula palabras como y y el?",
+  "Title Case capitalises the first letter of every word, as in a headline. Sentence case capitalises only the first word of each sentence, as in normal writing.": "Título Caso pone en mayúscula la primera letra de cada palabra, como en un título. El caso de la oración escribe en mayúscula solo la primera palabra de cada oración, como en la escritura normal.",
+  "What is the difference between Title Case and Sentence case?": "¿Cuál es la diferencia entre el caso de título y el caso de sentencia?",
+  "All tools": "Todas las herramientas"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Seguimiento de objetivos de escritura: barra de progreso de recuento de palabras en vivo | Contador de palabrasPro",
+  "description": "Establece un objetivo de recuento de palabras y observa cómo se llena la barra de progreso en vivo mientras escribes. Gratis, privado, sin registro y se ejecuta completamente en su navegador.",
+  "ogTitle": "Seguimiento de objetivos de escritura: barra de progreso de recuento de palabras en vivo",
+  "ogDescription": "Establece un objetivo de recuento de palabras y observa cómo se llena la barra de progreso en vivo mientras escribes. Gratis, privado y basado en navegador.",
+  "twitterTitle": "Seguimiento de objetivos de escritura – WordCounterPro",
+  "twitterDescription": "Establece una palabra objetivo y observa cómo se llena la barra de progreso en vivo a medida que escribes."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Seguimiento de objetivos de escritura</h1>\r\n    <p>Establezca la cantidad de palabras que desea escribir y observe cómo se llena la barra de progreso a medida que escribe. Sin registro, sin carga, sin copia guardada en nuestros servidores.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Cómo utilizar el rastreador de objetivos</h2>\r\n    <p>El rastreador de objetivos convierte un recuento de palabras en un objetivo que puedes ver. Establezca la cantidad de palabras que desea escribir y luego observe cómo se llena la barra de progreso a medida que escribe. Se ejecuta en su navegador y no envía su texto a nuestros servidores.</p>\r\n    <ol>\r\n      <li><strong>Ingresa tu palabra objetivo.</strong> El valor predeterminado es 500. Usa un número superior a cero.</li>\r\n      <li><strong>Empieza a escribir o pega tu texto.</strong> La línea de estado se actualiza en vivo, mostrando tus palabras, tu objetivo y el porcentaje completado.</li>\r\n      <li><strong>Mira la barra.</strong> Cuando esté llena, habrás alcanzado tu objetivo. Si sigues escribiendo, el recuento de palabras sigue aumentando, pero el porcentaje se detiene en el 100%.</li>\r\n      <li><strong>Copia tu trabajo antes de irte.</strong> Esta página no guarda tu texto ni tu objetivo, por lo que al actualizarla o cerrarla se borra todo. Para documentos guardados automáticamente, utilice el <a href=\"index.html\">editor principal</a>.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Cómo se cuentan las palabras</h2>\r\n    <p>El rastreador de objetivos cuenta las palabras de la misma manera que el contador principal de WordCounterPro. Una palabra comienza con una letra o un número y puede incluir apóstrofes y guiones, por lo que \"no\" y \"conocido\" cuentan como una sola palabra. Otra puntuación finaliza una palabra, por lo que un número como 3,5 o una dirección web se cuentan como varias palabras.</p>\r\n    <p>Otros programas pueden contar de manera diferente, por lo que si trabaja con un límite estricto establecido por una escuela, una editorial o un empleador, verifique cómo cuenta esa organización.</p>\r\n    <h3>Elegir una palabra objetivo</h3>\r\n    <ul>\r\n      <li><strong>250 palabras:</strong> un hábito diario suave, alrededor de uno o dos párrafos cortos.</li>\r\n      <li><strong>500 palabras:</strong> un objetivo diario fijo o una sección de publicación de blog.</li>\r\n      <li><strong>1000 palabras:</strong> un objetivo diario serio para escritores experimentados.</li>\r\n      <li><strong>1.667 palabras:</strong> el ritmo diario necesario para escribir un borrador de novela de 50.000 palabras en 30 días.</li>\r\n      <li><strong>Un límite de asignación:</strong> ingresa la longitud requerida y usa las guías a continuación para dividirla por sección.</li>\r\n    </ul>\r\n    <h3>Consejos</h3>\r\n    <ul>\r\n      <li><strong>Empieza con algo más pequeño de lo que crees.</strong> Una meta que cumples todos los días supera a una grande que te saltas.</li>\r\n      <li><strong>Establece un objetivo por sección.</strong> Nuestra guía para <a href=\"blog-improving-academic-essays.html\">estructurar ensayos académicos</a> muestra cómo presupuestar palabras en un ensayo.</li>\r\n      <li><strong>Úselo como límite.</strong> Si tiene un máximo, ingréselo como objetivo. Una barra completa significa que lo ha alcanzado, así que verifique el número en la línea de estado para ver si lo ha superado.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Preguntas frecuentes</h2>\r\n    <h3>¿El rastreador de objetivos guarda mi progreso?</h3>\r\n    <p>No. Su texto y destino no se guardan en esta página, así que copie su trabajo antes de cerrarlo o actualizarlo. El editor principal puede guardar automáticamente sus documentos en su navegador.</p>\r\n    <h3>¿Realiza un seguimiento de caracteres o páginas?</h3>\r\n    <p>No, esta herramienta solo rastrea palabras. El contador de palabras principal muestra caracteres, oraciones, párrafos y más.</p>\r\n    <h3>¿Por qué mi recuento es diferente al de otra herramienta?</h3>\r\n    <p>Las herramientas siguen diferentes reglas de conteo, especialmente para palabras con guiones, contracciones, números y símbolos. Verifique qué regla utiliza su escuela o editor.</p>\r\n    <h3>¿Qué pasa si supero mi objetivo?</h3>\r\n    <p>La barra permanece llena y el porcentaje permanece en 100%, pero el recuento de palabras en la línea de estado sigue aumentando, para que puedas ver qué tan avanzado estás.</p>\r\n    <h3>¿Qué pasa si dejo el objetivo vacío o lo pongo a cero?</h3>\r\n    <p>El rastreador lo trata como un objetivo de 1, por lo que la barra se llenará tan pronto como escriba una palabra. Ingrese un número superior a cero para un objetivo útil.</p>\r\n    <h3>¿Está subido mi texto?</h3>\r\n    <p>No. El recuento se realiza en su navegador y esta página no envía su texto a nuestros servidores.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Más herramientas de escritura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a> – recuentos, caracteres, nivel de lectura, puntuación de flujo y documentos guardados.</li>\r\n      <li><a href=\"case-converter.html\">Convertidor de casos</a> – cambiar la capitalización.</li>\r\n      <li><a href=\"text-cleaner.html\">Limpiador de texto</a> – elimina espacios y líneas en blanco adicionales.</li>\r\n      <li><a href=\"voice-proofreader.html\">Corrector de pruebas por voz</a>: escuche su escritura leída en voz alta.</li>\r\n      <li><a href=\"manuscript-length-converter.html\">Convertidor de longitud de manuscritos</a> – convierte un recuento de palabras en páginas y tiempo de lectura.</li>\r\n    </ul>\r\n    <h3>Guías que vale la pena leer</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Recortar un borrador a un límite estricto de palabras</a></li>\r\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">¿Cuánto tiempo debe durar una publicación de blog para SEO?</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Free browser-based writing goal tracker with a live word-count progress bar.": "Seguimiento gratuito de objetivos de escritura basado en navegador con una barra de progreso de conteo de palabras en vivo.",
+  "Writing Goal Tracker": "Seguimiento de objetivos de escritura",
+  "No. The count happens in your browser, and this page does not send your text to our servers.": "No. El recuento se realiza en su navegador y esta página no envía su texto a nuestros servidores.",
+  "Is my text uploaded?": "¿Está subido mi texto?",
+  "The tracker treats it as a target of 1, so the bar fills as soon as you write a word. Enter a number above zero for a useful goal.": "El rastreador lo trata como un objetivo de 1, por lo que la barra se llena tan pronto como escribes una palabra. Ingrese un número superior a cero para un objetivo útil.",
+  "What if I leave the target empty or set it to zero?": "¿Qué pasa si dejo el objetivo vacío o lo pongo a cero?",
+  "The bar stays full and the percentage stays at 100 percent, but the word count in the status line keeps rising, so you can see how far over you are.": "La barra permanece llena y el porcentaje permanece en 100 por ciento, pero el recuento de palabras en la línea de estado sigue aumentando, para que puedas ver qué tan avanzado estás.",
+  "What happens if I go over my target?": "¿Qué pasa si supero mi objetivo?",
+  "Tools follow different counting rules, especially for hyphenated words, contractions, numbers and symbols. Check which rule your school or publisher uses.": "Las herramientas siguen diferentes reglas de conteo, especialmente para palabras con guiones, contracciones, números y símbolos. Verifique qué regla utiliza su escuela o editor.",
+  "Why is my count different from another tool?": "¿Por qué mi recuento es diferente al de otra herramienta?",
+  "No, this tool tracks words only. The main word counter shows characters, sentences, paragraphs and more.": "No, esta herramienta solo rastrea palabras. El contador de palabras principal muestra caracteres, oraciones, párrafos y más.",
+  "Does it track characters or pages?": "¿Realiza un seguimiento de caracteres o páginas?",
+  "No. Your text and target are not saved on this page, so copy your work before closing or refreshing it. The main editor can auto-save your documents in your browser.": "No. Su texto y destino no se guardan en esta página, así que copie su trabajo antes de cerrarlo o actualizarlo. El editor principal puede guardar automáticamente sus documentos en su navegador.",
+  "Does the Goal Tracker save my progress?": "¿El Goal Tracker guarda mi progreso?",
+  "Goal Tracker": "Rastreador de objetivos",
+  "All tools": "Todas las herramientas"
+ }
+}

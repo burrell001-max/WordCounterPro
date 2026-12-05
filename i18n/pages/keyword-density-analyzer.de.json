@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Keyword-Dichte-Analysator – Überprüfen Sie die Keyword-Dichte kostenlos | WordCounterPro",
+  "description": "Kostenloser Keyword-Dichte-Analysator. Sehen Sie, wie oft jedes Wort und jede aus zwei oder drei Wörtern bestehende Phrase in Ihrem Text vorkommt, als Prozentsatz und pro 1.000 Wörter, und erkennen Sie vor der Veröffentlichung eine Überbeanspruchung.",
+  "ogTitle": "Keyword-Dichte-Analysator – Überprüfen Sie die Keyword-Dichte kostenlos",
+  "ogDescription": "Fügen Sie Ihren Entwurf ein, um die Dichte jedes Wortes und jeder Phrase zu sehen, überbeanspruchte Begriffe zu erkennen und Ihren Text anhand eines sinnvollen Keyword-Dichtebereichs zu vergleichen.",
+  "twitterTitle": "Keyword-Dichte-Analysator – WordCounterPro",
+  "twitterDescription": "Überprüfen Sie, wie oft jedes Wort und jede Phrase in Ihrem Text vorkommt, als Prozentsatz und pro 1.000 Wörter."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Keyword-Dichte-Analysator</h1>\n    <p>Fügen Sie Ihren Entwurf ein, um zu sehen, wie oft jedes Wort und jede Phrase vorkommt, als Prozentsatz Ihrer gesamten Wortzahl und pro 1.000 Wörter. Alles läuft in Ihrem Browser.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So wird die Keyword-Dichte berechnet</h2>\n    <p>Bei der Keyword-Dichte wird gezählt, wie oft ein Begriff vorkommt, und dann durch die Gesamtzahl der Wörter dividiert:</p>\n    <p><strong>Dichte = (mal der Begriff erscheint ÷ Gesamtzahl der Wörter) × 100</strong></p>\n    <p>Eine Phrase, die in einem Artikel mit 600 Wörtern sechsmal verwendet wird, hat also eine Dichte von 1 %. In der Spalte „pro 1.000 Wörter“ werden dieselben Zahlen auf einer festen Skala verwendet, was den Vergleich kurzer und langer Seiten erleichtert. Ein Begriff, der in 600 Wörtern sechsmal und in 1.200 Wörtern zwölfmal verwendet wird, ergibt jeweils 10 pro 1.000 Wörter.</p>\n    <h3>Einzelne Wörter oder Phrasen?</h3>\n    <p>Einzelne Wörter sind nützlich, um ein Krückenwort wie „wirklich“ oder „nur“ zu erkennen. Phrasen aus zwei und drei Wörtern zeigen, wie oft ein Konzept als Einheit vorkommt: „Keyword-Dichte“ ist eine Phrase, während „Keyword“ und „Dichte“ allein aus anderen Gründen über die Seite verstreut sein können. Wechseln Sie zwischen den drei Ansichten, bevor Sie Schlussfolgerungen ziehen.</p>\n    <h3>Warum der Stoppwortfilter wichtig ist</h3>\n    <p>Wörter wie „the“, „and“ und „of“ sind im Englischen immer die häufigsten Begriffe. Wenn Sie sie drin lassen, werden die Wörter ausgeblendet, die Sie wirklich interessieren, weshalb sie in der Standardansicht übersprungen werden. Wechseln Sie zu „Jedes Wort einbeziehen“, wenn Sie die Rohzahlen benötigen.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Was gilt als zu viel?</h2>\n    <p>Es gibt keine offizielle Keyword-Dichte, die von Suchmaschinen belohnt wird. Google hat wiederholt erklärt, dass es eher hilfreiche, relevante Seiten als sich wiederholende Wörter bewertet. Die folgenden Zahlen sind ein praktischer Leitfaden für Wiederholungen und keine Regel, die Sie befolgen müssen:</p>\n    <table>\n      <thead><tr><th>Dichte</th><th>Was es normalerweise bedeutet</th></tr></thead>\n      <tbody>\n        <tr><td>Unter 0,5 %</td><td>Der Begriff ist kaum sichtbar. Gut für beiläufige Erwähnungen; zu niedrig, wenn es das Thema der Seite sein soll.</td></tr>\n        <tr><td>0,5 % – 2,5 %</td><td>Ein natürlicher Bereich für ein Hauptschlüsselwort in gewöhnlicher Prosa.</td></tr>\n        <tr><td>2,5 % – 4 %</td><td>Sich bemerkbar machen. Normalerweise ein Zeichen dafür, dass sich ein Absatz wiederholt.</td></tr>\n        <tr><td>Über 4 %</td><td>Für die meisten Menschen ist es eintönig und es besteht die Gefahr, dass es wie Keyword-Stuffing aussieht.</td></tr>\n      </tbody>\n    </table>\n    <p>Benutzen Sie die Figur als Warnlicht. Wenn Ihr Hauptbegriff hoch ist, besteht die Lösung normalerweise darin, einen sich wiederholenden Satz zu streichen oder ein Synonym einzutauschen, und nicht darin, Füllmaterial hinzuzufügen, um den Prozentsatz zu verwässern. Der Satzrhythmus ist genauso wichtig wie die Wiederholung: Unser <a href=\"index.html\">Wortzähler</a> enthält einen Flow Score, der Sätze gleicher Länge hervorhebt.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Was ist Keyword-Dichte?</h3>\n    <p>Die Keyword-Dichte ist die Häufigkeit, mit der ein Wort oder eine Phrase vorkommt, geteilt durch die Gesamtzahl der Wörter im Text, multipliziert mit 100.</p>\n    <h3>Was ist eine gute Keyword-Dichte für SEO?</h3>\n    <p>Es gibt kein offizielles Ziel. Bei den meisten natürlichen Texten liegt das Hauptschlüsselwort zwischen 0,5 und 2,5 Prozent. Betrachten Sie die Dichte als Warnlicht für die Wiederholung und nicht als Skala zum Ausfüllen.</p>\n    <h3>Zählt dieses Tool Phrasen als Schlüsselwörter?</h3>\n    <p>Ja. Wechseln Sie zwischen einem, zwei und drei Wörtern, um einzelne Wörter oder kurze Sätze anzuzeigen.</p>\n    <h3>Ist mein Text hochgeladen?</h3>\n    <p>Nein. Die Analyse läuft in Ihrem Browser und der Text wird niemals an einen Server gesendet.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Verwandte Tools</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – zählt, Lesezeit, Leseniveau, Flow Score und Keyword-Dichte während der Eingabe.</li>\n      <li><a href=\"readability-score-calculator.html\">Lesbarkeits-Score-Rechner</a> – Flesch Reading Ease, Flesch-Kincaid-Grad, Gunning Fog, SMOG und ARI.</li>\n      <li><a href=\"syllable-counter.html\">Zeichen- und Silbenzähler</a> – Silben pro Wort, Zeichen mit und ohne Leerzeichen.</li>\n      <li><a href=\"text-cleaner.html\">Textreiniger</a> – Entfernen Sie zusätzliche Leerzeichen, Leerzeilen und HTML-Tags, bevor Sie eine Einfügung analysieren.</li>\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Keyword-Stuffing vermeiden</a> – wie man ein Keyword auf natürliche Weise verwendet.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Free browser-based keyword density analyzer for single words and two- and three-word phrases.": "Kostenloser browserbasierter Keyword-Dichte-Analysator für einzelne Wörter sowie Zwei- und Drei-Wort-Phrasen.",
+  "Keyword Density Analyzer": "Keyword-Dichte-Analysator",
+  "No. The analysis runs in your browser and the text is never sent to a server.": "Nein. Die Analyse läuft in Ihrem Browser und der Text wird niemals an einen Server gesendet.",
+  "Is my text uploaded?": "Ist mein Text hochgeladen?",
+  "Yes. Switch between one, two and three words to see single words or short phrases. Two- and three-word phrases show how often a concept appears together rather than as separate words.": "Ja. Wechseln Sie zwischen einem, zwei und drei Wörtern, um einzelne Wörter oder kurze Sätze anzuzeigen. Phrasen aus zwei oder drei Wörtern zeigen an, wie oft ein Konzept zusammen und nicht als einzelne Wörter vorkommt.",
+  "Does this tool count phrases as keywords?": "Zählt dieses Tool Phrasen als Schlüsselwörter?",
+  "There is no official target. Most natural writing keeps a main keyword between 0.5 and 2.5 percent, and search engines rank helpful content rather than repeated phrases. Treat density as a warning light for repetition, not a dial to fill.": "Es gibt kein offizielles Ziel. Bei den meisten natürlichen Texten liegt das Hauptschlüsselwort zwischen 0,5 und 2,5 Prozent, und Suchmaschinen bewerten hilfreiche Inhalte eher als wiederholte Phrasen. Betrachten Sie die Dichte als Warnlicht für die Wiederholung und nicht als Skala zum Ausfüllen.",
+  "What is a good keyword density for SEO?": "Was ist eine gute Keyword-Dichte für SEO?",
+  "Keyword density is the number of times a word or phrase appears, divided by the total number of words in the text, multiplied by 100. A phrase that appears 6 times in a 600-word article has a density of 1 percent.": "Die Stichwortdichte ist die Häufigkeit, mit der ein Wort oder eine Phrase vorkommt, geteilt durch die Gesamtzahl der Wörter im Text, multipliziert mit 100. Eine Phrase, die in einem Artikel mit 600 Wörtern sechsmal vorkommt, hat eine Dichte von 1 Prozent.",
+  "What is keyword density?": "Was ist Keyword-Dichte?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

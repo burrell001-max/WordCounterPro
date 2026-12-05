@@ -1,132 +1,237 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Case Converter: Uppercase, Lowercase, Title Case – WordCounterPro</title>
-<meta name="description" content="Convert text to UPPERCASE, lowercase, Title Case, or Sentence case in one click. Free, private, and runs in your browser.">
-<link rel="canonical" href="https://www.YOURDOMAIN.com/case-converter.html">
+<title>Case Converter – Uppercase, Lowercase, Title Case | WordCounterPro</title>
+<meta name="description" content="Convert text to UPPERCASE, lowercase, Title Case or Sentence case in one click. Free, private, and it runs in your browser without uploading a word.">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/case-converter.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Case Converter – Uppercase, Lowercase, Title Case">
+<meta property="og:description" content="Convert text to UPPERCASE, lowercase, Title Case or Sentence case in one click. Free, private and browser-based.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Case Converter: Uppercase, Lowercase, Title Case – WordCounterPro">
-<meta property="og:description" content="Convert text to UPPERCASE, lowercase, Title Case, or Sentence case in one click. Free, private, and runs in your browser.">
-<meta property="og:url" content="https://www.YOURDOMAIN.com/case-converter.html">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/case-converter.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Case Converter – WordCounterPro">
+<meta name="twitter:description" content="Change text to uppercase, lowercase, Title Case or Sentence case in one click.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#eef1f6;--panel:#fff;--ink:#14213d;--muted:#5b6785;--line:#d5dbe8;--accent:#f2a900;--on-accent:#14213d;--nav:#14213d;--on-nav:#eef1f6}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",sans-serif}
-nav{background:var(--nav);color:var(--on-nav);padding:14px 20px}
-nav > div{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.logo{font:700 24px "Newsreader",serif;text-decoration:none;color:inherit}.logo b{background:var(--accent);color:var(--on-accent);padding:2px 6px;border-radius:4px}
-.wrap{max-width:1000px;margin:30px auto;padding:0 20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,0.03)}
-h1{font:600 36px "Newsreader",serif;margin:0 0 10px}
-textarea{width:100%;min-height:260px;padding:16px;font:18px/1.6 "Newsreader",serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-button{padding:10px 18px;border:0;background:var(--accent);color:var(--on-accent);font-weight:600;border-radius:6px;cursor:pointer}
-button:hover{opacity:0.9}
-footer{background:var(--nav);color:var(--on-nav);text-align:center;padding:20px;margin-top:60px;font-size:14px}
-.card + .card{margin-top:24px}
-.info h2{font:600 26px "Newsreader",serif;margin:0 0 10px}
-.info h3{font:600 17px "Instrument Sans",sans-serif;margin:18px 0 4px}
-.info p,.info li{max-width:72ch}.info ol,.info ul{padding-left:22px}.info li{margin:6px 0}
-.info a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
-.info table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
-.info th,.info td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.info th{background:var(--bg)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:inherit;text-decoration:none;font-weight:500}
-footer a{color:inherit}.fl{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:8px}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Case Converter","url":"https://burrell001-max.github.io/WordCounterPro/case-converter.html","description":"Free browser-based case converter for uppercase, lowercase, Title Case and Sentence case.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WordCounterPro","url":"https://burrell001-max.github.io/WordCounterPro/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is the difference between Title Case and Sentence case?","acceptedAnswer":{"@type":"Answer","text":"Title Case capitalises the first letter of every word, as in a headline. Sentence case capitalises only the first word of each sentence, as in normal writing."}},{"@type":"Question","name":"Does Title Case capitalise words like and and the?","acceptedAnswer":{"@type":"Answer","text":"Yes. This tool capitalises every word. If your style guide keeps small words lowercase, change them manually after converting."}},{"@type":"Question","name":"Can I undo a conversion?","acceptedAnswer":{"@type":"Answer","text":"There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it."}},{"@type":"Question","name":"Is my text uploaded or stored?","acceptedAnswer":{"@type":"Answer","text":"No. The conversion runs in your browser, and this page does not send your text to our servers or save it."}},{"@type":"Question","name":"Why did names and acronyms turn lowercase after Sentence case?","acceptedAnswer":{"@type":"Answer","text":"The tool lowercases all text first and then capitalises sentence starts, so anything that should be capitalised mid-sentence, such as names and acronyms, needs fixing by hand."}},{"@type":"Question","name":"Does it work with languages other than English?","acceptedAnswer":{"@type":"Answer","text":"It works with letters from many alphabets, but it does not apply special casing rules that some languages have. Check the result if you convert non-English text."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://burrell001-max.github.io/WordCounterPro/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://burrell001-max.github.io/WordCounterPro/tools.html"},{"@type":"ListItem","position":3,"name":"Case Converter","item":"https://burrell001-max.github.io/WordCounterPro/case-converter.html"}]}</script>
 </head>
 <body>
-<nav><div><a class="logo" href="index.html">WordCounter<b>Pro</b></a><span class="navlinks"><a href="index.html">« Back to Main Counter</a><a href="index.html#more-tools">Tools</a><a href="index.html#blog">Blog</a></span></div></nav>
-<main class="wrap">
-<div class="card">
-  <h1>Case Converter Tool</h1>
-  <p style="color:var(--muted);">Paste your text below and click any button to transform letter casing instantly.</p>
-  <textarea id="box" placeholder="Type or paste your content here..."></textarea>
-  <div class="btns">
-    <button onclick="toUpper()">UPPERCASE</button>
-    <button onclick="toLower()">lowercase</button>
-    <button onclick="toTitle()">Title Case</button>
-    <button onclick="toSentence()">Sentence case</button>
-    <button onclick="copyText()" style="background:var(--ink);color:var(--bg);margin-left:auto;">Copy Text</button>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul>
+    </div>
   </div>
+</div></nav>
+
+<main class="wrap" id="main">
+  <div class="intro" data-i18n-region="intro">
+    <h1>Case Converter</h1>
+    <p>Paste your text and click a button to change its capitalisation instantly. UPPERCASE, lowercase, Title Case and Sentence case, all in your browser.</p>
+  </div>
+<div class="quicktools" role="navigation" aria-label="Main tools" data-i18n-aria-label="quicktools.label">
+  <a class="qt" href="index.html#editor" data-focus-editor><strong data-i18n="tool.counter">Word &amp; character counter</strong><span data-i18n="tool.counter.hint">Live counts, reading time, Flow Score</span></a>
+  <a class="qt" href="keyword-density-analyzer.html"><strong data-i18n="tool.keyword">Keyword density</strong><span data-i18n="tool.keyword.hint">Repeated words and phrases</span></a>
+  <a class="qt" href="readability-score-calculator.html"><strong data-i18n="tool.readability">Readability score</strong><span data-i18n="tool.readability.hint">Flesch, Fog, SMOG and ARI</span></a>
+  <a class="qt" href="case-converter.html" aria-current="page"><strong data-i18n="tool.case">Case &amp; text cleaner</strong><span data-i18n="tool.case.hint">Fix capitals and stray formatting</span></a>
 </div>
 
-<section class="card info">
-  <h2>How to Use the Case Converter</h2>
-  <p>The Case Converter changes the capitalization of your text in one click. Use it to fix a paragraph typed with Caps Lock on, format a heading, or make text from different sources consistent. The conversion happens in your browser, and the text you enter is not sent to our servers.</p>
-  <ol>
-    <li><strong>Add your text.</strong> Type or paste it into the box above.</li>
-    <li><strong>Click a case button.</strong> Choose UPPERCASE, lowercase, Title Case or Sentence case. The text in the box is replaced right away.</li>
-    <li><strong>Check the result.</strong> There is no undo button, so keep a copy of your original text if you might want it back.</li>
-    <li><strong>Copy it.</strong> Click Copy Text to put the converted text on your clipboard, then paste it where you need it.</li>
-  </ol>
-</section>
+  <section class="card tool-card" aria-labelledby="ccv-heading">
+    <div class="tool-body">
+      <h2 id="ccv-heading" class="visually-hidden" data-i18n="ccv.editor">Text to convert</h2>
+      <label for="ccv-box" data-i18n="ccv.label">Your text</label>
+      <textarea id="ccv-box" spellcheck="true" placeholder="Type or paste your content here…" data-i18n-placeholder="ccv.placeholder"></textarea>
+      <div class="btnrow">
+        <button type="button" class="primary" id="ccv-upper" data-i18n="ccv.upper">UPPERCASE</button>
+        <button type="button" id="ccv-lower" data-i18n="ccv.lower">lowercase</button>
+        <button type="button" id="ccv-title" data-i18n="ccv.titlecase">Title Case</button>
+        <button type="button" id="ccv-sentence" data-i18n="ccv.sentence">Sentence case</button>
+        <button type="button" id="ccv-copy" data-i18n="ui.copy">Copy text</button>
+        <button type="button" id="ccv-clear" data-i18n="ui.clear">Clear</button>
+      </div>
+      <span id="ccv-copied-label" data-i18n="ui.copied" hidden>Copied to clipboard.</span>
+      <p class="meta" id="ccv-status" role="status" aria-live="polite"></p>
+      <div class="stat-grid">
+        <div class="stat"><b id="ccv-words" class="num">0</b><span data-i18n="ccv.words">Words</span></div>
+        <div class="stat"><b id="ccv-chars" class="num">0</b><span data-i18n="ccv.characters">Characters</span></div>
+      </div>
+    </div>
+  </section>
 
-<section class="card info">
-  <h2>What Each Option Does</h2>
-  <table>
-    <thead><tr><th>Button</th><th>Result</th></tr></thead>
-    <tbody>
-      <tr><td>UPPERCASE</td><td>Every letter becomes a capital letter.</td></tr>
-      <tr><td>lowercase</td><td>Every letter becomes a small letter.</td></tr>
-      <tr><td>Title Case</td><td>Converts everything to lowercase first, then capitalizes the first letter of every word, including short words such as "and," "of" and "the." Each part of a hyphenated word is capitalized too.</td></tr>
-      <tr><td>Sentence case</td><td>Converts everything to lowercase first, then capitalizes the first letter of the text and of each sentence that follows a period, question mark or exclamation mark.</td></tr>
-    </tbody>
-  </table>
-  <h3>Things to check after converting</h3>
-  <ul>
-    <li><strong>Small words in titles.</strong> Style guides such as AP, APA and Chicago keep short words like "a," "the" and "of" lowercase. This tool capitalizes every word, so adjust those by hand if your style guide requires it.</li>
-    <li><strong>Names and acronyms.</strong> Sentence case lowercases everything before capitalizing sentence starts, so names, places, acronyms such as NASA, and the word "I" will need to be recapitalized.</li>
-    <li><strong>Language rules.</strong> The tool works with letters from many alphabets, but it doesn't apply language-specific casing rules.</li>
-  </ul>
-</section>
+  <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small data-i18n="ui.advertisement">Advertisement</small></div>
 
-<section class="card info">
-  <h2>When to Use a Case Converter</h2>
-  <ul>
-    <li><strong>Fixing Caps Lock mistakes.</strong> Turn a block of accidental capitals into normal sentences with one click.</li>
-    <li><strong>Formatting headings.</strong> Convert a draft headline to Title Case or Sentence case to match your publication's style.</li>
-    <li><strong>Cleaning up data.</strong> Make names, product titles or list entries copied from different places consistent.</li>
-    <li><strong>Removing shouting.</strong> Convert an all-caps message to lowercase or Sentence case before sharing it.</li>
-  </ul>
-</section>
+  <section class="card prose" data-i18n-region="how" style="margin-top:18px">
+    <h2>How to use the case converter</h2>
+    <p>The converter changes the capitalisation of your text in one click. Use it to fix a paragraph typed with Caps Lock on, format a heading, or make text from different sources consistent. The conversion happens in your browser, and the text you enter is not sent to our servers.</p>
+    <ol>
+      <li><strong>Add your text.</strong> Type or paste it into the box above.</li>
+      <li><strong>Click a case button.</strong> Choose UPPERCASE, lowercase, Title Case or Sentence case. The text in the box is replaced right away.</li>
+      <li><strong>Check the result.</strong> There is no undo button, so keep a copy of your original text if you might want it back.</li>
+      <li><strong>Copy it.</strong> Click Copy text to put the converted text on your clipboard, then paste it where you need it.</li>
+    </ol>
+  </section>
 
-<section class="card info">
-  <h2>Frequently Asked Questions</h2>
-  <h3>What is the difference between Title Case and Sentence case?</h3>
-<p>Title Case capitalizes the first letter of every word, as in a headline. Sentence case capitalizes only the first word of each sentence, as in normal writing.</p>
-<h3>Does Title Case capitalize words like "and" and "the"?</h3>
-<p>Yes. This tool capitalizes every word. If your style guide keeps small words lowercase, change them manually after converting.</p>
-<h3>Can I undo a conversion?</h3>
-<p>There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it.</p>
-<h3>Is my text uploaded or stored?</h3>
-<p>No. The conversion runs in your browser, and this page doesn't send your text to our servers or save it.</p>
-<h3>Why did names and acronyms turn lowercase after Sentence case?</h3>
-<p>The tool lowercases all text first and then capitalizes sentence starts, so anything that should be capitalized mid-sentence, such as names and acronyms, needs to be fixed by hand.</p>
-<h3>Does it work with languages other than English?</h3>
-<p>It works with letters from many alphabets, but it doesn't apply special casing rules that some languages have. Check the result if you convert non-English text.</p>
+  <section class="card prose" data-i18n-region="ranges" style="margin-top:18px">
+    <h2>What each option does</h2>
+    <table>
+      <thead><tr><th>Button</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>UPPERCASE</td><td>Every letter becomes a capital letter.</td></tr>
+        <tr><td>lowercase</td><td>Every letter becomes a small letter.</td></tr>
+        <tr><td>Title Case</td><td>Converts everything to lowercase first, then capitalises the first letter of every word, including short words such as “and”, “of” and “the”. Each part of a hyphenated word is capitalised too.</td></tr>
+        <tr><td>Sentence case</td><td>Converts everything to lowercase first, then capitalises the first letter of the text and of each sentence that follows a period, question mark or exclamation mark.</td></tr>
+      </tbody>
+    </table>
+    <h3>Things to check after converting</h3>
+    <ul>
+      <li><strong>Small words in titles.</strong> Style guides such as AP, APA and Chicago keep short words like “a”, “the” and “of” lowercase. This tool capitalises every word, so adjust those by hand if your style guide requires it.</li>
+      <li><strong>Names and acronyms.</strong> Sentence case lowercases everything before capitalising sentence starts, so names, places, acronyms such as NASA, and the word “I” will need to be recapitalised.</li>
+      <li><strong>Language rules.</strong> The tool works with letters from many alphabets, but it doesn’t apply language-specific casing rules.</li>
+    </ul>
+  </section>
 
-</section>
+  <section class="card prose" data-i18n-region="faq" style="margin-top:18px">
+    <h2>Frequently asked questions</h2>
+    <h3>What is the difference between Title Case and Sentence case?</h3>
+    <p>Title Case capitalises the first letter of every word, as in a headline. Sentence case capitalises only the first word of each sentence, as in normal writing.</p>
+    <h3>Does Title Case capitalise words like “and” and “the”?</h3>
+    <p>Yes. This tool capitalises every word. If your style guide keeps small words lowercase, change them manually after converting.</p>
+    <h3>Can I undo a conversion?</h3>
+    <p>There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it.</p>
+    <h3>Is my text uploaded or stored?</h3>
+    <p>No. The conversion runs in your browser, and this page doesn’t send your text to our servers or save it.</p>
+    <h3>Why did names and acronyms turn lowercase after Sentence case?</h3>
+    <p>The tool lowercases all text first and then capitalises sentence starts, so anything that should be capitalised mid-sentence, such as names and acronyms, needs fixing by hand.</p>
+    <h3>Does it work with languages other than English?</h3>
+    <p>It works with letters from many alphabets, but it doesn’t apply special casing rules that some languages have. Check the result if you convert non-English text.</p>
+  </section>
 
-<section class="card info">
-  <h2>More Writing Tools</h2>
-  <ul><li><a href="text-cleaner.html">Text Cleaner</a> – remove extra spaces and blank lines</li><li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target</li><li><a href="voice-proofreader.html">Voice Proofreader</a> – hear your writing read aloud</li><li><a href="index.html">Main Word Counter</a> – words, characters, reading level and Flow Score</li><li><a href="index.html#blog">Writing Guides</a> – tips on word limits, readability and SEO</li></ul>
-</section>
+  <section class="card prose" data-i18n-region="more" style="margin-top:18px">
+    <h2>More writing tools</h2>
+    <ul>
+      <li><a href="index.html">Word Counter &amp; Character Counter</a> – counts, reading time, reading level and Flow Score as you type.</li>
+      <li><a href="text-cleaner.html">Text Cleaner</a> – remove extra spaces, blank lines and HTML tags.</li>
+      <li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target with a live progress bar.</li>
+      <li><a href="voice-proofreader.html">Voice Proofreader</a> – hear your writing read aloud.</li>
+      <li><a href="case-converter.html">Case Converter</a> – the page you are on.</li>
+    </ul>
+    <h3>Guides worth reading</h3>
+    <ul>
+      <li><a href="blog-cutting-word-limits.html">Cutting a draft to a strict word limit</a></li>
+      <li><a href="blog-sentence-flow-rhythm.html">Using Flow Score to fix monotone writing</a></li>
+    </ul>
+  </section>
 </main>
-<footer>
-  <div class="fl"><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="sitemap.html">Sitemap</a></div>
-  <p>© 2026 WordCounterPro. All rights reserved.</p>
-</footer>
+
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p data-i18n="footer.tagline">A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh" data-i18n="footer.links">Links</p><span class="fl"><a href="about.html" data-i18n="footer.about">about us</a> | <a href="sitemap.html" data-i18n="footer.sitemap">sitemap</a> | <a href="terms.html" data-i18n="footer.terms">terms of use</a> | <a href="privacy.html" data-i18n="footer.privacy">privacy policy</a> | <a href="contact.html" data-i18n="footer.contact">contact</a> | <a href="contact.html?type=bug" data-i18n="footer.bug">report a bug</a> | <a href="tools.html" data-i18n="footer.tools">more tools</a></span></section>
+</div></footer>
+
 <script>
-const b=document.getElementById('box');
-function toUpper(){b.value=b.value.toUpperCase()}
-function toLower(){b.value=b.value.toLowerCase()}
-function toTitle(){b.value=b.value.toLowerCase().replace(/(^|[\s(“"‘-])(\p{L})/gu,(m,a,c)=>a+c.toUpperCase())}
-function toSentence(){b.value=b.value.toLowerCase().replace(/(^\s*|[.!?]\s+)(\p{L})/gu,(m,a,c)=>a+c.toUpperCase())}
-function copyText(){navigator.clipboard.writeText(b.value);alert('Copied to clipboard!')}
+(function () {
+  'use strict';
+  var box = document.getElementById('ccv-box');
+  var status = document.getElementById('ccv-status');
+
+  function say(message) {
+    status.textContent = message;
+  }
+  function refresh() {
+    var text = box.value;
+    var words = (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu) || []).length;
+    document.getElementById('ccv-words').textContent = words.toLocaleString();
+    document.getElementById('ccv-chars').textContent = text.length.toLocaleString();
+  }
+  function toUpper() {
+    box.value = box.value.toUpperCase();
+    refresh();
+    say('');
+  }
+  function toLower() {
+    box.value = box.value.toLowerCase();
+    refresh();
+    say('');
+  }
+  function toTitle() {
+    box.value = box.value.toLowerCase().replace(/(^|[\s(“"‘\-])(\p{L})/gu, function (match, before, letter) {
+      return before + letter.toUpperCase();
+    });
+    refresh();
+    say('');
+  }
+  function toSentence() {
+    box.value = box.value.toLowerCase().replace(/(^\s*|[.!?]\s+)(\p{L})/gu, function (match, before, letter) {
+      return before + letter.toUpperCase();
+    });
+    refresh();
+    say('');
+  }
+  function copyText() {
+    var value = box.value;
+    function done() {
+      var label = document.getElementById('ccv-copied-label');
+      say(label ? label.textContent : '');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, done);
+      return;
+    }
+    box.select();
+    try { document.execCommand('copy'); } catch (error) { /* ignore */ }
+    done();
+  }
+
+  document.getElementById('ccv-upper').addEventListener('click', toUpper);
+  document.getElementById('ccv-lower').addEventListener('click', toLower);
+  document.getElementById('ccv-title').addEventListener('click', toTitle);
+  document.getElementById('ccv-sentence').addEventListener('click', toSentence);
+  document.getElementById('ccv-copy').addEventListener('click', copyText);
+  document.getElementById('ccv-clear').addEventListener('click', function () {
+    box.value = '';
+    refresh();
+    say('');
+    box.focus();
+  });
+  box.addEventListener('input', refresh);
+  refresh();
+})();
 </script>
 </body>
 </html>

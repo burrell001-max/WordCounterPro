@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Page introuvable – WordCounterPro",
+  "description": "Cette page est introuvable. Utilisez le compteur de mots ou le plan du site pour trouver l'outil ou le guide que vous recherchez.",
+  "ogTitle": "Page introuvable – WordCounterPro",
+  "ogDescription": "Cette page est introuvable."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\"><h1>Page introuvable</h1><p class=\"lead\">Cette page n'existe pas ou elle a été déplacée.</p><p><a href=\"index.html\">Accédez au compteur de mots</a> ou <a href=\"sitemap.html\">parcourez le plan du site</a>.</p></article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"about.html\">à propos de nous</a> | <a href=\"sitemap.html\">plan du site</a> | <a href=\"terms.html\">conditions d'utilisation</a> | <a href=\"privacy.html\">politique de confidentialité</a> | <a href=\"contact.html\">contacter</a> | <a href=\"contact.html?type=bug\">signaler un bug</a> | <a href=\"tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

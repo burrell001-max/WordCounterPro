@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "So schneiden Sie einen Entwurf auf eine Wortbeschränkung zu – WordCounterPro",
+  "description": "Praktische Möglichkeiten, einen Aufsatz oder Artikel auf eine Wortbeschränkung zu beschränken, ohne den Sinn zu verlieren.",
+  "ogTitle": "So schneiden Sie einen Entwurf auf eine Wortbeschränkung zu – WordCounterPro",
+  "ogDescription": "Praktische Möglichkeiten, einen Aufsatz oder Artikel auf eine Wortbeschränkung zu beschränken, ohne den Sinn zu verlieren."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Alle Artikel</a> · Aktualisiert am 13. November 2026</p>\r\n<h1>So schneiden Sie einen Entwurf auf eine Wortbeschränkung zu</h1>\r\n<p class=\"lead\">200 Wörter über einer Grenze zu liegen, fühlt sich schlimmer an, als es ist. Die meisten Entwürfe enthalten weit mehr als 200 Wörter Füllmaterial.</p>\r\n<h2>Beginnen Sie mit den Zahlen</h2>\r\n<p>Fügen Sie den Entwurf in den Zähler ein und notieren Sie, wie viele Wörter Sie verlieren müssen. Machen Sie daraus ein Ziel pro Absatz. Das Herausschneiden von zehn Wörtern aus jedem der zwanzig Absätze ist einfacher als das Herausschneiden eines Absatzes, den Sie lieben.</p>\r\n<h2>In dieser Reihenfolge schneiden</h2>\r\n<ol><li><strong>Halsöffnungen.</strong> Sätze wie „Es ist wichtig zu beachten, dass“ fügen nichts hinzu. Löschen Sie sie und beginnen Sie mit dem Punkt.</li>\r\n<li><strong>Doppelte Wörter.</strong> „Klar und offensichtlich“, „Pläne und Ziele“. Behalte das stärkere Wort.</li>\r\n<li><strong>Schwache Verstärker.</strong> Wörter wie „sehr“, „wirklich“ und „ziemlich“ helfen selten.</li>\r\n<li><strong>Wiederholte Punkte.</strong> Wenn zwei Sätze dasselbe sagen, behalten Sie den besseren.</li>\r\n<li><strong>Lange Einleitungen.</strong> „In the event that“ wird zu „if“. „Aufgrund der Tatsache, dass“ wird zu „weil“.</li></ol>\r\n<h2>Benutzen Sie die Werkzeuge</h2>\r\n<p>Die Keyword-Dichte zeigt Wörter an, die Sie häufig verwenden, und mit „Suchen und Ersetzen“ können Sie Gewohnheiten wie „das“ oder „nur“ aufspüren und einzeln entscheiden, ob sie benötigt werden. Legen Sie ein maximales Ziel fest, damit der Fortschrittsbalken Ihnen anzeigt, wann Sie sich innerhalb des Limits befinden.</p>\r\n<h2>Wissen Sie, wann Sie aufhören müssen</h2>\r\n<p>Schneiden Sie nicht, bis sich das Schreiben atemlos anfühlt. Wenn Sie immer noch am Ende sind, streichen Sie ein ganzes Beispiel oder einen ganzen Abschnitt, anstatt jeden Satz auszuquetschen. Lesen Sie das Ergebnis mit „Proof Read“ laut vor, um sicherzustellen, dass es immer noch natürlich klingt.</p>\r\n<p><a href=\"../index.html\">Probieren Sie den Wortzähler aus »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">Über uns</a> | <a href=\"../sitemap.html\">Sitemap</a> | <a href=\"../terms.html\">Nutzungsbedingungen</a> | <a href=\"../privacy.html\">Datenschutzerklärung</a> | <a href=\"../contact.html\">Kontakt</a> | <a href=\"../contact.html?type=bug\">Fehler melden</a> | <a href=\"../tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Practical ways to trim an essay or article to a word limit without losing your point.": "Praktische Möglichkeiten, einen Aufsatz oder Artikel auf eine Wortbeschränkung zu beschränken, ohne den Sinn zu verlieren.",
+  "How to Cut a Draft to a Word Limit": "So schneiden Sie einen Entwurf auf eine Wortbeschränkung zu"
+ }
+}

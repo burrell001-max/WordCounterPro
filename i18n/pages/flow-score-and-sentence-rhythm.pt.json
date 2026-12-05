@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Ritmo de frase: usando pontuação de fluxo para corrigir escrita monótona – WordCounterPro",
+  "description": "Por que comprimentos de frases variados são melhor lidos e como usar destaques de frases para corrigir um rascunho simples.",
+  "ogTitle": "Ritmo de frase: usando pontuação de fluxo para corrigir escrita monótona – WordCounterPro",
+  "ogDescription": "Por que comprimentos de frases variados são melhor lidos e como usar destaques de frases para corrigir um rascunho simples."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Todos os artigos</a> · Atualizado em 13 de novembro de 2026</p>\r\n<h1>Ritmo de frase: usando pontuação de fluxo para corrigir escrita monótona</h1>\r\n<p class=\"lead\">Dois rascunhos podem conter ideias idênticas e parecer completamente diferentes de ler. Muitas vezes a diferença é o ritmo.</p>\r\n<h2>O que significa ritmo</h2>\r\n<p>O ritmo vem da mistura de frases longas e curtas. Cinco frases de cerca de quinze palavras cada uma parecem um metrônomo. Misture um curto com um mais longo que desencadeie uma ideia, depois um médio, e o leitor fica alerta.</p>\r\n<h2>Como o Flow Score lê seu texto</h2>\r\n<p>O Flow Score classifica cada frase em uma das seis faixas de comprimento: 1–5, 6–10, 11–15, 16–25, 26–35 e 36 ou mais palavras. Cada banda tem sua própria cor na visualização destacada. A pontuação aumenta quando suas frases se espalham por várias faixas e diminui quando você empilha várias de comprimento semelhante em uma fileira. Essas corridas são sublinhadas com uma linha ondulada.</p>\r\n<h2>Consertando uma passagem plana</h2>\r\n<ul><li>Encontre uma sequência sublinhada e divida sua frase mais longa em duas.</li>\r\n<li>Junte duas frases curtas relacionadas com uma vírgula e uma conjunção ou um travessão.</li>\r\n<li>Coloque uma frase muito curta depois de uma longa quando quiser dar ênfase.</li></ul>\r\n<h2>Um cuidado</h2>\r\n<p>Uma pontuação alta não significa uma boa redação. O texto jurídico, as instruções e a redação técnica podem, corretamente, usar frases constantes e uniformes. Trate a pontuação como um aviso para olhar novamente e confie no número em seu ouvido.</p>\r\n<p><a href=\"../index.html\">Experimente o contador de palavras »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Um contador de palavras privado e gratuito que é executado no seu navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Ligações</p><span class=\"fl\"><a href=\"../about.html\">sobre nós</a> | <a href=\"../sitemap.html\">mapa do site</a> | <a href=\"../terms.html\">termos de uso</a> | <a href=\"../privacy.html\">política de privacidade</a> | <a href=\"../contact.html\">contato</a> | <a href=\"../contact.html?type=bug\">relatar um bug</a> | <a href=\"../tools.html\">mais ferramentas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Why varied sentence lengths read better, and how to use sentence highlights to fix a flat draft.": "Por que comprimentos de frases variados são melhor lidos e como usar destaques de frases para corrigir um rascunho simples.",
+  "Sentence Rhythm: Using Flow Score to Fix Monotone Writing": "Ritmo de frase: usando pontuação de fluxo para corrigir escrita monótona"
+ }
+}

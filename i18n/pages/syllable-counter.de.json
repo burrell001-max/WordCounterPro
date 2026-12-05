@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Zeichen- und Silbenzähler – Silben zählen kostenlos | WordCounterPro",
+  "description": "Freier Zeichen- und Silbenzähler. Zählen Sie Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Wörter und Silben und sehen Sie sich die Silbenanzahl für jedes lange Wort an.",
+  "ogTitle": "Zeichen- und Silbenzähler – Zählen Sie Silben kostenlos",
+  "ogDescription": "Zählen Sie Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Wörter und Silben und sehen Sie, wie viele Silben jedes lange Wort hat.",
+  "twitterTitle": "Zeichen- und Silbenzähler – WordCounterPro",
+  "twitterDescription": "Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Wörter, Silben und Silben pro Wort."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Zeichen- und Silbenzähler</h1>\n    <p>Fügen Sie Ihren Text ein, um Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Wörter und Silben zu zählen und zu sehen, wie jedes lange Wort aufgeteilt wird.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Wie Zeichen und Silben gezählt werden</h2>\n    <p>Die Zeichen werden einzeln genau gezählt. Die Hauptzahl umfasst Leerzeichen, Satzzeichen und Zeilenumbrüche, da die meisten Plattformgrenzen dies messen. Die Zahl „keine Leerzeichen“ entfernt Leerzeichen, Tabulatoren und Zeilenumbrüche, behält aber die Satzzeichen bei. Die Buchstabenzahl zählt nur von A bis Z und die Ziffern zählen nur von 0 bis 9.</p>\n    <h3>Zählen von Silben aus der Rechtschreibung</h3>\n    <p>Silben sind die Taktschläge in einem Wort: „win“ hat einen, „window“ hat zwei, „windowed“ hat auch zwei. Der Zähler basiert auf der Rechtschreibung und nicht auf einem Wörterbuch und verwendet Regeln, die für die meisten englischen Wörter geeignet sind:</p>\n    <ol>\n      <li>Jede Vokalgruppe zählt als eine Silbe, daher ergibt „schön“ „eau“, „i“ und „u“.</li>\n      <li>Ein letztes stummes „e“ wird weggelassen, sodass „make“ als eine Silbe und nicht als zwei zählt.</li>\n      <li>Ein Wort, das mit einem Konsonanten plus „le“ endet, behält die letzte Silbe und ergibt „table“, „little“ und „purple“ jeweils zwei.</li>\n      <li>Wörter mit drei oder weniger Buchstaben zählen als eine Silbe.</li>\n    </ol>\n    <p>Die Aufschlüsselungstabelle listet die Wörter mit den meisten Silben auf, die längsten zuerst, sodass Sie diejenigen überprüfen können, die falsch aussehen.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Wo diese Punkte wichtig sind</h2>\n    <table>\n      <thead><tr><th>Verwenden</th><th>Was Sie sehen sollten</th></tr></thead>\n      <tbody>\n        <tr><td>Soziale Beiträge und Anzeigen</td><td>Feste Zeichenbeschränkungen pro Netzwerk; Leerzeichen und Links zählen.</td></tr>\n        <tr><td>Meta-Beschreibungen und Titel</td><td>Etwa 150–160 Zeichen für eine Beschreibung, 50–60 für einen Titel, bevor sie abgeschnitten werden.</td></tr>\n        <tr><td>Poesie und Texte</td><td>Silben pro Zeile, nicht Wörter, bestimmen den Takt.</td></tr>\n        <tr><td>Namensgebung und Slogans</td><td>Kurze Namen mit wenigen Silben sind leichter auszusprechen und zu merken.</td></tr>\n        <tr><td>Lesbarkeit</td><td>Silben pro Wort machen die Hälfte der Flesch-Formeln aus.</td></tr>\n      </tbody>\n    </table>\n    <h3>Grenzen, die Sie kennen sollten</h3>\n    <p>Der Akzent verändert die Silbenanzahl in der echten Sprache. „Feuer“ kann eine oder zwei Silben sein, „alle“ zwei oder drei, „Gedicht“ eine oder zwei. Namen, Lehnwörter und Fachvokabular verstoßen oft gegen die Rechtschreibregeln. Für englische Prosa liegt die Schätzung für die Lesbarkeit und die Zeilenlänge nahe genug; Für ein strenges Haiku oder eine metrische Verszeile lesen Sie die Zeile laut vor und passen Sie sie nach Gehör an.</p>\n    <p>Wenn Ihr Ziel eher eine Klassenstufe als eine reine Zählung ist, wandelt der <a href=\"readability-score-calculator.html\">Lesbarkeits-Score-Rechner</a> diese Silbensummen in Flesch- und SMOG-Scores um. Für die Gesamtlänge addiert der <a href=\"index.html\">Wortzähler</a> Lesezeit, Absätze und Ziele.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Wie werden Silben gezählt?</h3>\n    <p>Jedes Wort ist in Vokalgruppen unterteilt. Ein stummes Schluss-e entfällt, ein Wort, das mit einem Konsonanten plus le endet, behält die letzte Silbe und Wörter mit drei oder weniger Buchstaben zählen als eins. Es handelt sich eher um eine regelbasierte Schätzung als um eine Wörterbuchsuche.</p>\n    <h3>Warum unterscheidet sich die Silbenzählung von einem anderen Rechner?</h3>\n    <p>Die Anzahl der Silben hängt vom Akzent und vom Wörterbuch ab, das ein Tool verwendet. Wörter wie „Fire“, „Hour“ und „Every“ werden üblicherweise mit unterschiedlicher Silbenanzahl ausgesprochen, daher sind kleine Unterschiede zwischen den Werkzeugen normal.</p>\n    <h3>Zählen Leerzeichen und Zeilenumbrüche als Zeichen?</h3>\n    <p>Die Zeichenzahl umfasst Leerzeichen, Satzzeichen und Zeilenumbrüche, was den meisten Zeichengrenzen entspricht. Die Zahl ohne Leerzeichen entfernt alle Leerzeichen, Tabulatoren und Zeilenumbrüche, und die Zahl mit Buchstaben zählt nur von A bis Z.</p>\n    <h3>Wozu dient die Silbenzählung?</h3>\n    <p>Sie unterstützen Lesbarkeitsformeln wie Flesch Reading Ease, geben den Maßstab für Poesie und Liedtexte vor und helfen dabei, Produkte zu benennen oder Slogans zu schreiben, die leicht auszusprechen sind.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Verwandte Tools</h2>\n    <ul>\n      <li><a href=\"readability-score-calculator.html\">Lesbarkeits-Score-Rechner</a> – sechs Formeln, die auf diesen Silben- und Satzzahlen basieren.</li>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – Wörter, Zeichen, Lesezeit und Satzrhythmus.</li>\n      <li><a href=\"manuscript-length-converter.html\">Manuskriptlängenkonverter</a> – Wörter in Seiten, Lesezeit und Sprechzeit.</li>\n      <li><a href=\"case-converter.html\">Groß-/Kleinschreibung</a> – Ändern Sie die Groß- und Kleinschreibung, bevor Sie zählen.</li>\n      <li><a href=\"tools.html\">Alle Tools</a> – jedes WordCounterPro-Tool in einer Liste.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Free browser-based counter for characters, letters, digits, words and syllables, with a syllable breakdown for each word.": "Kostenloser browserbasierter Zähler für Zeichen, Buchstaben, Ziffern, Wörter und Silben, mit einer Silbenaufschlüsselung für jedes Wort.",
+  "Character & Syllable Counter": "Zeichen- und Silbenzähler",
+  "They feed readability formulas such as Flesch Reading Ease, they set the metre of poetry and song lyrics, and they help name products or write slogans that are easy to say.": "Sie unterstützen Lesbarkeitsformeln wie Flesch Reading Ease, geben den Maßstab für Poesie und Liedtexte vor und helfen dabei, Produkte zu benennen oder Slogans zu schreiben, die leicht auszusprechen sind.",
+  "What are syllable counts used for?": "Wozu dient die Silbenzählung?",
+  "The characters figure includes spaces, punctuation and line breaks, which matches what most character limits measure. The without-spaces figure removes every space, tab and line break, and the letters figure counts only A to Z.": "Die Zeichenzahl umfasst Leerzeichen, Satzzeichen und Zeilenumbrüche, was den meisten Zeichengrenzen entspricht. Die Zahl ohne Leerzeichen entfernt alle Leerzeichen, Tabulatoren und Zeilenumbrüche, und die Zahl mit Buchstaben zählt nur von A bis Z.",
+  "Do spaces and line breaks count as characters?": "Zählen Leerzeichen und Zeilenumbrüche als Zeichen?",
+  "Syllable counts depend on accent and on the dictionary a tool uses. Words such as fire, hour and every are commonly pronounced with different syllable counts, so small differences between tools are normal.": "Die Anzahl der Silben hängt vom Akzent und vom Wörterbuch ab, das ein Tool verwendet. Wörter wie „Fire“, „Hour“ und „Every“ werden üblicherweise mit unterschiedlicher Silbenanzahl ausgesprochen, daher sind kleine Unterschiede zwischen den Werkzeugen normal.",
+  "Why does the syllable count differ from another calculator?": "Warum unterscheidet sich die Silbenzählung von einem anderen Rechner?",
+  "Each word is broken into vowel groups. A silent final e is dropped, a word ending in a consonant plus le keeps that last syllable, and words of three letters or fewer count as one. It is a rule-based estimate rather than a dictionary lookup.": "Jedes Wort ist in Vokalgruppen unterteilt. Ein stummes Schluss-e entfällt, ein Wort, das mit einem Konsonanten plus le endet, behält die letzte Silbe und Wörter mit drei oder weniger Buchstaben zählen als eins. Es handelt sich eher um eine regelbasierte Schätzung als um eine Wörterbuchsuche.",
+  "How are syllables counted?": "Wie werden Silben gezählt?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

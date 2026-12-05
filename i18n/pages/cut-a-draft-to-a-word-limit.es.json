@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Cómo cortar un borrador hasta un límite de palabras – WordCounterPro",
+  "description": "Formas prácticas de recortar un ensayo o artículo a un límite de palabras sin perder el sentido.",
+  "ogTitle": "Cómo cortar un borrador hasta un límite de palabras – WordCounterPro",
+  "ogDescription": "Formas prácticas de recortar un ensayo o artículo a un límite de palabras sin perder el sentido."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Todos los artículos</a> · Actualizado el 13 de noviembre de 2026</p>\r\n<h1>Cómo cortar un borrador a un límite de palabras</h1>\r\n<p class=\"lead\">Tener 200 palabras por encima del límite se siente peor de lo que es. La mayoría de los borradores contienen más de 200 palabras de relleno.</p>\r\n<h2>Comience con los números</h2>\r\n<p>Pega el borrador en el contador y observa cuántas palabras necesitas perder. Conviértalo en un objetivo por párrafo. Recortar diez palabras de cada uno de los veinte párrafos es más fácil que recortar un párrafo que te guste.</p>\r\n<h2>Cortar en este orden</h2>\r\n<ol><li><strong>Aperturas para aclarar la garganta.</strong> Frases como “Es importante tener en cuenta que” no añaden nada. Bórralos y comienza con el punto.</li>\r\n<li><strong>Palabras duplicadas.</strong> “Claro y obvio”, “planes y metas”. Quédate con la palabra más fuerte.</li>\r\n<li><strong>Intensificadores débiles.</strong> Palabras como “muy”, “realmente” y “bastante” rara vez ayudan.</li>\r\n<li><strong>Puntos repetidos.</strong> Si dos oraciones dicen lo mismo, quédate con la mejor.</li>\r\n<li><strong>Introducciones largas.</strong> “En el caso de que” se convierta en “si”. “Por el hecho de que” se convierte en “porque”.</li></ol>\r\n<h2>Usa las herramientas</h2>\r\n<p>La densidad de palabras clave muestra las palabras que usa en exceso, y buscar y reemplazar le permite buscar un hábito como \"eso\" o \"solo\" y decidir, uno por uno, si cada uno es necesario. Establece un objetivo máximo para que la barra de progreso te indique el momento en que estás dentro del límite.</p>\r\n<h2>Sepa cuando parar</h2>\r\n<p>No recortes hasta que la escritura se sienta sin aliento. Si aún no has terminado, corta un ejemplo o una sección completa en lugar de apretar cada frase. Lea el resultado en voz alta con Corrección de revisión para comprobar que aún suena natural.</p>\r\n<p><a href=\"../index.html\">Prueba el contador de palabras »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p>Un contador de palabras privado y gratuito que se ejecuta en su navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Campo de golf</p><span class=\"fl\"><a href=\"../about.html\">sobre nosotros</a> | <a href=\"../sitemap.html\">mapa del sitio</a> | <a href=\"../terms.html\">condiciones de uso</a> | <a href=\"../privacy.html\">política de privacidad</a> | <a href=\"../contact.html\">contacto</a> | <a href=\"../contact.html?type=bug\">informar un error</a> | <a href=\"../tools.html\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Kent Williams": "kent williams",
+  "Practical ways to trim an essay or article to a word limit without losing your point.": "Formas prácticas de recortar un ensayo o artículo a un límite de palabras sin perder el sentido.",
+  "How to Cut a Draft to a Word Limit": "Cómo cortar un borrador a un límite de palabras"
+ }
+}

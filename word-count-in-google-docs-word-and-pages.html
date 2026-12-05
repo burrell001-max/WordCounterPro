@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Count Words in Google Docs, Word and Pages – WordCounterPro</title>
+<meta name="description" content="Where the word count lives in Google Docs, Microsoft Word and Apple Pages, how to count a selection only, and why the three apps disagree by a few words.">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="How to Count Words in Google Docs, Word and Pages">
+<meta property="og:description" content="Where each app hides its word count, how to count a selection, and why the totals never quite match.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Count Words in Google Docs, Word and Pages">
+<meta name="twitter:description" content="Where each app hides its word count, how to count a selection, and why the totals never quite match.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Count Words in Google Docs, Word and Pages","description":"Where the word count lives in Google Docs, Microsoft Word and Apple Pages, how to count a selection only, and why the three apps disagree by a few words.","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Kent Williams"},"publisher":{"@type":"Organization","name":"WordCounterPro","url":"https://burrell001-max.github.io/WordCounterPro/"},"mainEntityOfPage":"https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Why does Google Docs count more words than Microsoft Word?","acceptedAnswer":{"@type":"Answer","text":"The apps define a word slightly differently. Google Docs tends to split on spaces, so a hyphenated compound and a number with a slash may count as separate or joined words in ways Word handles differently. Footnotes, headers and text boxes are also included by some apps and skipped by others."}},{"@type":"Question","name":"Does the word count include headings and the title?","acceptedAnswer":{"@type":"Answer","text":"In all three apps the count covers every word in the document body, including headings and the title if they are typed into the document. If an assignment excludes the title or the reference list, select only the body text and read the selection count instead."}},{"@type":"Question","name":"How do I count words in Google Docs on a phone?","acceptedAnswer":{"@type":"Answer","text":"Open the document, tap the three-dot menu at the top right and choose Word count. The same screen reports characters and pages, and you can tick a box to show the count while you type."}},{"@type":"Question","name":"Is the browser word counter more accurate than the app?","acceptedAnswer":{"@type":"Answer","text":"Neither is more accurate in an absolute sense, because there is no single official definition of a word. What matters is using the same counter as the system that will judge your submission, and leaving a small margin so a different method cannot push you over the limit."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</div></nav>
+
+<main class="wrap" id="main">
+<article>
+  <div class="intro" data-i18n-region="intro">
+    <h1>How to Count Words in Google Docs, Word and Pages</h1>
+    <p class="byline">By <a href="about.html">Kent Williams</a> · <time datetime="2026-12-04">December 4, 2026</time> · 8 min read</p>
+    <p>Every writing app can count words, and every one of them hides the number somewhere slightly different. Here is where to find it in Google Docs, Microsoft Word and Apple Pages, how to count only part of a document, and why the three totals rarely agree.</p>
+  </div>
+
+  <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small data-i18n="ui.advertisement">Advertisement</small></div>
+
+  <section class="card prose" data-i18n-region="body">
+    <h2>Counting words in Google Docs</h2>
+    <p>Google Docs keeps the count behind a menu, which is the main reason people cannot find it. Open the document and choose <strong>Tools &gt; Word count</strong>, or press <strong>Ctrl+Shift+C</strong> on Windows and ChromeOS, or <strong>Command+Shift+C</strong> on a Mac. A small dialog reports pages, words and characters, with and without spaces.</p>
+    <h3>Counting only a selection</h3>
+    <p>Select the text first and open the same dialog. Docs then shows two figures: the count for the selection and the count for the whole document, so you can check a paragraph against a limit without scrolling to the end.</p>
+    <h3>Show the count while you type</h3>
+    <p>Tick <strong>Display word count while typing</strong> in that dialog and a small box appears at the bottom left of the page, updating as you write. Click it to reopen the detailed figures. This is the most useful setting for anyone working to a limit, because it removes the guesswork between checks.</p>
+    <h3>On a phone or tablet</h3>
+    <p>Open the document, tap the three-dot menu at the top right, then <strong>Word count</strong>. The mobile dialog reports characters and characters excluding spaces alongside the word total. Select text first if you want the selection counted.</p>
+
+    <h2>Counting words in Microsoft Word</h2>
+    <p>Word puts the number on screen by default. The status bar along the bottom shows the word count for the whole document and updates as you type. Clicking that number opens the Word Count dialog with pages, words, characters with and without spaces, paragraphs and lines.</p>
+    <h3>The Review tab</h3>
+    <p><strong>Review &gt; Word Count</strong> opens the same dialog. It is worth knowing because the status bar can be customised away, and on a shared or college computer someone may have removed it.</p>
+    <h3>Counting a selection</h3>
+    <p>Select the text and the status bar changes to show something like “120 of 1,840 words”, with the selection first. The dialog repeats the pair. That makes it easy to check a section against a section budget without leaving the page.</p>
+    <h3>What Word includes</h3>
+    <p>By default the count covers the main body text. Word counts text in headers, footers and text boxes only when you ask it to, using the option in the Word Count dialog, and footnotes and endnotes are excluded from the main figure. If your limit excludes references, you will often need to subtract them by hand or move them into a separate section for the final check.</p>
+    <h3>Word on the web and on mobile</h3>
+    <p>In Word for the web, the count sits on the status bar at the bottom of the editing window. In the mobile apps, open the <strong>Home</strong> or <strong>Review</strong> ribbon and look for Word Count; on a small screen it is usually inside the overflow menu.</p>
+
+    <h2>Counting words in Apple Pages</h2>
+    <p>Pages hides the count in the View menu. Choose <strong>View &gt; Show Word Count</strong> and a counter appears at the bottom of the window. Clicking it cycles through words, characters, paragraphs, pages and other statistics, which makes it easy to check a character limit for a social post as well as a word limit for an essay.</p>
+    <h3>Counting a selection</h3>
+    <p>Select the text and the counter switches to the selection automatically, showing the count for the highlighted words. Click the counter to choose which statistic it displays.</p>
+    <h3>On iPhone and iPad</h3>
+    <p>Tap <strong>View</strong> in the toolbar, then turn on <strong>Word Count</strong>. The counter appears at the bottom of the page and updates as you edit.</p>
+
+    <h2>Why the numbers disagree</h2>
+    <p>Three apps, three totals, and none of them wrong. A word is not a formally defined object, so each app makes its own decisions. The usual causes of a difference are:</p>
+    <table>
+      <thead><tr><th>Cause</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Hyphenated compounds</td><td>A term such as “well-known” may count as one word or as two.</td></tr>
+        <tr><td>Numbers and symbols</td><td>“2026”, “3/4” and a standalone “&amp;” may each be counted or ignored.</td></tr>
+        <tr><td>Punctuation spacing</td><td>An em dash with no spaces can join two words into one.</td></tr>
+        <tr><td>Footnotes and endnotes</td><td>Excluded by some apps, included by others, and often excluded by the organisation setting the limit.</td></tr>
+        <tr><td>Headers, footers, text boxes</td><td>Counted only when the app is told to include them.</td></tr>
+        <tr><td>Non-Latin scripts</td><td>Languages written without spaces between words are segmented differently by each app.</td></tr>
+      </tbody>
+    </table>
+    <p>A difference of one or two per cent between two apps is normal and not a sign that something is broken.</p>
+
+    <h2>Reconciling the count with a submission system</h2>
+    <p>Application portals, journals and grant systems each run their own counter, and their number is the one that matters. Before submitting, paste your text into the <a href="index.html">WordCounterPro word counter</a> and compare its total with the one the portal reports. A gap of five or ten words is common; a gap of a hundred means something structural is being counted differently, such as a reference list or a table.</p>
+    <p>Then leave a margin. Aim to finish two or three per cent under the stated limit, because a late edit, a converted file or a different counting method can easily push a draft over. If the limit is 650 words, treating 630 as your target is safer than landing on 649.</p>
+
+    <h2>A quick end-to-end check</h2>
+    <ol>
+      <li>Read the instructions again and note whether references, headings and the title count.</li>
+      <li>Count the body text in the app you wrote in, selecting only the part that counts.</li>
+      <li>Paste the same selection into a browser counter and compare.</li>
+      <li>Cut until the higher of the two numbers is under the limit with a small margin.</li>
+      <li>Paste the final text into the submission system and read its own figure before you press send.</li>
+    </ol>
+    <p>If the piece needs trimming, our guide to <a href="blog-cutting-word-limits.html">cutting a draft to a word limit</a> walks through a method that removes paragraphs before adverbs, which is usually where the real savings are.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="faq">
+    <h2>Frequently asked questions</h2>
+    <h3>Why does Google Docs count more words than Microsoft Word?</h3>
+    <p>The apps define a word slightly differently. Docs tends to split on spaces, while Word applies its own rules to hyphenated compounds, numbers with slashes and symbols. Footnotes, headers and text boxes are also included by some apps and skipped by others.</p>
+    <h3>Does the count include headings and the title?</h3>
+    <p>In all three apps the count covers every word in the document body, including headings and a title typed into the document. If an assignment excludes the title or the reference list, select only the body text and read the selection count.</p>
+    <h3>How do I count words in Google Docs on a phone?</h3>
+    <p>Open the document, tap the three-dot menu at the top right and choose Word count. The same screen reports characters and pages, and you can tick a box to show the count while you type.</p>
+    <h3>Is a browser word counter more accurate than the app?</h3>
+    <p>Neither is more accurate in an absolute sense, because there is no single official definition of a word. What matters is using the same counter as the system that will judge your submission, and leaving a margin so a different method cannot push you over.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="more">
+    <h2>Keep reading</h2>
+    <ul>
+      <li><a href="blog-cutting-word-limits.html">Cutting a draft to a strict word limit</a> – a layered method that keeps the argument intact.</li>
+      <li><a href="essay-and-college-application-word-limits.html">Essay and college application word limits</a> – the limits you are most likely to meet, and how to plan for them.</li>
+      <li><a href="word-and-character-limits-cheat-sheet.html">Word and character limits cheat sheet</a> – the numbers for social posts, titles and meta descriptions.</li>
+      <li><a href="index.html">Word Counter &amp; Character Counter</a> – check the same text in a browser, with reading time and a goal bar.</li>
+      <li><a href="tools.html">All tools</a> – readability, keyword density, syllables and more.</li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p data-i18n="footer.tagline">A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh" data-i18n="footer.links">Links</p><span class="fl"><a href="about.html" data-i18n="footer.about">about us</a> | <a href="sitemap.html" data-i18n="footer.sitemap">sitemap</a> | <a href="terms.html" data-i18n="footer.terms">terms of use</a> | <a href="privacy.html" data-i18n="footer.privacy">privacy policy</a> | <a href="contact.html" data-i18n="footer.contact">contact</a> | <a href="contact.html?type=bug" data-i18n="footer.bug">report a bug</a> | <a href="tools.html" data-i18n="footer.tools">more tools</a></span></section>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Nutzungsbedingungen – WordCounterPro",
+  "description": "Die Bedingungen für die Nutzung von WordCounterPro, einem kostenlosen Online-Wortzähler.",
+  "ogTitle": "Nutzungsbedingungen – WordCounterPro",
+  "ogDescription": "Die Bedingungen für die Nutzung von WordCounterPro, einem kostenlosen Online-Wortzähler."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Nutzungsbedingungen</h1>\r\n<p class=\"meta\">Letzte Aktualisierung: 5. Dezember 2026</p>\r\n<p>Durch die Nutzung von WordCounterPro stimmen Sie diesen Bedingungen zu. Wenn Sie damit nicht einverstanden sind, nutzen Sie die Website bitte nicht.</p>\r\n<h2>Der Dienst</h2>\r\n<p>WordCounterPro ist ein kostenloses Online-Schreibtool. Wir können Funktionen jederzeit und ohne Vorankündigung ändern, aussetzen oder entfernen.</p>\r\n<h2>Keine Garantie</h2>\r\n<p>Die Website wird „wie besehen“ und „wie verfügbar“ ohne Gewährleistungen jeglicher Art bereitgestellt. Zählungen, Leseniveau, Lese-, Sprech- und Handschriftzeiten, Wortanzahl des Verlags, Keyword-Dichte und Flow-Score sind Schätzungen und können von anderen Tools oder den Zahlen abweichen, die ein Verlag, Lehrer oder eine Plattform verwendet. Überprüfen Sie alle wichtigen Grenzwerte anhand der offiziellen Anforderungen.</p>\r\n<h2>Ihre Inhalte</h2>\r\n<p>Sie behalten alle Rechte an dem von Ihnen verfassten Text. Wir erhalten es nicht und beanspruchen auch keine Rechte daran. Sie sind für Ihre Inhalte und deren Sicherung verantwortlich; Der Browserspeicher kann jederzeit gelöscht werden und es kann nicht garantiert werden, dass gespeicherte Dokumente erhalten bleiben.</p>\r\n<h2>Akzeptable Verwendung</h2>\r\n<p>Nutzen Sie die Website nicht, um gegen das Gesetz zu verstoßen, ihren Betrieb zu stören oder zu versuchen, sie zu kopieren oder mit automatisierten Anfragen zu überlasten.</p>\r\n<h2>Werbung und Links Dritter</h2>\r\n<p>Auf der Website werden möglicherweise Anzeigen geschaltet und Links zu anderen Websites bereitgestellt. Wir kontrollieren diese Websites nicht und sind nicht für deren Inhalte oder Praktiken verantwortlich.</p>\r\n<h2>Haftungsbeschränkung</h2>\r\n<p>Soweit gesetzlich zulässig, haften wir nicht für Verluste, einschließlich verlorener Texte oder Daten, die durch Ihre Nutzung der Website entstehen.</p>\r\n<h2>Änderungen und Kontakt</h2>\r\n<p>Wir können diese Bedingungen aktualisieren und das oben genannte Datum ändern, wenn wir dies tun. Eine fortgesetzte Nutzung bedeutet, dass Sie die aktualisierten Bedingungen akzeptieren. Fragen? Besuchen Sie die <a href=\"contact.html\">Kontaktseite</a>.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"about.html\">Über uns</a> | <a href=\"sitemap.html\">Sitemap</a> | <a href=\"terms.html\">Nutzungsbedingungen</a> | <a href=\"privacy.html\">Datenschutzerklärung</a> | <a href=\"contact.html\">Kontakt</a> | <a href=\"contact.html?type=bug\">Fehler melden</a> | <a href=\"tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Corrector de pruebas de voz: escuche su escritura leída en voz alta | Contador de palabrasPro",
+  "description": "Escuche sus escritos leídos en voz alta con la voz integrada de su navegador para detectar errores tipográficos, palabras repetidas y frases incómodas. Velocidad gratuita, privada y regulable.",
+  "ogTitle": "Corrector de pruebas por voz: escuche su escritura leída en voz alta",
+  "ogDescription": "Escuche sus escritos leídos en voz alta con la voz integrada de su navegador para detectar errores tipográficos, palabras repetidas y frases incómodas.",
+  "twitterTitle": "Corrector de voz – WordCounterPro",
+  "twitterDescription": "Escuche su borrador leído en voz alta para detectar errores tipográficos y frases torpes."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Corrector de voz</h1>\r\n    <p>Escuche su texto leído en voz alta para captar frases incómodas, palabras repetidas y errores tipográficos que sus ojos pasan por alto. La voz proviene de tu propio navegador.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Cómo utilizar el corrector de voz</h2>\r\n    <p>Tu oído capta los problemas que tus ojos pasan por alto. Cuando lees en silencio, tu cerebro completa las palabras que faltan y suaviza las oraciones torpes. Cuando escuchas el texto en voz alta, esos problemas se destacan. El corrector de voz lee su borrador en voz alta utilizando la voz integrada de su navegador.</p>\r\n    <ol>\r\n      <li><strong>Pega o escribe tu texto</strong> en el cuadro de arriba.</li>\r\n      <li><strong>Establece la velocidad</strong> con el control deslizante, de 0,5 (lento) a 2 (rápido). La velocidad se aplica cuando comienza la lectura, así que deténgase y comience nuevamente para cambiarla.</li>\r\n      <li><strong>Haz clic en Comenzar a leer en voz alta.</strong> Síguelo en la pantalla mientras escuchas.</li>\r\n      <li><strong>Pausar o detener</strong> cada vez que quieras arreglar algo, luego comenzar de nuevo después de editar.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Que escuchar</h2>\r\n    <ul>\r\n      <li><strong>Palabras faltantes o repetidas.</strong> Las palabras duplicadas como “the the” y las palabras eliminadas son fáciles de escuchar y fáciles de pasar por alto en la página.</li>\r\n      <li><strong>Oraciones continuas.</strong> Si te quedarías sin aliento antes de que termine la oración, probablemente sea demasiado larga. Divídelo.</li>\r\n      <li><strong>Ritmo incómodo.</strong> Un pasaje que suena plano o entrecortado puede necesitar oraciones de diferentes longitudes. Nuestra guía para <a href=\"blog-sentence-flow-rhythm.html\">usar Flow Score para corregir la escritura monótona</a> muestra cómo hacerlo.</li>\r\n      <li><strong>Palabras y frases repetidas.</strong> Usar la misma palabra tres veces en unas pocas líneas se vuelve obvio cuando se habla.</li>\r\n      <li><strong>Palabras confusas.</strong> Un error tipográfico a menudo se pronuncia mal, lo que hace que sea fácil de detectar.</li>\r\n    </ul>\r\n    <h3>Lo que escuchar no captará</h3>\r\n    <p>Las palabras que suenan igual, como “their”, “there” y “they are”, se pronuncian de manera idéntica, por lo que no se puede escuchar la diferencia. Compruébalos a ojo. La voz también lee exactamente lo que está escrito, por lo que no le dirá si su gramática o sus datos son correctos.</p>\r\n    <h3>Notas del navegador y de privacidad</h3>\r\n    <p>La herramienta utiliza la voz integrada en su navegador y dispositivo, por lo que el sonido y la calidad dependen de ellos. Si no se reproduce nada, verifique su volumen, pruebe con otro navegador o asegúrese de que su dispositivo tenga instalada una voz de texto a voz. Algunos navegadores utilizan voces en línea, en cuyo caso el texto puede ser procesado por el servicio de voz del fabricante del navegador. Para texto confidencial, utilice un navegador o voz que funcione sin conexión. Nuestra <a href=\"privacy.html\">política de privacidad</a> tiene más detalles.</p>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Preguntas frecuentes</h2>\r\n    <h3>¿El corrector de voz revisa la gramática u ortografía?</h3>\r\n    <p>No. Solo lee tu texto en voz alta. No corrige, resalta ni marca nada, así que tú escuchas.</p>\r\n    <h3>¿Puedo cambiar la voz?</h3>\r\n    <p>No en esta página. Utiliza la voz predeterminada de su navegador. Por lo general, puedes cambiar esto en la configuración de voz de tu dispositivo o navegador.</p>\r\n    <h3>¿Puedo cambiar la velocidad mientras lee?</h3>\r\n    <p>La velocidad se establece cuando comienza la lectura. Para cambiarlo, haga clic en Detener, ajuste el control deslizante y comience de nuevo.</p>\r\n    <h3>¿Por qué no suena nada?</h3>\r\n    <p>Asegúrese de que el cuadro de texto no esté vacío, que el volumen esté alto y que su dispositivo tenga voz de texto a voz. Si aún no funciona, pruebe con otro navegador.</p>\r\n    <h3>¿Mi mensaje de texto se envía a alguna parte?</h3>\r\n    <p>Esta página no envía su texto a nuestros servidores. Dependiendo de su navegador y de la voz que utilice, el texto puede ser manejado por el servicio de voz del navegador.</p>\r\n    <h3>¿Cuánto texto puede leer a la vez?</h3>\r\n    <p>Eso depende de tu navegador. Si la lectura se detiene antes de tiempo en un borrador largo, intente pegarlo en secciones más pequeñas.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Más herramientas de escritura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a>: incluye lectura en voz alta, escritura por voz y puntuación de flujo.</li>\r\n      <li><a href=\"text-cleaner.html\">Limpiador de texto</a> – elimina espacios adicionales y líneas en blanco antes de leer.</li>\r\n      <li><a href=\"case-converter.html\">Convertidor de casos</a> – cambiar la capitalización.</li>\r\n      <li><a href=\"goal-tracker.html\">Rastreador de objetivos</a> – realiza un seguimiento de un objetivo de recuento de palabras.</li>\r\n      <li><a href=\"readability-score-calculator.html\">Calculadora de puntuación de legibilidad</a>: comprueba lo fácil que es leer tu borrador.</li>\r\n    </ul>\r\n    <h3>Guías que vale la pena leer</h3>\r\n    <ul>\r\n      <li><a href=\"blog-speech-writing-timing.html\">Escritura de discursos: sincronización y recuento de palabras</a></li>\r\n      <li><a href=\"blog-improving-academic-essays.html\">Estructuración de ensayos académicos y trabajos de investigación</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript and a speech synthesis voice": "Requiere JavaScript y una voz de síntesis de voz.",
+  "Free browser-based voice proofreader that reads your writing aloud using the device speech voice.": "Corrector de voz gratuito basado en navegador que lee su escritura en voz alta utilizando la voz del dispositivo.",
+  "Voice Proofreader": "Corrector de voz",
+  "That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.": "Eso depende de tu navegador. Si la lectura se detiene antes de tiempo en un borrador largo, intente pegarlo en secciones más pequeñas.",
+  "How much text can it read at once?": "¿Cuánto texto puede leer a la vez?",
+  "This page does not send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser's speech service.": "Esta página no envía su texto a nuestros servidores. Dependiendo de su navegador y de la voz que utilice, el texto puede ser manejado por el servicio de voz del navegador.",
+  "Is my text sent anywhere?": "¿Mi mensaje de texto se envía a alguna parte?",
+  "Make sure the text box is not empty, your volume is up and your device has a text-to-speech voice. If it still does not work, try a different browser.": "Asegúrese de que el cuadro de texto no esté vacío, que el volumen esté alto y que su dispositivo tenga voz de texto a voz. Si aún no funciona, pruebe con otro navegador.",
+  "Why is nothing playing?": "¿Por qué no suena nada?",
+  "The speed is set when reading starts. To change it, click Stop, adjust the slider and start again.": "La velocidad se establece cuando comienza la lectura. Para cambiarlo, haga clic en Detener, ajuste el control deslizante y comience de nuevo.",
+  "Can I change the speed while it is reading?": "¿Puedo cambiar la velocidad mientras lee?",
+  "Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings.": "No en esta página. Utiliza la voz predeterminada de su navegador. Por lo general, puedes cambiar esto en la configuración de voz de tu dispositivo o navegador.",
+  "Can I change the voice?": "¿Puedo cambiar la voz?",
+  "No. It only reads your text aloud. It does not correct, highlight or flag anything, so you do the listening.": "No. Solo lee tu texto en voz alta. No corrige, resalta ni marca nada, así que tú escuchas.",
+  "Does the Voice Proofreader check grammar or spelling?": "¿El corrector de voz revisa la gramática u ortografía?",
+  "All tools": "Todas las herramientas"
+ }
+}

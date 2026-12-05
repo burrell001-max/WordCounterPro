@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Manuskriptlängen-Konverter – Wörter in Seiten | WordCounterPro",
+  "description": "Wandeln Sie eine Wortanzahl in Manuskriptseiten, Lesezeit, Sprechzeit und Handschriftzeit um. Wählen Sie Seitengröße, Schriftgröße und Abstand und passen Sie jede Geschwindigkeit an.",
+  "ogTitle": "Manuskriptlängen-Konverter – Wörter in Seiten",
+  "ogDescription": "Wandeln Sie die Anzahl der Wörter in Seiten, Lesezeit, Sprechzeit und Handschriftzeit um, mit einstellbarer Seitengröße, Schriftgröße und Wörtern pro Seite.",
+  "twitterTitle": "Manuskriptlängenkonverter – WordCounterPro",
+  "twitterDescription": "Wörter zu Seiten, Lesezeit und Sprechzeit, mit Ihrer eigenen Seitengröße, Schriftgröße und Geschwindigkeit."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Manuskriptlängenkonverter</h1>\n    <p>Geben Sie eine Wortanzahl ein, um zu sehen, wie viele Seiten es füllt, wie lange es dauert, es zu lesen, laut auszusprechen und von Hand zu schreiben. Alle unten aufgeführten Einstellungen sind anpassbar.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So funktioniert die Konvertierung</h2>\n    <p>Verleger, Agenten und Zeitschriften sprechen immer noch von der Länge in Seiten, auch wenn die meisten Texte in einem Textverarbeitungsprogramm erfolgen. Der Standard, den sie meinen, ist ein Manuskript mit doppeltem Zeilenabstand in 12-Punkt-Schrift und einem Zoll Rand: etwa 250 Wörter pro Seite. Dieser Wert ist ein Durchschnittswert, von dem dieser Konverter ausgeht.</p>\n    <h3>Was ändert die Anzahl der Seiten?</h3>\n    <ul>\n      <li><strong>Abstand.</strong> Ein einzelner Abstand halbiert ungefähr die Seitenzahl, da doppelt so viele Zeilen hineinpassen.</li>\n      <li><strong>Schriftgröße.</strong> Durch die Reduzierung von 12 pt auf 11 pt passen etwa ein Zehntel mehr Wörter auf jede Seite.</li>\n      <li><strong>Seitengröße.</strong> A4 ist etwas höher und schmaler als US-Letter und bietet bei gleichen Rändern etwas mehr Text.</li>\n      <li><strong>Wörter pro Seite.</strong> Überschreiben Sie die Zahl, wenn Ihre Vorlage oder Ihr Herausgeber eine solche angibt, zum Beispiel 300 Wörter für einen Geschäftsbericht.</li>\n    </ul>\n    <h3>Zeitschätzungen</h3>\n    <p>Die Lesezeit teilt Ihre Wortzahl durch eine stille Lesegeschwindigkeit von 238 Wörtern pro Minute. Die Sprechzeit beträgt 150 Wörter pro Minute, ein angenehmes Tempo für eine Präsentation oder ein Hörbuch. Beim Handschreiben werden 20 Wörter pro Minute benötigt. Alle drei sind oben anpassbar, da das Lesen eines technischen Drehbuchs, einer dialoglastigen Szene und einer dichten Argumentation nicht die gleiche Zeit in Anspruch nimmt.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Typische Manuskriptlängen</h2>\n    <p>Bei diesen Bereichen handelt es sich eher um Konventionen bei der Veröffentlichung als um Regeln. Genre, Publikum und Markt bewegen sie.</p>\n    <table>\n      <thead><tr><th>Bilden</th><th>Wortanzahl</th><th>Seiten mit 250 Wörtern</th></tr></thead>\n      <tbody>\n        <tr><td>Kurzgeschichte</td><td>1.000–7.500</td><td>4–30</td></tr>\n        <tr><td>Novelle</td><td>7.500–17.500</td><td>30–70</td></tr>\n        <tr><td>Novelle</td><td>17.500–40.000</td><td>70–160</td></tr>\n        <tr><td>Roman</td><td>40.000–100.000</td><td>160–400</td></tr>\n        <tr><td>Aufsatz</td><td>500–5.000</td><td>2–20</td></tr>\n        <tr><td>Masterarbeit</td><td>20.000–50.000</td><td>80–200</td></tr>\n        <tr><td>Doktorarbeit</td><td>50.000–100.000</td><td>200–400</td></tr>\n      </tbody>\n    </table>\n    <p>Die Anzahl der Wörter verbreitet sich besser als die Anzahl der Seiten. Ein Dokument, das in einer anderen Schriftart oder mit breiteren Rändern verfasst ist, kann Seiten hinzugewinnen, ohne ein einziges Wort zu gewinnen, und deshalb verlangen die meisten Einreichungsrichtlinien Wörter. Verwenden Sie die Seitenabbildung für die Planung, nicht für die Einhaltung von Vorschriften.</p>\n    <p>Um einen echten Entwurf statt eines hypothetischen zu messen, fügen Sie ihn in den <a href=\"index.html\">Wortzähler</a> ein und lesen Sie die Gesamtwerte im Detailbereich ab. Wenn Sie einen Vortrag vorbereiten, erfahren Sie im <a href=\"blog-speech-writing-timing.html\">Leitfaden zum Timing einer Rede</a>, wo Sie langsamer werden sollten.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Wie viele Wörter befinden sich auf einer Seite mit doppeltem Zeilenabstand?</h3>\n    <p>Eine Seite mit doppeltem Zeilenabstand in 12-Punkt-Schrift auf US-Letter-Papier enthält etwa 250 Wörter mit einem Rand von 1 Zoll. Durch einfachen Abstand verdoppelt sich dieser Wert auf etwa 500 Wörter. A4-Papier hält bei gleichen Einstellungen etwas mehr.</p>\n    <h3>Warum ist die Seitenzahl meines Textverarbeitungsprogramms unterschiedlich?</h3>\n    <p>Textverarbeitungsprogramme zählen echte Seiten, sodass Dialoge, kurze Absätze, Überschriften und Leerzeilen die Gesamtzahl verändern. Dieser Konverter verwendet einen konstanten Durchschnitt, den Verlage meinen, wenn sie nach der Länge in Seiten fragen.</p>\n    <h3>Wie lange dauert es, 1.000 Wörter zu lesen?</h3>\n    <p>Bei einer stillen Lesegeschwindigkeit von 238 Wörtern pro Minute etwa vier Minuten. Das Vorlesen mit 150 Wörtern pro Minute dauert etwa sieben Minuten.</p>\n    <h3>Soll ich meine Wortzahl oder meine Seitenzahl angeben?</h3>\n    <p>Geben Sie die Anzahl der Wörter an, es sei denn, die Richtlinien verlangen Seiten. Die Anzahl der Wörter ändert sich nicht mit der Schriftart, dem Rand oder der Papiergröße, weshalb die meisten Verlage, Agenten und Zeitschriften danach fragen.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Verwandte Tools</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – Zählen Sie einen echten Entwurf und sehen Sie dessen Lesezeit und Leseniveau.</li>\n      <li><a href=\"syllable-counter.html\">Zeichen- und Silbenzähler</a> – Zeichen, Silben und Wortaufschlüsselung.</li>\n      <li><a href=\"readability-score-calculator.html\">Lesbarkeits-Score-Rechner</a> – wie schwer der fertige Text zu lesen ist.</li>\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">Wie lang sollte ein Blogbeitrag sein?</a> – Längenhinweis für Online-Schreiben.</li>\n      <li><a href=\"tools.html\">Alle Tools</a> – jedes Tool auf der Website.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Convert a word count into manuscript pages, reading time, speaking time and handwriting time.": "Wandeln Sie eine Wortanzahl in Manuskriptseiten, Lesezeit, Sprechzeit und Handschriftzeit um.",
+  "Manuscript Length Converter": "Manuskriptlängenkonverter",
+  "Quote the word count unless the guidelines ask for pages. Word counts do not change with font, margin or paper size, which is why most publishers, agents and journals ask for them.": "Geben Sie die Anzahl der Wörter an, es sei denn, die Richtlinien verlangen Seiten. Die Anzahl der Wörter ändert sich nicht mit der Schriftart, dem Rand oder der Papiergröße, weshalb die meisten Verlage, Agenten und Zeitschriften danach fragen.",
+  "Should I quote my word count or my page count?": "Soll ich meine Wortzahl oder meine Seitenzahl angeben?",
+  "At a silent reading speed of 238 words per minute, about four minutes. Reading aloud at 150 words per minute takes closer to seven minutes.": "Bei einer stillen Lesegeschwindigkeit von 238 Wörtern pro Minute etwa vier Minuten. Das Vorlesen mit 150 Wörtern pro Minute dauert etwa sieben Minuten.",
+  "How long does it take to read 1,000 words?": "Wie lange dauert es, 1.000 Wörter zu lesen?",
+  "Word processors count real pages, so dialogue, short paragraphs, headings and blank lines change the total. This converter uses a steady average, which is what publishers mean when they ask for a length in pages.": "Textverarbeitungsprogramme zählen echte Seiten, sodass Dialoge, kurze Absätze, Überschriften und Leerzeilen die Gesamtzahl verändern. Dieser Konverter verwendet einen konstanten Durchschnitt, den Verlage meinen, wenn sie nach der Länge in Seiten fragen.",
+  "Why is my word processor's page count different?": "Warum ist die Seitenzahl meines Textverarbeitungsprogramms unterschiedlich?",
+  "A double-spaced page in 12-point type on US Letter paper holds about 250 words with one-inch margins. Single spacing doubles that to roughly 500 words. A4 paper holds slightly more at the same settings.": "Eine Seite mit doppeltem Zeilenabstand in 12-Punkt-Schrift auf US-Letter-Papier enthält etwa 250 Wörter mit einem Rand von 1 Zoll. Durch einfachen Abstand verdoppelt sich dieser Wert auf etwa 500 Wörter. A4-Papier hält bei gleichen Einstellungen etwas mehr.",
+  "How many words are on a double-spaced page?": "Wie viele Wörter befinden sich auf einer Seite mit doppeltem Zeilenabstand?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

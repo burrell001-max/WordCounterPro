@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Temps de lecture, de parole et d'écriture – WordCounterPro",
+  "description": "Comment les temps de lecture, de parole et d'écriture sont estimés à partir d'un nombre de mots et comment les ajuster pour vous.",
+  "ogTitle": "Combien de temps cela prendra-t-il? Temps de lecture, de parole et d'écriture – WordCounterPro",
+  "ogDescription": "Comment les temps de lecture, de parole et d'écriture sont estimés à partir d'un nombre de mots et comment les ajuster pour vous."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Tous les articles</a> · Mis à jour le 13 novembre 2026</p>\r\n<h1>Combien de temps cela prendra-t-il? Temps de lecture, de parole et d’écriture</h1>\r\n<p class=\"lead\">Si vous chronométrez un discours, un script vidéo ou un article de blog, le nombre de mots se convertit en minutes avec une simple règle empirique.</p>\r\n<h2>Vitesses typiques</h2>\r\n<ul><li><strong>Lecture silencieuse :</strong> environ 238 mots par minute pour les adultes lisant des ouvrages non-fictionnels, selon des recherches largement utilisées pour estimer le temps de lecture.</li>\r\n<li><strong>Parler :</strong> souvent 130 à 170 mots par minute dans les présentations. WordCounterPro en utilise 150.</li>\r\n<li><strong>Écriture :</strong> beaucoup plus lente, généralement citée à environ 20 mots par minute pour copier du texte.</li></ul>\r\n<h2>Travailler le temps</h2>\r\n<p>Divisez votre nombre de mots par la vitesse. Un article de 1 500 mots lu en silence à une vitesse de 238 mots par minute prend environ six minutes et 18 secondes. Parlé à 150 mots par minute, cela prend dix minutes.</p>\r\n<h2>Faites-le vous convenir</h2>\r\n<p>Vous n'êtes pas une moyenne. Lisez un paragraphe à voix haute avec un minuteur, déterminez vos propres mots par minute et saisissez-le dans Paramètres afin que chaque estimation corresponde à la façon dont vous lisez, parlez ou écrivez réellement. N'oubliez pas que les pauses, les diapositives, les termes techniques et les éléments difficiles allongent tous les temps réels par rapport à l'estimation.</p>\r\n<h2>Bien l'utiliser</h2>\r\n<p>Pour discuter, visez un peu sous votre fente pour avoir de l'espace pour respirer. Pour le contenu Web, le temps de lecture est un indice utile pour les lecteurs, mais il ne doit jamais remplacer de bons titres ni un premier paragraphe clair.</p>\r\n<p><a href=\"../index.html\">Essayez le compteur de mots »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">à propos de nous</a> | <a href=\"../sitemap.html\">plan du site</a> | <a href=\"../terms.html\">conditions d'utilisation</a> | <a href=\"../privacy.html\">politique de confidentialité</a> | <a href=\"../contact.html\">contacter</a> | <a href=\"../contact.html?type=bug\">signaler un bug</a> | <a href=\"../tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "How reading, speaking and handwriting times are estimated from a word count, and how to adjust them for you.": "Comment les temps de lecture, de parole et d'écriture sont estimés à partir d'un nombre de mots et comment les ajuster pour vous.",
+  "How Long Will It Take? Reading, Speaking and Handwriting Time": "Combien de temps cela prendra-t-il? Temps de lecture, de parole et d’écriture"
+ }
+}

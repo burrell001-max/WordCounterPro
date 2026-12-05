@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Wort- und Zeichenbeschränkungen: Eine Kurzreferenz – WordCounterPro",
+  "description": "Typische Zeichenbeschränkungen für Social-Media-Beiträge, Titel und Meta-Beschreibungen sowie übliche Wortzahlen für Aufsätze und Artikel.",
+  "ogTitle": "Wort- und Zeichenbeschränkungen: Eine Kurzreferenz – WordCounterPro",
+  "ogDescription": "Typische Zeichenbeschränkungen für Social-Media-Beiträge, Titel und Meta-Beschreibungen sowie übliche Wortzahlen für Aufsätze und Artikel."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Alle Artikel</a> · Aktualisiert am 13. November 2026</p>\r\n<h1>Wort- und Zeichenbeschränkungen: Eine Kurzreferenz</h1>\r\n<p class=\"lead\">Die Grenzwerte variieren je nach Plattform und ändern sich im Laufe der Zeit, aber dies sind die Zahlen, nach denen Autoren am häufigsten fragen.</p>\r\n<h2>Charaktere</h2><div class=\"tablewrap\"><table><thead><tr><th>Wo</th><th>Typische Grenze</th></tr></thead><tbody><tr><td>X (Twitter)-Beitrag, Standardkonten</td><td>280 Zeichen</td></tr><tr><td>Instagram-Bildunterschrift</td><td>2.200 Zeichen</td></tr><tr><td>LinkedIn-Beitrag</td><td>3.000 Zeichen</td></tr><tr><td>YouTube-Videotitel</td><td>100 Zeichen</td></tr><tr><td>SMS-Textnachricht (grundlegende GSM-Zeichen)</td><td>160 Zeichen pro Nachricht</td></tr><tr><td>Seitentitel (SEO)</td><td>ca. 50–60 Zeichen, bevor es abgeschnitten werden kann</td></tr><tr><td>Meta-Beschreibung (SEO)</td><td>Es dauert etwa 150–160 Zeichen, bevor es abgeschnitten werden kann</td></tr><tr><td>Gemeinsamer Bewerbungsaufsatz</td><td>250–650 Wörter, je nach Aufforderung</td></tr></tbody></table></div><p class=\"meta\"></p>\r\n<h2>Worte</h2>\r\n<p>Als grober Richtwert gilt: Ein kurzer Blogbeitrag umfasst 600–1.000 Wörter, ein Standardartikel 1.000–2.000 Wörter und ein langer Leitfaden 2.500 oder mehr. Eine Textseite mit doppeltem Zeilenabstand fasst etwa 250–300 Wörter, während eine Seite mit einfachem Zeilenabstand etwa 500 Wörter enthält. Hierbei handelt es sich um Konventionen, nicht um Regeln. Befolgen Sie daher immer die Anweisungen, die Sie erhalten haben.</p>\r\n<h2>Zählen Leerzeichen?</h2>\r\n<p>Es kommt darauf an. Die meisten Plattformlimits zählen Leerzeichen und Satzzeichen. In einigen akademischen oder Übersetzungsunterlagen sind Zeichen ohne Leerzeichen angegeben. Im Bereich „Details“ werden beide Zahlen angezeigt. Überprüfen Sie daher, welche Zahl Ihr Limit verwendet.</p>\r\n<p><a href=\"../index.html\">Probieren Sie den Wortzähler aus »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">Über uns</a> | <a href=\"../sitemap.html\">Sitemap</a> | <a href=\"../terms.html\">Nutzungsbedingungen</a> | <a href=\"../privacy.html\">Datenschutzerklärung</a> | <a href=\"../contact.html\">Kontakt</a> | <a href=\"../contact.html?type=bug\">Fehler melden</a> | <a href=\"../tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Typical character limits for social posts, titles and meta descriptions, plus common word counts for essays and articles.": "Typische Zeichenbeschränkungen für Social-Media-Beiträge, Titel und Meta-Beschreibungen sowie übliche Wortzahlen für Aufsätze und Artikel.",
+  "Word and Character Limits: A Quick Reference": "Wort- und Zeichenbeschränkungen: Eine Kurzreferenz"
+ }
+}

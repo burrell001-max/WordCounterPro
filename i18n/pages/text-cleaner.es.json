@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Limpiador de texto: elimina espacios adicionales y líneas en blanco | Contador de palabrasPro",
+  "description": "Limpiar texto pegado: colapsar espacios repetidos, recortar bordes de líneas, eliminar líneas en blanco, etiquetas HTML, líneas duplicadas y emoji. Gratis, privado y basado en navegador.",
+  "ogTitle": "Limpiador de texto: elimina espacios adicionales y líneas en blanco",
+  "ogDescription": "Limpia el texto pegado con un solo clic: espacios repetidos, líneas en blanco, etiquetas HTML, comillas, líneas duplicadas y emoji. Gratis y privado.",
+  "twitterTitle": "Limpiador de texto – WordCounterPro",
+  "twitterDescription": "Elimine espacios adicionales, líneas en blanco, etiquetas HTML y líneas duplicadas del texto pegado."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Limpiador de texto</h1>\r\n    <p>Elimine el formato no deseado del texto pegado: espacios repetidos, líneas en blanco, etiquetas HTML, comillas, líneas duplicadas y emoji. Nada sale de tu navegador.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Cómo utilizar el limpiador de texto</h2>\r\n    <p>El texto copiado de archivos PDF, correos electrónicos, páginas web y documentos antiguos suele llegar con espacios adicionales, pestañas sueltas y grandes espacios entre párrafos. El limpiador de texto lo pone en orden. Solo cambia los espacios en blanco y el desorden, nunca tus palabras, y se ejecuta en tu navegador, por lo que tu texto no se envía a nuestros servidores.</p>\r\n    <ol>\r\n      <li><strong>Pega tu texto</strong> en el cuadro de arriba.</li>\r\n      <li><strong>Marca las limpiezas que desees.</strong> Las tres primeras están activadas de forma predeterminada: espacios repetidos, bordes de línea y líneas en blanco.</li>\r\n      <li><strong>Haga clic en Limpiar texto.</strong> Utilice los dos botones de acceso directo cuando solo necesite realizar un trabajo.</li>\r\n      <li><strong>Revise el resultado</strong>, luego haga clic en Copiar texto. No se puede deshacer, así que conserve una copia del original si la necesita.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Qué hace cada opción</h2>\r\n    <table>\r\n      <thead><tr><th>Opción</th><th>Que hace</th></tr></thead>\r\n      <tbody>\r\n        <tr><td>Contraer espacios repetidos</td><td>Reemplaza cada ejecución de espacios o pestañas con un solo espacio. Dos espacios después de un punto se convierten en uno y una tabulación se convierte en un espacio. Los saltos de línea no se tocan.</td></tr>\r\n        <tr><td>Recortar espacios en los bordes de las líneas</td><td>Elimina espacios y tabulaciones al principio y al final de cada línea, incluida la sangría.</td></tr>\r\n        <tr><td>Eliminar líneas en blanco</td><td>Elimina líneas vacías por completo, incluida la única línea en blanco entre párrafos. Déjalo desactivado si necesitas saltos de párrafo.</td></tr>\r\n        <tr><td>Eliminar todos los saltos de línea</td><td>Une el texto en un párrafo. Útil cuando cada línea de un PDF pegado termina con un descanso.</td></tr>\r\n        <tr><td>Enderezar comillas rizadas</td><td>Convierte comillas tipográficas, guiones y elipses en caracteres de teclado simples.</td></tr>\r\n        <tr><td>Eliminar etiquetas HTML</td><td>Elimina etiquetas como <code><p></code> y <code><br></code> pero mantiene las palabras entre ellas.</td></tr>\r\n        <tr><td>Eliminar líneas duplicadas</td><td>Mantiene la primera aparición de cada línea y elimina repeticiones exactas posteriores.</td></tr>\r\n        <tr><td>Quitar emojis</td><td>Elimina emoji y símbolos pictográficos, dejando letras, números y puntuación.</td></tr>\r\n      </tbody>\r\n    </table>\r\n    <h3>Lo que no hace</h3>\r\n    <ul>\r\n      <li><strong>No corrige la ortografía ni la gramática.</strong> Solo cambia el diseño y los caracteres que le pediste que eliminara.</li>\r\n      <li><strong>Es posible que no detecte todos los caracteres invisibles.</strong> Los caracteres especiales, como los espacios que no se separan en medio de una línea, pueden sobrevivir a la limpieza.</li>\r\n      <li><strong>No mantiene el formato.</strong> El cuadro contiene texto sin formato, por lo que la negrita, la cursiva y los enlaces desaparecen al pegar.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Preguntas frecuentes</h2>\r\n    <h3>¿El limpiador de texto cambia mis palabras?</h3>\r\n    <p>No. Solo cambia espacios, tabulaciones, líneas en blanco y espaciado en los bordes de las líneas. Tus palabras y puntuación siguen siendo las mismas.</p>\r\n    <h3>¿Por qué algunos de mis saltos de línea siguen ahí?</h3>\r\n    <p>La herramienta reduce las líneas en blanco pero no elimina los saltos de línea dentro de un párrafo a menos que marque Eliminar todos los saltos de línea.</p>\r\n    <h3>¿La limpieza cambiará mi recuento de palabras?</h3>\r\n    <p>Su recuento de palabras permanece igual porque no cambian las palabras, pero su recuento de caracteres puede disminuir porque se eliminan espacios adicionales.</p>\r\n    <h3>¿Elimina negritas, cursivas o enlaces?</h3>\r\n    <p>El cuadro contiene texto sin formato, por lo que al pegarlo ya se eliminan formatos como negrita, cursiva y enlaces. Sólo queda el texto en sí.</p>\r\n    <h3>¿Puedo deshacer la limpieza?</h3>\r\n    <p>No hay ningún botón para deshacer en esta página. Copie su texto original antes de limpiarlo si desea conservarlo.</p>\r\n    <h3>¿Mi texto se carga o se guarda?</h3>\r\n    <p>No. La limpieza se realiza en su navegador y esta página no envía su texto a nuestros servidores ni lo guarda.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Más herramientas de escritura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a> – recuentos, tiempo de lectura, nivel de lectura y puntuación de flujo.</li>\r\n      <li><a href=\"case-converter.html\">Convertidor de mayúsculas y minúsculas</a> – cambia el texto a mayúsculas, minúsculas, título o frase.</li>\r\n      <li><a href=\"goal-tracker.html\">Rastreador de objetivos</a> – realiza un seguimiento de un objetivo de recuento de palabras.</li>\r\n      <li><a href=\"keyword-density-analyzer.html\">Analizador de densidad de palabras clave</a> – comprueba la repetición después de la limpieza.</li>\r\n      <li><a href=\"voice-proofreader.html\">Corrector de pruebas por voz</a>: escuche su escritura leída en voz alta.</li>\r\n    </ul>\r\n    <h3>Guías que vale la pena leer</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Recortar un borrador a un límite estricto de palabras</a></li>\r\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Evitar el exceso de palabras clave</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Free browser-based text cleaner for extra spaces, blank lines, HTML tags, duplicate lines and emoji.": "Limpiador de texto gratuito basado en navegador para espacios adicionales, líneas en blanco, etiquetas HTML, líneas duplicadas y emoji.",
+  "Text Cleaner": "Limpiador de texto",
+  "No. Cleaning happens in your browser, and this page does not send your text to our servers or save it.": "No. La limpieza se realiza en su navegador y esta página no envía su texto a nuestros servidores ni lo guarda.",
+  "Is my text uploaded or saved?": "¿Mi texto se carga o se guarda?",
+  "There is no undo button on this page. Copy your original text before cleaning if you want to keep it.": "No hay ningún botón para deshacer en esta página. Copie su texto original antes de limpiarlo si desea conservarlo.",
+  "Can I undo the cleaning?": "¿Puedo deshacer la limpieza?",
+  "The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.": "El cuadro contiene texto sin formato, por lo que al pegarlo ya se eliminan formatos como negrita, cursiva y enlaces. Sólo queda el texto en sí.",
+  "Does it remove bold, italics or links?": "¿Elimina negritas, cursivas o enlaces?",
+  "Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.": "Su recuento de palabras permanece igual porque no cambian las palabras, pero su recuento de caracteres puede disminuir porque se eliminan espacios adicionales.",
+  "Will cleaning change my word count?": "¿La limpieza cambiará mi recuento de palabras?",
+  "The tool reduces runs of blank lines but does not remove line breaks inside a paragraph unless you tick Remove all line breaks.": "La herramienta reduce las líneas en blanco pero no elimina los saltos de línea dentro de un párrafo a menos que marque Eliminar todos los saltos de línea.",
+  "Why are some of my line breaks still there?": "¿Por qué algunos de mis saltos de línea siguen ahí?",
+  "No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.": "No. Solo cambia espacios, tabulaciones, líneas en blanco y espaciado en los bordes de las líneas. Tus palabras y puntuación siguen siendo las mismas.",
+  "Does the Text Cleaner change my words?": "¿El Text Cleaner cambia mis palabras?",
+  "All tools": "Todas las herramientas"
+ }
+}

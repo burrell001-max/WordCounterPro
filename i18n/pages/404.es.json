@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Página no encontrada – WordCounterPro",
+  "description": "No se pudo encontrar esta página. Utilice el contador de palabras o el mapa del sitio para encontrar la herramienta o guía que estaba buscando.",
+  "ogTitle": "Página no encontrada – WordCounterPro",
+  "ogDescription": "No se pudo encontrar esta página."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\"><h1>Página no encontrada</h1><p class=\"lead\">Esa página no existe o se ha movido.</p><p><a href=\"index.html\">Ve al contador de palabras</a> o <a href=\"sitemap.html\">explora el mapa del sitio</a>.</p></article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p>Un contador de palabras privado y gratuito que se ejecuta en su navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\">sobre nosotros</a> | <a href=\"sitemap.html\">mapa del sitio</a> | <a href=\"terms.html\">condiciones de uso</a> | <a href=\"privacy.html\">política de privacidad</a> | <a href=\"contact.html\">contacto</a> | <a href=\"contact.html?type=bug\">informar un error</a> | <a href=\"tools.html\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Ritmo de oración: uso de la puntuación de flujo para arreglar la escritura monótona – WordCounterPro",
+  "description": "Por qué las oraciones con diferentes longitudes se leen mejor y cómo utilizar las oraciones resaltadas para arreglar un borrador plano.",
+  "ogTitle": "Ritmo de oración: uso de la puntuación de flujo para arreglar la escritura monótona – WordCounterPro",
+  "ogDescription": "Por qué las oraciones con diferentes longitudes se leen mejor y cómo utilizar las oraciones resaltadas para arreglar un borrador plano."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Todos los artículos</a> · Actualizado el 13 de noviembre de 2026</p>\r\n<h1>Ritmo de oraciones: uso de la puntuación de flujo para arreglar la escritura monótona</h1>\r\n<p class=\"lead\">Dos borradores pueden contener ideas idénticas y leerse son completamente diferentes. A menudo la diferencia es el ritmo.</p>\r\n<h2>Que significa ritmo</h2>\r\n<p>El ritmo surge de la combinación de frases largas y cortas. Cinco frases de unas quince palabras cada una se leen como un metrónomo. Mezcle uno corto con uno más largo que desenrolle una idea, luego uno mediano, y el lector se mantiene alerta.</p>\r\n<h2>Cómo lee Flow Score tu texto</h2>\r\n<p>Flow Score clasifica cada oración en una de seis bandas de longitud: 1–5, 6–10, 11–15, 16–25, 26–35 y 36 o más palabras. Cada banda tiene su propio color en la vista resaltada. La puntuación aumenta cuando sus oraciones se distribuyen en varias bandas y disminuye cuando apila varias de longitud similar en una fila. Esos tramos están subrayados con una línea ondulada.</p>\r\n<h2>Arreglando un pasaje plano</h2>\r\n<ul><li>Encuentra una frase subrayada y divide su oración más larga en dos.</li>\r\n<li>Une dos oraciones cortas y relacionadas con una coma y una conjunción, o un guión.</li>\r\n<li>Pon una oración muy corta después de una larga cuando quieras enfatizar.</li></ul>\r\n<h2>Una advertencia</h2>\r\n<p>Una puntuación alta no significa buena escritura. Los textos legales, las instrucciones y los escritos técnicos pueden utilizar, con razón, frases firmes y uniformes. Trate la puntuación como una indicación para volver a mirar y confíe en su oído sobre el número.</p>\r\n<p><a href=\"../index.html\">Prueba el contador de palabras »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p>Un contador de palabras privado y gratuito que se ejecuta en su navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Campo de golf</p><span class=\"fl\"><a href=\"../about.html\">sobre nosotros</a> | <a href=\"../sitemap.html\">mapa del sitio</a> | <a href=\"../terms.html\">condiciones de uso</a> | <a href=\"../privacy.html\">política de privacidad</a> | <a href=\"../contact.html\">contacto</a> | <a href=\"../contact.html?type=bug\">informar un error</a> | <a href=\"../tools.html\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Kent Williams": "kent williams",
+  "Why varied sentence lengths read better, and how to use sentence highlights to fix a flat draft.": "Por qué las oraciones con diferentes longitudes se leen mejor y cómo utilizar las oraciones resaltadas para arreglar un borrador plano.",
+  "Sentence Rhythm: Using Flow Score to Fix Monotone Writing": "Ritmo de oraciones: uso de la puntuación de flujo para arreglar la escritura monótona"
+ }
+}

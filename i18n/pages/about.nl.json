@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Over WordCounterPro",
+  "description": "WordCounterPro is een gratis, privé-woordenteller gebouwd voor schrijvers, studenten en redacteuren. Ontdek wat het doet, hoe het werkt en hoe het wordt gefinancierd.",
+  "ogTitle": "Over WordCounterPro",
+  "ogDescription": "WordCounterPro is een gratis, privé-woordenteller gebouwd voor schrijvers, studenten en redacteuren. Ontdek wat het doet, hoe het werkt en hoe het wordt gefinancierd."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Over WordCounterPro</h1>\r\n<p class=\"lead\">WordCounterPro is een gratis schrijfhulpmiddel waarmee u tijdens het typen de cijfers achter uw tekst kunt zien.</p>\r\n<h2>Waarom het bestaat</h2>\r\n<p>Mensen controleren voortdurend het aantal woorden: studenten op essaylimieten, marketeers op karakterlimieten, redacteuren op een opdracht. De meeste tellers doen het basiswerk en stoppen. We wilden één plek die ook de volgende taken afhandelt, zoals het opruimen van geplakte tekst, het instellen van een doelbereik, het voorlezen van je concept en het controleren of je zinnen allemaal hetzelfde klinken.</p>\r\n<h2>Privé door ontwerp</h2>\r\n<p>Tellen en analyseren gebeurt in uw browser. Uw schrijven wordt niet naar onze servers geüpload en er zijn geen accounts. Opgeslagen documenten bevinden zich in de lokale opslag van uw browser op uw eigen apparaat en u kunt ze op elk gewenst moment verwijderen.</p>\r\n<h2>Wat het niet doet</h2>\r\n<p>WordCounterPro telt, schat en markeert. Er wordt geen grammatica, spelling of plagiaat gecontroleerd, omdat deze externe diensten nodig hebben die uw tekst zouden moeten ontvangen. Het leesniveau, de leestijd en de Flow Score zijn schattingen. De tellingen kunnen enigszins afwijken van andere tools omdat er geen eenduidige officiële definitie van een woord bestaat.</p>\r\n<h2>Hoe de site wordt gefinancierd</h2>\r\n<p>Het hulpmiddel is gratis te gebruiken. Om de hosting- en ontwikkelingstijd te dekken, kan de site advertenties van Google AdSense weergeven. Advertenties lezen nooit uw tekst. Zie ons <a href=\"privacy.html\">privacybeleid</a> voor hoe advertentiecookies werken en hoe u zich kunt afmelden voor gepersonaliseerde advertenties.</p>\r\n<h2>Wie schrijft hier</h2>\n<p>De tools en handleidingen zijn geschreven en onderhouden door Kent Williams. Elke gids wordt gecontroleerd aan de hand van de tool die erin wordt beschreven, en de cijfers die erin worden aangehaald (leessnelheid, tekenlimieten, paginagroottes) worden vermeld met hun aannames, zodat u ze kunt beoordelen. Gidsen worden herzien wanneer een platform de limieten wijzigt, en de datum bovenaan elk artikel geeft de laatste herziening aan.</p>\n<h2>Hoe we het accuraat houden</h2>\n<p>Tellingen zijn per definitie schattingen: er bestaat niet één officiële definitie van een woord en er zijn leesbaarheidsformules ontworpen voor het Engels. Waar een cijfer afhangt van een keuze, zoals woorden per pagina of woorden per minuut, kun je dit in Instellingen wijzigen en op de pagina staat welke waarde er is gebruikt. Als u iets vindt dat er verkeerd uitziet, is het <a href=\"contact.html?type=bug\">bugrapportformulier</a> de snelste manier om ons hiervan op de hoogte te stellen.</p>\n<h2>Neem contact op</h2>\r\n<p>Vragen, ideeën en bugrapporten zijn welkom op de <a href=\"contact.html\">contactpagina</a>.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Een gratis, privéwoordenteller die in uw browser wordt uitgevoerd. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Koppelingen</p><span class=\"fl\"><a href=\"about.html\">over ons</a> | <a href=\"sitemap.html\">sitemap</a> | <a href=\"terms.html\">gebruiksvoorwaarden</a> | <a href=\"privacy.html\">privacybeleid</a> | <a href=\"contact.html\">contacteer</a> | <a href=\"contact.html?type=bug\">rapporteer een bug</a> | <a href=\"tools.html\">meer tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

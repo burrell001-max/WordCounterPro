@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Text Cleaner – Supprimez les espaces supplémentaires et les lignes vides | Compteur de motsPro",
+  "description": "Nettoyer le texte collé : réduisez les espaces répétés, coupez les bords des lignes, supprimez les lignes vides, les balises HTML, les lignes en double et les emoji. Gratuit, privé et basé sur un navigateur.",
+  "ogTitle": "Text Cleaner – Supprimez les espaces supplémentaires et les lignes vides",
+  "ogDescription": "Nettoyez le texte collé en un clic : espaces répétés, lignes vides, balises HTML, guillemets bouclés, lignes en double et emoji. Gratuit et privé.",
+  "twitterTitle": "Nettoyeur de texte – WordCounterPro",
+  "twitterDescription": "Supprimez les espaces supplémentaires, les lignes vides, les balises HTML et les lignes en double du texte collé."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Nettoyeur de texte</h1>\r\n    <p>Supprimez l'encombrement de formatage indésirable du texte collé : espaces répétés, lignes vides, balises HTML, guillemets bouclés, lignes en double et emoji. Rien ne quitte votre navigateur.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Comment utiliser le nettoyeur de texte</h2>\r\n    <p>Le texte copié à partir de PDF, d'e-mails, de pages Web et d'anciens documents arrive souvent avec des espaces supplémentaires, des tabulations parasites et de grands espaces entre les paragraphes. Le nettoyeur de texte fait le ménage. Il ne modifie que les espaces et l'encombrement, jamais vos mots, et il s'exécute dans votre navigateur, de sorte que votre texte n'est pas envoyé à nos serveurs.</p>\r\n    <ol>\r\n      <li><strong>Collez votre texte</strong> dans la case ci-dessus.</li>\r\n      <li><strong>Cochez les nettoyages souhaités.</strong> Les trois premiers sont activés par défaut : espaces répétés, bords de ligne et lignes vides.</li>\r\n      <li><strong>Cliquez sur Nettoyer le texte.</strong> Utilisez les deux boutons de raccourci lorsque vous n'avez besoin d'effectuer qu'une seule tâche.</li>\r\n      <li><strong>Examinez le résultat</strong>, puis cliquez sur Copier le texte. Il n'y a pas d'annulation, alors conservez une copie de l'original si vous en avez besoin.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Ce que fait chaque option</h2>\r\n    <table>\r\n      <thead><tr><th>Option</th><th>Ce que ça fait</th></tr></thead>\r\n      <tbody>\r\n        <tr><td>Réduire les espaces répétés</td><td>Remplace chaque séquence d'espaces ou de tabulations par un seul espace. Deux espaces après un point deviennent un et une tabulation devient un espace. Les sauts de ligne ne sont pas touchés.</td></tr>\r\n        <tr><td>Couper les espaces aux bords des lignes</td><td>Supprime les espaces et les tabulations au début et à la fin de chaque ligne, y compris l'indentation.</td></tr>\r\n        <tr><td>Supprimer les lignes vides</td><td>Supprime entièrement les lignes vides, y compris la seule ligne vide entre les paragraphes. Laissez-le désactivé si vous avez besoin de sauts de paragraphe.</td></tr>\r\n        <tr><td>Supprimer tous les sauts de ligne</td><td>Rejoint le texte en un seul paragraphe. Utile lorsque chaque ligne d'un collage PDF se termine par un saut.</td></tr>\r\n        <tr><td>Redresser les guillemets bouclés</td><td>Transforme les guillemets typographiques, les tirets et les ellipses en caractères simples au clavier.</td></tr>\r\n        <tr><td>Supprimer les balises HTML</td><td>Supprime les balises telles que <code><p></code> et <code><br></code> mais conserve les mots entre elles.</td></tr>\r\n        <tr><td>Supprimer les lignes en double</td><td>Conserve la première apparence de chaque ligne et supprime les répétitions exactes ultérieures.</td></tr>\r\n        <tr><td>Supprimer les émoticônes</td><td>Supprime les symboles emoji et pictographiques, laissant les lettres, les chiffres et la ponctuation.</td></tr>\r\n      </tbody>\r\n    </table>\r\n    <h3>Ce qu'il ne fait pas</h3>\r\n    <ul>\r\n      <li><strong>Il ne corrige pas l'orthographe ou la grammaire.</strong> Il modifie uniquement la mise en page et les caractères que vous lui avez demandé de supprimer.</li>\r\n      <li><strong>Il se peut qu'il ne détecte pas tous les caractères invisibles.</strong> Les caractères spéciaux tels que les espaces insécables au milieu d'une ligne peuvent survivre au nettoyage.</li>\r\n      <li><strong>Il ne conserve pas le formatage.</strong> La zone contient du texte brut, donc le gras, l'italique et les liens ont déjà disparu lorsque vous collez.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Questions fréquemment posées</h2>\r\n    <h3>Le nettoyeur de texte modifie-t-il mes mots ?</h3>\r\n    <p>Non. Cela modifie uniquement les espaces, les tabulations, les lignes vides et l'espacement sur les bords des lignes. Vos mots et votre ponctuation restent les mêmes.</p>\r\n    <h3>Pourquoi certains de mes sauts de ligne sont-ils toujours présents ?</h3>\r\n    <p>L'outil réduit les passages de lignes vides mais ne supprime pas les sauts de ligne à l'intérieur d'un paragraphe, sauf si vous cochez Supprimer tous les sauts de ligne.</p>\r\n    <h3>Le nettoyage modifiera-t-il mon nombre de mots ?</h3>\r\n    <p>Votre nombre de mots reste le même car aucun mot ne change, mais votre nombre de caractères peut diminuer car les espaces supplémentaires sont supprimés.</p>\r\n    <h3>Supprime-t-il le gras, l'italique ou les liens ?</h3>\r\n    <p>La boîte contient du texte brut, donc le coller supprime déjà le formatage tel que le gras, l'italique et les liens. Seul le texte lui-même demeure.</p>\r\n    <h3>Puis-je annuler le nettoyage ?</h3>\r\n    <p>Il n'y a pas de bouton d'annulation sur cette page. Copiez votre texte original avant de le nettoyer si vous souhaitez le conserver.</p>\r\n    <h3>Mon texte est-il téléchargé ou enregistré ?</h3>\r\n    <p>Non. Le nettoyage s'effectue dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs et ne l'enregistre pas.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Plus d'outils d'écriture</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – nombres, temps de lecture, niveau de lecture et score de flux.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – change le texte en majuscules, minuscules, casse de titre ou casse de phrase.</li>\r\n      <li><a href=\"goal-tracker.html\">Goal Tracker</a> – suivez une cible de nombre de mots.</li>\r\n      <li><a href=\"keyword-density-analyzer.html\">Analyseur de densité de mots clés</a> – vérifiez la répétition après le nettoyage.</li>\r\n      <li><a href=\"voice-proofreader.html\">Lecteur vocal</a> – écoutez vos écrits lus à haute voix.</li>\r\n    </ul>\r\n    <h3>Des guides à lire</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Réduire un brouillon à une limite stricte de mots</a></li>\r\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Éviter le bourrage de mots clés</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Nécessite JavaScript",
+  "Free browser-based text cleaner for extra spaces, blank lines, HTML tags, duplicate lines and emoji.": "Nettoyeur de texte gratuit basé sur un navigateur pour les espaces supplémentaires, les lignes vides, les balises HTML, les lignes en double et les emoji.",
+  "Text Cleaner": "Nettoyeur de texte",
+  "No. Cleaning happens in your browser, and this page does not send your text to our servers or save it.": "Non. Le nettoyage s'effectue dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs et ne l'enregistre pas.",
+  "Is my text uploaded or saved?": "Mon texte est-il téléchargé ou enregistré ?",
+  "There is no undo button on this page. Copy your original text before cleaning if you want to keep it.": "Il n'y a pas de bouton d'annulation sur cette page. Copiez votre texte original avant de le nettoyer si vous souhaitez le conserver.",
+  "Can I undo the cleaning?": "Puis-je annuler le nettoyage ?",
+  "The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.": "La boîte contient du texte brut, donc le coller supprime déjà le formatage tel que le gras, l'italique et les liens. Seul le texte lui-même demeure.",
+  "Does it remove bold, italics or links?": "Supprime-t-il le gras, l'italique ou les liens ?",
+  "Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.": "Votre nombre de mots reste le même car aucun mot ne change, mais votre nombre de caractères peut diminuer car les espaces supplémentaires sont supprimés.",
+  "Will cleaning change my word count?": "Le nettoyage modifiera-t-il mon nombre de mots ?",
+  "The tool reduces runs of blank lines but does not remove line breaks inside a paragraph unless you tick Remove all line breaks.": "L'outil réduit les passages de lignes vides mais ne supprime pas les sauts de ligne à l'intérieur d'un paragraphe, sauf si vous cochez Supprimer tous les sauts de ligne.",
+  "Why are some of my line breaks still there?": "Pourquoi certains de mes sauts de ligne sont-ils toujours présents ?",
+  "No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.": "Non. Cela modifie uniquement les espaces, les tabulations, les lignes vides et l'espacement sur les bords des lignes. Vos mots et votre ponctuation restent les mêmes.",
+  "Does the Text Cleaner change my words?": "Le Text Cleaner modifie-t-il mes mots ?",
+  "All tools": "Tous les outils"
+ }
+}

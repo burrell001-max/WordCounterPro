@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Correttore di bozze vocale: ascolta la tua scrittura letta ad alta voce | WordCounterPro",
+  "description": "Ascolta la tua scrittura letta ad alta voce con la voce integrata del tuo browser per individuare errori di battitura, parole ripetute e frasi imbarazzanti. Velocità libera, privata e regolabile.",
+  "ogTitle": "Correttore di bozze vocale: ascolta la tua scrittura letta ad alta voce",
+  "ogDescription": "Ascolta la tua scrittura letta ad alta voce con la voce integrata del tuo browser per individuare errori di battitura, parole ripetute e frasi imbarazzanti.",
+  "twitterTitle": "Correttore di bozze vocale – WordCounterPro",
+  "twitterDescription": "Ascolta la tua bozza letta ad alta voce per individuare errori di battitura e frasi goffe."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Correttore di bozze vocale</h1>\r\n    <p>Ascolta il tuo testo letto ad alta voce per cogliere frasi imbarazzanti, parole ripetute ed errori di battitura che i tuoi occhi saltano. La voce proviene dal tuo browser.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Come utilizzare il correttore di bozze vocale</h2>\r\n    <p>Il tuo orecchio coglie i problemi che i tuoi occhi tralasciano. Quando leggi in silenzio, il tuo cervello riempie le parole mancanti e appiana le frasi goffe. Quando ascolti il ​​testo ad alta voce, questi problemi risaltano. Il correttore vocale legge la tua bozza ad alta voce utilizzando la voce vocale integrata nel tuo browser.</p>\r\n    <ol>\r\n      <li><strong>Incolla o digita il testo</strong> nella casella in alto.</li>\r\n      <li><strong>Imposta la velocità</strong> con il cursore, da 0,5 (lento) a 2 (veloce). La velocità viene applicata all'avvio della lettura, quindi fermati e ricomincia per modificarla.</li>\r\n      <li><strong>Fai clic su Inizia a leggere ad alta voce.</strong> Segui sullo schermo mentre ascolti.</li>\r\n      <li><strong>Metti in pausa o interrompi</strong> ogni volta che desideri correggere qualcosa, quindi ricomincia dopo la modifica.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Cosa ascoltare</h2>\r\n    <ul>\r\n      <li><strong>Parole mancanti o ripetute.</strong> Le parole doppie come \"the the\" e le parole omesse sono facili da sentire ed è facile non notarle sulla pagina.</li>\r\n      <li><strong>Frasi continue.</strong> Se rimani senza fiato prima che la frase finisca, probabilmente è troppo lunga. Dividilo.</li>\r\n      <li><strong>Ritmo goffo.</strong> Un passaggio che suona piatto o discontinuo può richiedere frasi di diversa lunghezza. La nostra guida all'<a href=\"blog-sentence-flow-rhythm.html\">utilizzo del punteggio di flusso per correggere la scrittura monotona</a> mostra come.</li>\r\n      <li><strong>Parole e frasi ripetute.</strong> Usare la stessa parola tre volte in poche righe diventa ovvio quando viene pronunciata.</li>\r\n      <li><strong>Parole confuse.</strong> Un errore di battitura viene spesso pronunciato male, il che lo rende facile da individuare.</li>\r\n    </ul>\r\n    <h3>Ciò che l’ascolto non coglierà</h3>\r\n    <p>Le parole che suonano simili, come “loro”, “là” e “loro sono”, vengono pronunciate in modo identico, quindi non puoi sentire la differenza. Controllali a occhio. La voce legge anche esattamente ciò che è scritto, quindi non ti dirà se la grammatica o i fatti sono corretti.</p>\r\n    <h3>Browser e note sulla privacy</h3>\r\n    <p>Lo strumento utilizza la voce vocale integrata nel browser e nel dispositivo, quindi il suono e la qualità dipendono da essi. Se non viene riprodotto nulla, controlla il volume, prova un altro browser o assicurati che sul tuo dispositivo sia installata la sintesi vocale. Alcuni browser utilizzano voci online, nel qual caso il testo può essere elaborato dal servizio vocale del produttore del browser. Per il testo sensibile, utilizza un browser o una voce che funzioni offline. La nostra <a href=\"privacy.html\">informativa sulla privacy</a> contiene maggiori dettagli.</p>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Domande frequenti</h2>\r\n    <h3>Il correttore di bozze vocale controlla la grammatica o l'ortografia?</h3>\r\n    <p>No. Legge solo il tuo testo ad alta voce. Non corregge, evidenzia o segnala nulla, quindi ascolti tu.</p>\r\n    <h3>Posso cambiare la voce?</h3>\r\n    <p>Non in questa pagina. Utilizza la voce predefinita del tuo browser. Di solito puoi modificarlo nelle impostazioni vocali del tuo dispositivo o del browser.</p>\r\n    <h3>Posso cambiare la velocità durante la lettura?</h3>\r\n    <p>La velocità viene impostata all'avvio della lettura. Per modificarlo, fai clic su Interrompi, regola il cursore e ricomincia.</p>\r\n    <h3>Perché non viene riprodotto nulla?</h3>\r\n    <p>Assicurati che la casella di testo non sia vuota, che il volume sia alto e che il dispositivo disponga di una voce di sintesi vocale. Se il problema persiste, prova un browser diverso.</p>\r\n    <h3>Il mio messaggio viene inviato da qualche parte?</h3>\r\n    <p>Questa pagina non invia il tuo testo ai nostri server. A seconda del browser e della voce utilizzata, il testo potrebbe essere gestito dal servizio vocale del browser.</p>\r\n    <h3>Quanto testo può leggere contemporaneamente?</h3>\r\n    <p>Dipende dal tuo browser. Se la lettura si interrompe presto in una bozza lunga, prova a incollarla in sezioni più piccole.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Più strumenti di scrittura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contatore parole e contatore caratteri</a>: include lettura ad alta voce, digitazione vocale e punteggio del flusso.</li>\r\n      <li><a href=\"text-cleaner.html\">Text Cleaner</a> – rimuove gli spazi aggiuntivi e le righe vuote prima della lettura.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – modifica le maiuscole.</li>\r\n      <li><a href=\"goal-tracker.html\">Goal Tracker</a> – traccia un obiettivo di conteggio delle parole.</li>\r\n      <li><a href=\"readability-score-calculator.html\">Calcolatore del punteggio di leggibilità</a>: controlla quanto è facile leggere la tua bozza.</li>\r\n    </ul>\r\n    <h3>Guide che vale la pena leggere</h3>\r\n    <ul>\r\n      <li><a href=\"blog-speech-writing-timing.html\">Scrittura del discorso: tempistica e conteggio delle parole</a></li>\r\n      <li><a href=\"blog-improving-academic-essays.html\">Strutturazione di saggi accademici e documenti di ricerca</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Un contatore di parole privato e gratuito che viene eseguito nel tuo browser.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Collegamenti</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">chi siamo</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mappa del sito</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">termini di utilizzo</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">informativa sulla privacy</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contatto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">segnala un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">altri strumenti</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript and a speech synthesis voice": "Richiede JavaScript e una voce di sintesi vocale",
+  "Free browser-based voice proofreader that reads your writing aloud using the device speech voice.": "Correttore vocale gratuito basato su browser che legge ad alta voce la tua scrittura utilizzando la voce vocale del dispositivo.",
+  "Voice Proofreader": "Correttore di bozze vocale",
+  "That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.": "Dipende dal tuo browser. Se la lettura si interrompe presto in una bozza lunga, prova a incollarla in sezioni più piccole.",
+  "How much text can it read at once?": "Quanto testo può leggere contemporaneamente?",
+  "This page does not send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser's speech service.": "Questa pagina non invia il tuo testo ai nostri server. A seconda del browser e della voce utilizzata, il testo potrebbe essere gestito dal servizio vocale del browser.",
+  "Is my text sent anywhere?": "Il mio messaggio viene inviato da qualche parte?",
+  "Make sure the text box is not empty, your volume is up and your device has a text-to-speech voice. If it still does not work, try a different browser.": "Assicurati che la casella di testo non sia vuota, che il volume sia alto e che il dispositivo disponga di una voce di sintesi vocale. Se il problema persiste, prova un browser diverso.",
+  "Why is nothing playing?": "Perché non viene riprodotto nulla?",
+  "The speed is set when reading starts. To change it, click Stop, adjust the slider and start again.": "La velocità viene impostata all'avvio della lettura. Per modificarlo, fai clic su Interrompi, regola il cursore e ricomincia.",
+  "Can I change the speed while it is reading?": "Posso cambiare la velocità durante la lettura?",
+  "Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings.": "Non in questa pagina. Utilizza la voce predefinita del tuo browser. Di solito puoi modificarlo nelle impostazioni vocali del tuo dispositivo o del browser.",
+  "Can I change the voice?": "Posso cambiare la voce?",
+  "No. It only reads your text aloud. It does not correct, highlight or flag anything, so you do the listening.": "No. Legge solo il tuo testo ad alta voce. Non corregge, evidenzia o segnala nulla, quindi ascolti tu.",
+  "Does the Voice Proofreader check grammar or spelling?": "Il correttore vocale controlla la grammatica o l'ortografia?",
+  "All tools": "Tutti gli strumenti"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Analyseur de densité de mots clés – Vérifiez gratuitement la densité des mots clés | Compteur de motsPro",
+  "description": "Analyseur gratuit de densité de mots clés. Vérifiez la fréquence à laquelle chaque mot et expression de deux ou trois mots apparaît dans votre texte, en pourcentage et pour 1 000 mots, et détectez les utilisations excessives avant de publier.",
+  "ogTitle": "Analyseur de densité de mots clés – Vérifiez gratuitement la densité des mots clés",
+  "ogDescription": "Collez votre brouillon pour voir la densité de chaque mot et expression, repérez les termes surutilisés et vérifiez votre texte par rapport à une plage de densité de mots clés raisonnable.",
+  "twitterTitle": "Analyseur de densité de mots clés – WordCounterPro",
+  "twitterDescription": "Vérifiez la fréquence à laquelle chaque mot et expression apparaît dans votre texte, en pourcentage et pour 1 000 mots."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Analyseur de densité de mots clés</h1>\n    <p>Collez votre brouillon pour voir à quelle fréquence chaque mot et expression apparaît, en pourcentage de votre nombre total de mots et pour 1 000 mots. Tout fonctionne dans votre navigateur.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Comment la densité des mots clés est calculée</h2>\n    <p>La densité des mots clés compte le nombre de fois qu'un terme apparaît, puis divise ce chiffre par le nombre total de mots :</p>\n    <p><strong>densité = (fois le terme apparaît ÷ nombre total de mots) × 100</strong></p>\n    <p>Ainsi, une phrase utilisée 6 fois dans un article de 600 mots a une densité de 1 %. La colonne « pour 1 000 mots » utilise les mêmes chiffres sur une échelle fixe, ce qui facilite la comparaison des pages courtes et longues. Un terme utilisé 6 fois sur 600 mots et 12 fois sur 1 200 mots sort tous deux à 10 pour 1 000 mots.</p>\n    <h3>Des mots ou des phrases simples ?</h3>\n    <p>Les mots simples sont utiles pour repérer un mot de béquille tel que « vraiment » ou « juste ». Les expressions de deux et trois mots montrent la fréquence à laquelle un concept apparaît comme une unité : la « densité des mots-clés » est une expression, tandis que le « mot-clé » et la « densité » seuls peuvent être dispersés dans la page pour d'autres raisons. Basculez entre les trois points de vue avant de tirer des conclusions.</p>\n    <h3>Pourquoi le filtre de mots vides est important</h3>\n    <p>Des mots tels que « the », « and » et « of » sont toujours les termes les plus fréquents en anglais. Les laisser masque les mots qui vous intéressent réellement, c'est pourquoi la vue par défaut les ignore. Passez à « inclure chaque mot » lorsque vous souhaitez connaître les chiffres bruts.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Qu'est-ce qui compte comme trop ?</h2>\n    <p>Il n’existe pas de densité officielle de mots clés récompensée par les moteurs de recherche. Google a répété à plusieurs reprises qu'il classait les pages utiles et pertinentes plutôt que les mots répétés. Les chiffres ci-dessous sont un guide pratique de la répétition, et non une règle à respecter :</p>\n    <table>\n      <thead><tr><th>Densité</th><th>Ce que cela signifie habituellement</th></tr></thead>\n      <tbody>\n        <tr><td>Moins de 0,5%</td><td>Le terme est à peine visible. Amende pour mentions fortuites ; trop faible s’il est censé être le sujet de la page.</td></tr>\n        <tr><td>0,5% – 2,5%</td><td>Une gamme naturelle pour un mot-clé principal en prose ordinaire.</td></tr>\n        <tr><td>2,5% – 4%</td><td>Devenir visible. Généralement le signe d'un paragraphe qui se répète.</td></tr>\n        <tr><td>Plus de 4 %</td><td>Se lit comme répétitif pour la plupart des gens et risque de ressembler à un bourrage de mots clés.</td></tr>\n      </tbody>\n    </table>\n    <p>Utilisez la figure comme voyant d’avertissement. Si votre terme principal est élevé, la solution consiste généralement à supprimer une phrase répétitive ou à échanger un synonyme, et non à ajouter un remplissage pour diluer le pourcentage. Le rythme des phrases compte autant que la répétition : notre <a href=\"index.html\">compteur de mots</a> comprend un Flow Score qui met en évidence des séquences de phrases de même longueur.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Questions fréquemment posées</h2>\n    <h3>Qu'est-ce que la densité des mots clés ?</h3>\n    <p>La densité des mots clés est le nombre de fois qu'un mot ou une phrase apparaît, divisé par le nombre total de mots dans le texte, multiplié par 100.</p>\n    <h3>Qu’est-ce qu’une bonne densité de mots clés pour le référencement ?</h3>\n    <p>Il n'y a pas d'objectif officiel. L'écriture la plus naturelle conserve un mot-clé principal entre 0,5 et 2,5 pour cent. Considérez la densité comme un voyant d’avertissement de répétition, et non comme un cadran à remplir.</p>\n    <h3>Cet outil compte-t-il les expressions comme mots-clés ?</h3>\n    <p>Oui. Basculez entre un, deux et trois mots pour voir des mots simples ou des phrases courtes.</p>\n    <h3>Mon texte est-il téléchargé ?</h3>\n    <p>Non. L’analyse s’exécute dans votre navigateur et le texte n’est jamais envoyé à un serveur.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Outils associés</h2>\n    <ul>\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – nombres, temps de lecture, niveau de lecture, score de flux et densité des mots clés au fur et à mesure que vous tapez.</li>\n      <li><a href=\"readability-score-calculator.html\">Calculateur de score de lisibilité</a> – Flesch Reading Ease, Flesch – Kincaid grade, Gunning Fog, SMOG et ARI.</li>\n      <li><a href=\"syllable-counter.html\">Compteur de caractères et de syllabes</a> – syllabes par mot, caractères avec et sans espaces.</li>\n      <li><a href=\"text-cleaner.html\">Text Cleaner</a> – supprimez les espaces supplémentaires, les lignes vides et les balises HTML avant d'analyser un collage.</li>\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Éviter le bourrage de mots-clés</a> – comment utiliser un mot-clé naturellement.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Nécessite JavaScript",
+  "Free browser-based keyword density analyzer for single words and two- and three-word phrases.": "Analyseur gratuit de densité de mots clés basé sur un navigateur pour des mots simples et des expressions de deux ou trois mots.",
+  "Keyword Density Analyzer": "Analyseur de densité de mots clés",
+  "No. The analysis runs in your browser and the text is never sent to a server.": "Non. L’analyse s’exécute dans votre navigateur et le texte n’est jamais envoyé à un serveur.",
+  "Is my text uploaded?": "Mon texte est-il téléchargé ?",
+  "Yes. Switch between one, two and three words to see single words or short phrases. Two- and three-word phrases show how often a concept appears together rather than as separate words.": "Oui. Basculez entre un, deux et trois mots pour voir des mots simples ou des phrases courtes. Les expressions de deux et trois mots montrent à quelle fréquence un concept apparaît ensemble plutôt que sous forme de mots séparés.",
+  "Does this tool count phrases as keywords?": "Cet outil compte-t-il les expressions comme mots-clés ?",
+  "There is no official target. Most natural writing keeps a main keyword between 0.5 and 2.5 percent, and search engines rank helpful content rather than repeated phrases. Treat density as a warning light for repetition, not a dial to fill.": "Il n'y a pas d'objectif officiel. La plupart des écrits naturels conservent un mot-clé principal entre 0,5 et 2,5 pour cent, et les moteurs de recherche classent le contenu utile plutôt que les expressions répétées. Considérez la densité comme un voyant d’avertissement de répétition, et non comme un cadran à remplir.",
+  "What is a good keyword density for SEO?": "Qu’est-ce qu’une bonne densité de mots clés pour le référencement ?",
+  "Keyword density is the number of times a word or phrase appears, divided by the total number of words in the text, multiplied by 100. A phrase that appears 6 times in a 600-word article has a density of 1 percent.": "La densité des mots clés est le nombre de fois qu'un mot ou une phrase apparaît, divisé par le nombre total de mots dans le texte, multiplié par 100. Une phrase qui apparaît 6 fois dans un article de 600 mots a une densité de 1 pour cent.",
+  "What is keyword density?": "Qu'est-ce que la densité des mots clés ?",
+  "All tools": "Tous les outils"
+ }
+}

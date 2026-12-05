@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Limites de mots et de caractères : une référence rapide – WordCounterPro",
+  "description": "Limites de caractères typiques pour les publications sociales, les titres et les méta descriptions, ainsi que le nombre de mots courant pour les essais et les articles.",
+  "ogTitle": "Limites de mots et de caractères : une référence rapide – WordCounterPro",
+  "ogDescription": "Limites de caractères typiques pour les publications sociales, les titres et les méta descriptions, ainsi que le nombre de mots courant pour les essais et les articles."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Tous les articles</a> · Mis à jour le 13 novembre 2026</p>\r\n<h1>Limites de mots et de caractères : une référence rapide</h1>\r\n<p class=\"lead\">Les limites varient selon la plate-forme et changent avec le temps, mais ce sont les chiffres que les auteurs demandent le plus.</p>\r\n<h2>Personnages</h2><div class=\"tablewrap\"><table><thead><tr><th>Où</th><th>Limite typique</th></tr></thead><tbody><tr><td>Publication X (Twitter), comptes standards</td><td>280 caractères</td></tr><tr><td>Légende Instagram</td><td>2 200 caractères</td></tr><tr><td>Publication LinkedIn</td><td>3 000 caractères</td></tr><tr><td>Titre de la vidéo YouTube</td><td>100 caractères</td></tr><tr><td>SMS (caractères GSM de base)</td><td>160 caractères par message</td></tr><tr><td>Titre de la page (SEO)</td><td>environ 50 à 60 caractères avant de pouvoir être coupé</td></tr><tr><td>Méta description (SEO)</td><td>environ 150 à 160 caractères avant de pouvoir être coupé</td></tr><tr><td>Essai d'application commun</td><td>250 à 650 mots, selon l'invite</td></tr></tbody></table></div><p class=\"meta\">Les plateformes modifient ces chiffres de temps en temps, alors vérifiez les règles actuelles avant de publier.</p>\r\n<h2>Mots</h2>\r\n<p>À titre indicatif, un court article de blog compte entre 600 et 1 000 mots, un article standard entre 1 000 et 2 000 mots et un long guide entre 2 500 et plus. Une page de texte à double interligne contient environ 250 à 300 mots, tandis qu'une page à simple interligne en contient environ 500. Ce sont des conventions, pas des règles, alors suivez toujours le brief qui vous a été donné.</p>\r\n<h2>Les espaces comptent-ils ?</h2>\r\n<p>Ça dépend. La plupart des limites de plate-forme comptent les espaces et la ponctuation. Certains mémoires académiques ou de traduction spécifient des caractères sans espaces. Le panneau Détails affiche les deux chiffres, alors vérifiez lequel est utilisé par votre limite.</p>\r\n<p><a href=\"../index.html\">Essayez le compteur de mots »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">à propos de nous</a> | <a href=\"../sitemap.html\">plan du site</a> | <a href=\"../terms.html\">conditions d'utilisation</a> | <a href=\"../privacy.html\">politique de confidentialité</a> | <a href=\"../contact.html\">contacter</a> | <a href=\"../contact.html?type=bug\">signaler un bug</a> | <a href=\"../tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Typical character limits for social posts, titles and meta descriptions, plus common word counts for essays and articles.": "Limites de caractères typiques pour les publications sociales, les titres et les méta descriptions, ainsi que le nombre de mots courant pour les essais et les articles.",
+  "Word and Character Limits: A Quick Reference": "Limites de mots et de caractères : une référence rapide"
+ }
+}

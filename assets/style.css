@@ -6,7 +6,9 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif}
 a{color:var(--link)}
-.skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:var(--accent);color:var(--on-accent);padding:8px 12px;z-index:50;border-radius:6px}
+/* Hidden with clip rather than left:-9999px, which adds horizontal scroll in RTL. */
+.skip{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip:focus{position:fixed;inset-inline-start:10px;top:10px;width:auto;height:auto;margin:0;overflow:visible;clip:auto;background:var(--accent);color:var(--on-accent);padding:8px 12px;z-index:50;border-radius:6px}
 
 /* nav */
 nav{background:var(--nav);color:var(--on-nav)}
@@ -166,6 +168,133 @@ body.basic aside,body.basic .seo,body.basic .top{display:none}body.basic .layout
 @media (max-width:480px){dialog .two,.setgrid{grid-template-columns:1fr}}
 
 #printarea{display:none}
-@media print{body>*:not(#printarea){display:none!important}#printarea{display:block!important;color:#000;background:#fff;font:12pt/1.5 Georgia,serif}#printarea h1{font-size:16pt;margin:0 0 12pt}#printarea div{white-space:pre-wrap}}
+@media print{body>*:not(#printarea){display:none!important}#printarea{display:block!important;color:#000;background:#fff;font:12pt/1.5 Georgia,serif}#printarea .ptitle{font-size:16pt;font-weight:600;margin:0 0 12pt}#printarea div{white-space:pre-wrap}}
 #bugextra{display:grid;gap:12px}#bugextra[hidden]{display:none}
 .post h2{margin:18px 0 4px;font-size:22px}.post h2 a{text-decoration:none}.post p{margin:0}
+
+/* ============================================================
+   LANGUAGE LAYER
+   Packs are fetched when a non-English page opens. The guard below keeps
+   the English source from flashing on screen while that fetch is in
+   flight; it is removed as soon as the pack is applied, or after 6s.
+   ============================================================ */
+html[data-i18n="pending"] body{visibility:hidden}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.langswitch{display:inline-flex;align-items:center;margin-left:12px}
+.langswitch select{font:500 13px "Instrument Sans",system-ui,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:5px 7px;cursor:pointer;max-width:11rem}
+html[dir="rtl"] body{direction:rtl;text-align:right}
+html[dir="rtl"] .langswitch{margin-left:0;margin-right:12px}
+html[dir="rtl"] ul,html[dir="rtl"] ol{padding-left:0;padding-right:22px}
+html[dir="rtl"] .meta,html[dir="rtl"] .byline{text-align:right}
+html[dir="rtl"] .acts{justify-content:flex-start}
+html[dir="rtl"] .tools{flex-direction:row-reverse}
+html[dir="rtl"] nav>div,html[dir="rtl"] .navlinks{flex-direction:row-reverse}
+html[dir="rtl"] .num,html[dir="rtl"] .count,html[dir="rtl"] .pill,html[dir="rtl"] .stat b{direction:ltr;unicode-bidi:isolate;display:inline-block}
+html[dir="rtl"] table th,html[dir="rtl"] table td{text-align:right}
+
+/* ============================================================
+   SHARED PAGE PIECES (tool pages, guides, articles)
+   ============================================================ */
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.intro{padding:26px 0 6px}
+.intro h1{font:600 clamp(28px,4vw,40px)/1.15 "Newsreader",Georgia,serif;margin:0 0 8px}
+.intro p{color:var(--muted);max-width:68ch;margin:0 0 10px;font-size:17px}
+.prose h2{font:600 26px/1.25 "Newsreader",Georgia,serif;margin:26px 0 8px}
+.prose h2:first-child{margin-top:0}
+.prose h3{font:600 17px/1.4 "Instrument Sans",system-ui,sans-serif;margin:18px 0 4px}
+.prose p,.prose li{max-width:72ch}
+.prose p{margin:0 0 12px}
+.prose ul,.prose ol{margin:0 0 14px;padding-left:22px}
+.prose li{margin:6px 0}
+.prose a{color:var(--link)}
+.prose table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+.prose th,.prose td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.prose th{background:var(--bg)}
+.prose blockquote{border-left:4px solid var(--accent);margin:14px 0;padding:4px 16px;background:var(--bg);border-radius:0 8px 8px 0}
+.prose code{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:.92em}
+.byline{font-size:14px;color:var(--muted);margin:0 0 18px}
+.byline a{color:var(--muted)}
+.tool-card{padding:0;overflow:hidden}
+.tool-body{padding:18px}
+.tool-body label{display:block;font:600 13px "Instrument Sans",sans-serif;margin:0 0 5px;color:var(--muted);letter-spacing:.02em;text-transform:uppercase}
+.tool-body textarea{display:block;width:100%;min-height:200px;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--edfont,"Newsreader",Georgia,serif);resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.btnrow button,.btn{border:1px solid var(--line);border-radius:6px;padding:8px 14px;font:600 14px "Instrument Sans",sans-serif;background:var(--panel);color:var(--ink);cursor:pointer}
+.btnrow button:hover,.btn:hover{background:var(--bg)}
+.btnrow button.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
+.stat{border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--bg)}
+.stat b{display:block;font:600 26px/1.1 "Newsreader",Georgia,serif;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:3px}
+.meter{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:10px 0}
+.meter i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.meter.warn i{background:#d97706}
+.meter.bad i{background:#d33}
+.chip{display:inline-block;border-radius:999px;padding:3px 11px;font:600 13px "Instrument Sans",sans-serif;background:var(--bg);border:1px solid var(--line);margin:0 6px 6px 0}
+.chip.good{background:#1f9d6322;border-color:#1f9d6355;color:#157a4c}
+.chip.warn{background:#d9770622;border-color:#d9770655;color:#a35a05}
+.chip.bad{background:#d3333322;border-color:#d3333355;color:#a02020}
+html[data-theme="dark"] .chip.good{color:#6fd6a2}
+html[data-theme="dark"] .chip.warn{color:#f0b95f}
+html[data-theme="dark"] .chip.bad{color:#f08a8a}
+.bars{display:grid;gap:6px;margin:14px 0 0}
+.bar{display:grid;grid-template-columns:minmax(90px,32%) 1fr auto;align-items:center;gap:10px;font-size:14px}
+.bar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--accent);min-width:2px}
+.bar em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.kwtable{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+.kwtable th,.kwtable td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+.kwtable td.num,html[dir="rtl"] .kwtable td.num{text-align:right;font-variant-numeric:tabular-nums}
+.empty{color:var(--muted);font-size:15px;margin:14px 0 0}
+.list-plain{list-style:none;margin:0;padding:0}
+.list-plain li{border-bottom:1px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.list-plain li:last-child{border-bottom:0}
+.list-plain b{font-variant-numeric:tabular-nums}
+.cards a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.adslot.live{min-height:280px;contain:layout}
+.adslot[data-slot="sidebar"].live{min-height:600px}
+@media (max-width:760px){
+  .row2,.row3{grid-template-columns:1fr}
+  .bar{grid-template-columns:minmax(70px,40%) 1fr auto}
+  .adslot.live{min-height:250px}
+}
+.fh{font:600 15px "Instrument Sans",system-ui,sans-serif;margin:0 0 6px;letter-spacing:.01em}
+
+/* ============================================================
+   QUICK TOOL ACCESS
+   Four primary tools sit directly under the page title, above the editor,
+   so they are reachable without scrolling. On narrow screens the hints are
+   dropped so the grid stays two shallow rows.
+   ============================================================ */
+.quicktools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 18px}
+.qt{display:block;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.qt strong{display:block;font:600 15px/1.3 "Instrument Sans",system-ui,sans-serif}
+.qt span{display:block;font-size:12.5px;line-height:1.35;color:var(--muted);margin-top:3px}
+.qt:hover{border-color:var(--accent);text-decoration:none}
+.qt[aria-current="page"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);background:var(--bg)}
+.qt:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+html[dir="rtl"] .quicktools{direction:rtl}
+@media (max-width:760px){
+  .quicktools{grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 14px}
+  .qt{padding:9px 11px}
+  .qt span{display:none}
+  .qt strong{font-size:14px}
+}
+
+/* Keep the counter itself within reach on a phone: the tool grid, the live
+   counts and the first lines of the editor all fit above the fold. */
+@media (max-width:760px){
+  .pagetitle{font-size:26px;line-height:1.2;margin-bottom:6px}
+  .top{padding:10px 14px;margin-bottom:10px}
+  .top p{display:none}
+  .top .big{font-size:30px}
+  .quicktools{margin:10px 0 12px}
+  .layout{gap:12px}
+  #editor{scroll-margin-top:76px}
+}
+@media (max-width:420px){
+  .pagetitle{font-size:23px}
+  .top .big{font-size:26px}
+}

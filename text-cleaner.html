@@ -1,129 +1,280 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Text Cleaner: Remove Extra Spaces and Blank Lines – WordCounterPro</title>
-<meta name="description" content="Clean pasted text by removing extra spaces and tabs, collapsing blank lines, and trimming line edges. Free and private.">
-<link rel="canonical" href="https://www.YOURDOMAIN.com/text-cleaner.html">
+<title>Text Cleaner – Remove Extra Spaces and Blank Lines | WordCounterPro</title>
+<meta name="description" content="Clean pasted text: collapse repeated spaces, trim line edges, remove blank lines, HTML tags, duplicate lines and emoji. Free, private and browser-based.">
+<link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Text Cleaner – Remove Extra Spaces and Blank Lines">
+<meta property="og:description" content="Clean pasted text in one click: repeated spaces, blank lines, HTML tags, curly quotes, duplicate lines and emoji. Free and private.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Text Cleaner: Remove Extra Spaces and Blank Lines – WordCounterPro">
-<meta property="og:description" content="Clean pasted text by removing extra spaces and tabs, collapsing blank lines, and trimming line edges. Free and private.">
-<meta property="og:url" content="https://www.YOURDOMAIN.com/text-cleaner.html">
+<meta property="og:url" content="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Text Cleaner – WordCounterPro">
+<meta name="twitter:description" content="Remove extra spaces, blank lines, HTML tags and duplicate lines from pasted text.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#eef1f6;--panel:#fff;--ink:#14213d;--muted:#5b6785;--line:#d5dbe8;--accent:#f2a900;--on-accent:#14213d;--nav:#14213d;--on-nav:#eef1f6}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",sans-serif}
-nav{background:var(--nav);color:var(--on-nav);padding:14px 20px}
-nav > div{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.logo{font:700 24px "Newsreader",serif;text-decoration:none;color:inherit}.logo b{background:var(--accent);color:var(--on-accent);padding:2px 6px;border-radius:4px}
-.wrap{max-width:1000px;margin:30px auto;padding:0 20px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,0.03)}
-h1{font:600 36px "Newsreader",serif;margin:0 0 10px}
-textarea{width:100%;min-height:260px;padding:16px;font:18px/1.6 "Newsreader",serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-button{padding:10px 18px;border:0;background:var(--accent);color:var(--on-accent);font-weight:600;border-radius:6px;cursor:pointer}
-button:hover{opacity:0.9}
-footer{background:var(--nav);color:var(--on-nav);text-align:center;padding:20px;margin-top:60px;font-size:14px}
-.card + .card{margin-top:24px}
-.info h2{font:600 26px "Newsreader",serif;margin:0 0 10px}
-.info h3{font:600 17px "Instrument Sans",sans-serif;margin:18px 0 4px}
-.info p,.info li{max-width:72ch}.info ol,.info ul{padding-left:22px}.info li{margin:6px 0}
-.info a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}
-.info table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
-.info th,.info td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.info th{background:var(--bg)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:inherit;text-decoration:none;font-weight:500}
-footer a{color:inherit}.fl{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-bottom:8px}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Text Cleaner","url":"https://burrell001-max.github.io/WordCounterPro/text-cleaner.html","description":"Free browser-based text cleaner for extra spaces, blank lines, HTML tags, duplicate lines and emoji.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WordCounterPro","url":"https://burrell001-max.github.io/WordCounterPro/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Does the Text Cleaner change my words?","acceptedAnswer":{"@type":"Answer","text":"No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same."}},{"@type":"Question","name":"Why are some of my line breaks still there?","acceptedAnswer":{"@type":"Answer","text":"The tool reduces runs of blank lines but does not remove line breaks inside a paragraph unless you tick Remove all line breaks."}},{"@type":"Question","name":"Will cleaning change my word count?","acceptedAnswer":{"@type":"Answer","text":"Your word count stays the same because no words change, but your character count may drop because extra spaces are removed."}},{"@type":"Question","name":"Does it remove bold, italics or links?","acceptedAnswer":{"@type":"Answer","text":"The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains."}},{"@type":"Question","name":"Can I undo the cleaning?","acceptedAnswer":{"@type":"Answer","text":"There is no undo button on this page. Copy your original text before cleaning if you want to keep it."}},{"@type":"Question","name":"Is my text uploaded or saved?","acceptedAnswer":{"@type":"Answer","text":"No. Cleaning happens in your browser, and this page does not send your text to our servers or save it."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://burrell001-max.github.io/WordCounterPro/"},{"@type":"ListItem","position":2,"name":"All tools","item":"https://burrell001-max.github.io/WordCounterPro/tools.html"},{"@type":"ListItem","position":3,"name":"Text Cleaner","item":"https://burrell001-max.github.io/WordCounterPro/text-cleaner.html"}]}</script>
 </head>
 <body>
-<nav><div><a class="logo" href="index.html">WordCounter<b>Pro</b></a><span class="navlinks"><a href="index.html">« Back to Main Counter</a><a href="index.html#more-tools">Tools</a><a href="index.html#blog">Blog</a></span></div></nav>
-<main class="wrap">
-<div class="card">
-  <h1>Text Cleaner Tool</h1>
-  <p style="color:var(--muted);">Remove unwanted formatting clutter from your text with one click.</p>
-  <textarea id="box" placeholder="Paste unformatted text here..."></textarea>
-  <div class="btns">
-    <button onclick="cleanSpaces()">Remove Extra Spaces</button>
-    <button onclick="cleanLines()">Remove Blank Lines</button>
-    <button onclick="cleanAll()">Clean Everything</button>
-    <button onclick="copyText()" style="background:var(--ink);color:var(--bg);margin-left:auto;">Copy Text</button>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small data-i18n="brand.tagline">Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks" data-i18n="nav.menu">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span data-i18n="nav.tools">Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor data-i18n="tool.counter">Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html" data-i18n="tool.keyword">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html" data-i18n="tool.readability">Readability score</a></li>
+        <li><a href="syllable-counter.html" data-i18n="tool.syllable">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html" data-i18n="tool.case">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html" data-i18n="tool.cleaner">Text cleaner</a></li>
+        <li><a href="tools.html" data-i18n="tool.all">All tools</a></li>
+      </ul></div>
+    <a href="blog.html" data-i18n="nav.blog">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span data-i18n="nav.more">More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how" data-i18n="nav.how">How it works</a></li>
+        <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="contact.html?type=bug" data-i18n="nav.bug">Report a bug</a></li>
+        <li><a href="privacy.html" data-i18n="nav.privacy">Privacy policy</a></li>
+        <li><a href="terms.html" data-i18n="nav.terms">Terms of use</a></li>
+        <li><a href="sitemap.html" data-i18n="nav.sitemap">Sitemap</a></li>
+      </ul>
+    </div>
   </div>
-</div>
+</div></nav>
 
-<section class="card info">
-  <h2>How to Use the Text Cleaner</h2>
-  <p>Text copied from PDFs, emails, web pages and old documents often arrives with extra spaces, stray tabs and big gaps between paragraphs. The Text Cleaner tidies that up in one click. It only changes whitespace and never alters your words, and it runs in your browser, so your text is not sent to our servers.</p>
-  <ol>
-    <li><strong>Paste your text</strong> into the box above.</li>
-    <li><strong>Choose a button.</strong> Use Remove Extra Spaces, Remove Blank Lines, or Clean Everything to do both and more.</li>
-    <li><strong>Review the result.</strong> There is no undo button, so keep a copy of the original if you might need it.</li>
-    <li><strong>Click Copy Text</strong> to copy the cleaned text to your clipboard.</li>
-  </ol>
-</section>
+<main class="wrap" id="main">
+  <div class="intro" data-i18n-region="intro">
+    <h1>Text Cleaner</h1>
+    <p>Remove unwanted formatting clutter from pasted text: repeated spaces, blank lines, HTML tags, curly quotes, duplicate lines and emoji. Nothing leaves your browser.</p>
+  </div>
 
-<section class="card info">
-  <h2>What Each Button Does</h2>
-  <table>
-    <thead><tr><th>Button</th><th>What it does</th></tr></thead>
-    <tbody>
-      <tr><td>Remove Extra Spaces</td><td>Replaces every run of spaces or tabs with a single space. For example, two spaces after a period become one, and a tab becomes one space. Line breaks are not touched.</td></tr>
-      <tr><td>Remove Blank Lines</td><td>Shrinks any run of blank lines down to a single blank line. Your paragraphs stay separated, but large gaps disappear. It does not delete the single blank line between paragraphs.</td></tr>
-      <tr><td>Clean Everything</td><td>Does both of the above, then removes spaces at the start and end of every line, including indentation.</td></tr>
-    </tbody>
-  </table>
-  <h3>What it does not do</h3>
-  <ul>
-    <li><strong>It doesn't join broken lines.</strong> If your text was copied from a PDF with a line break at the end of every line, those breaks remain inside paragraphs.</li>
-    <li><strong>It may not catch every invisible character.</strong> Special characters such as non-breaking spaces in the middle of a line can survive cleaning.</li>
-    <li><strong>It doesn't change your words.</strong> It doesn't fix spelling, grammar or punctuation.</li>
-  </ul>
-</section>
+  <section class="card tool-card" aria-labelledby="tcl-heading">
+    <div class="tool-body">
+      <h2 id="tcl-heading" class="visually-hidden" data-i18n="tcl.editor">Text to clean</h2>
+      <label for="tcl-box" data-i18n="tcl.label">Your text</label>
+      <textarea id="tcl-box" spellcheck="false" placeholder="Paste unformatted text here…" data-i18n-placeholder="tcl.placeholder"></textarea>
+      <div class="row2" style="margin-top:14px">
+        <div>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-spaces" checked style="width:auto"> <span data-i18n="tcl.spaces">Collapse repeated spaces</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-trim" checked style="width:auto"> <span data-i18n="tcl.trim">Trim spaces at the start and end of lines</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-blank" checked style="width:auto"> <span data-i18n="tcl.blank">Remove blank lines</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-join" style="width:auto"> <span data-i18n="tcl.join">Remove all line breaks</span></label>
+        </div>
+        <div>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-quotes" style="width:auto"> <span data-i18n="tcl.quotes">Straighten curly quotes and dashes</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-tags" style="width:auto"> <span data-i18n="tcl.tags">Remove HTML tags</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-dupes" style="width:auto"> <span data-i18n="tcl.dupes">Remove duplicate lines</span></label>
+          <label class="chk" style="text-transform:none;letter-spacing:0;font-weight:400"><input type="checkbox" id="tcl-emoji" style="width:auto"> <span data-i18n="tcl.emoji">Remove emoji</span></label>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button type="button" class="primary" id="tcl-clean" data-i18n="tcl.clean">Clean text</button>
+        <button type="button" id="tcl-spaceonly" data-i18n="tcl.spaceonly">Remove extra spaces</button>
+        <button type="button" id="tcl-blankonly" data-i18n="tcl.blankonly">Remove blank lines</button>
+        <button type="button" id="tcl-copy" data-i18n="ui.copy">Copy text</button>
+        <button type="button" id="tcl-clear" data-i18n="ui.clear">Clear</button>
+      </div>
+      <span id="tcl-cleaned-label" data-i18n="tcl.cleaned" hidden>Cleaned.</span>
+      <span id="tcl-copied-label" data-i18n="ui.copied" hidden>Copied to clipboard.</span>
+      <p class="meta" id="tcl-status" role="status" aria-live="polite"></p>
+      <div class="stat-grid">
+        <div class="stat"><b id="tcl-words" class="num">0</b><span data-i18n="tcl.words">Words</span></div>
+        <div class="stat"><b id="tcl-chars" class="num">0</b><span data-i18n="tcl.characters">Characters</span></div>
+        <div class="stat"><b id="tcl-lines" class="num">0</b><span data-i18n="tcl.lines">Lines</span></div>
+      </div>
+    </div>
+  </section>
 
-<section class="card info">
-  <h2>When to Clean Your Text</h2>
-  <ul>
-    <li><strong>After copying from a PDF or email.</strong> These sources often add spacing you can't see until you paste the text somewhere else.</li>
-    <li><strong>Before submitting a form or application.</strong> Extra spaces can cause entries to look wrong or be rejected.</li>
-    <li><strong>Before checking a character limit.</strong> Spaces count as characters on most platforms, so cleaning can lower your total. Paste the result into the <a href="index.html">main word counter</a>, which shows characters with and without spaces.</li>
-    <li><strong>Before importing text into another tool.</strong> Spreadsheets, databases and content systems handle clean text more reliably.</li>
-  </ul>
-</section>
+  <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small data-i18n="ui.advertisement">Advertisement</small></div>
 
-<section class="card info">
-  <h2>Frequently Asked Questions</h2>
-  <h3>Does the Text Cleaner change my words?</h3>
-<p>No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.</p>
-<h3>Why are some of my line breaks still there?</h3>
-<p>The tool reduces runs of blank lines but doesn't remove line breaks inside a paragraph. If every line of your pasted text ends with a break, you'll need to join those lines yourself.</p>
-<h3>Will cleaning change my word count?</h3>
-<p>Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.</p>
-<h3>Does it remove bold, italics or links?</h3>
-<p>The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.</p>
-<h3>Can I undo the cleaning?</h3>
-<p>There is no undo button on this page. Copy your original text before cleaning if you want to keep it.</p>
-<h3>Is my text uploaded or saved?</h3>
-<p>No. Cleaning happens in your browser, and this page doesn't send your text to our servers or save it.</p>
+  <section class="card prose" data-i18n-region="how" style="margin-top:18px">
+    <h2>How to use the text cleaner</h2>
+    <p>Text copied from PDFs, emails, web pages and old documents often arrives with extra spaces, stray tabs and big gaps between paragraphs. The text cleaner tidies that up. It only changes whitespace and clutter, never your words, and it runs in your browser, so your text is not sent to our servers.</p>
+    <ol>
+      <li><strong>Paste your text</strong> into the box above.</li>
+      <li><strong>Tick the clean-ups you want.</strong> The first three are on by default: repeated spaces, line edges and blank lines.</li>
+      <li><strong>Click Clean text.</strong> Use the two shortcut buttons when you only need one job done.</li>
+      <li><strong>Review the result</strong>, then click Copy text. There is no undo, so keep a copy of the original if you might need it.</li>
+    </ol>
+  </section>
 
-</section>
+  <section class="card prose" data-i18n-region="ranges" style="margin-top:18px">
+    <h2>What each option does</h2>
+    <table>
+      <thead><tr><th>Option</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td>Collapse repeated spaces</td><td>Replaces every run of spaces or tabs with a single space. Two spaces after a period become one, and a tab becomes one space. Line breaks are not touched.</td></tr>
+        <tr><td>Trim spaces at line edges</td><td>Removes spaces and tabs at the start and end of every line, including indentation.</td></tr>
+        <tr><td>Remove blank lines</td><td>Deletes empty lines entirely, including the single blank line between paragraphs. Leave it off if you need paragraph breaks.</td></tr>
+        <tr><td>Remove all line breaks</td><td>Joins the text into one paragraph. Useful when every line of a PDF paste ends with a break.</td></tr>
+        <tr><td>Straighten curly quotes</td><td>Turns typographic quotes, dashes and ellipses into plain keyboard characters.</td></tr>
+        <tr><td>Remove HTML tags</td><td>Strips tags such as <code>&lt;p&gt;</code> and <code>&lt;br&gt;</code> but keeps the words between them.</td></tr>
+        <tr><td>Remove duplicate lines</td><td>Keeps the first appearance of each line and drops later exact repeats.</td></tr>
+        <tr><td>Remove emoji</td><td>Deletes emoji and pictographic symbols, leaving letters, numbers and punctuation.</td></tr>
+      </tbody>
+    </table>
+    <h3>What it does not do</h3>
+    <ul>
+      <li><strong>It doesn’t fix spelling or grammar.</strong> It only changes layout and characters you asked it to remove.</li>
+      <li><strong>It may not catch every invisible character.</strong> Special characters such as non-breaking spaces in the middle of a line can survive cleaning.</li>
+      <li><strong>It doesn’t keep formatting.</strong> The box holds plain text, so bold, italics and links are already gone when you paste.</li>
+    </ul>
+  </section>
 
-<section class="card info">
-  <h2>More Writing Tools</h2>
-  <ul><li><a href="case-converter.html">Case Converter</a> – change text to uppercase, lowercase, Title Case or Sentence case</li><li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target</li><li><a href="voice-proofreader.html">Voice Proofreader</a> – hear your writing read aloud</li><li><a href="index.html">Main Word Counter</a> – words, characters, reading level and Flow Score</li><li><a href="blog-cutting-word-limits.html">Cutting a Draft to a Strict Word Limit</a> – a guide to trimming text</li></ul>
-</section>
+  <section class="card prose" data-i18n-region="faq" style="margin-top:18px">
+    <h2>Frequently asked questions</h2>
+    <h3>Does the text cleaner change my words?</h3>
+    <p>No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.</p>
+    <h3>Why are some of my line breaks still there?</h3>
+    <p>The tool reduces runs of blank lines but doesn’t remove line breaks inside a paragraph unless you tick Remove all line breaks.</p>
+    <h3>Will cleaning change my word count?</h3>
+    <p>Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.</p>
+    <h3>Does it remove bold, italics or links?</h3>
+    <p>The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.</p>
+    <h3>Can I undo the cleaning?</h3>
+    <p>There is no undo button on this page. Copy your original text before cleaning if you want to keep it.</p>
+    <h3>Is my text uploaded or saved?</h3>
+    <p>No. Cleaning happens in your browser, and this page doesn’t send your text to our servers or save it.</p>
+  </section>
+
+  <section class="card prose" data-i18n-region="more" style="margin-top:18px">
+    <h2>More writing tools</h2>
+    <ul>
+      <li><a href="index.html">Word Counter &amp; Character Counter</a> – counts, reading time, reading level and Flow Score.</li>
+      <li><a href="case-converter.html">Case Converter</a> – change text to uppercase, lowercase, Title Case or Sentence case.</li>
+      <li><a href="goal-tracker.html">Goal Tracker</a> – track a word-count target.</li>
+      <li><a href="keyword-density-analyzer.html">Keyword Density Analyzer</a> – check repetition after cleaning.</li>
+      <li><a href="voice-proofreader.html">Voice Proofreader</a> – hear your writing read aloud.</li>
+    </ul>
+    <h3>Guides worth reading</h3>
+    <ul>
+      <li><a href="blog-cutting-word-limits.html">Cutting a draft to a strict word limit</a></li>
+      <li><a href="blog-avoiding-keyword-stuffing.html">Avoiding keyword stuffing</a></li>
+    </ul>
+  </section>
 </main>
-<footer>
-  <div class="fl"><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="sitemap.html">Sitemap</a></div>
-  <p>© 2026 WordCounterPro. All rights reserved.</p>
-</footer>
+
+<footer data-i18n-region="footer"><div>
+  <section><p class="fh">WordCounterPro</p><p data-i18n="footer.tagline">A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh" data-i18n="footer.links">Links</p><span class="fl"><a href="about.html" data-i18n="footer.about">about us</a> | <a href="sitemap.html" data-i18n="footer.sitemap">sitemap</a> | <a href="terms.html" data-i18n="footer.terms">terms of use</a> | <a href="privacy.html" data-i18n="footer.privacy">privacy policy</a> | <a href="contact.html" data-i18n="footer.contact">contact</a> | <a href="contact.html?type=bug" data-i18n="footer.bug">report a bug</a> | <a href="tools.html" data-i18n="footer.tools">more tools</a></span></section>
+</div></footer>
+
 <script>
-const b=document.getElementById('box');
-function cleanSpaces(){b.value=b.value.replace(/[ \t]+/g,' ')}
-function cleanLines(){b.value=b.value.replace(/\n\s*\n/g,'\n\n')}
-function cleanAll(){cleanSpaces();cleanLines();b.value=b.value.split('\n').map(l=>l.trim()).join('\n')}
-function copyText(){navigator.clipboard.writeText(b.value);alert('Copied to clipboard!')}
+(function () {
+  'use strict';
+  var box = document.getElementById('tcl-box');
+  var status = document.getElementById('tcl-status');
+
+  function option(id) { return document.getElementById(id).checked; }
+
+  function refresh() {
+    var text = box.value;
+    var words = (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu) || []).length;
+    document.getElementById('tcl-words').textContent = words.toLocaleString();
+    document.getElementById('tcl-chars').textContent = text.length.toLocaleString();
+    document.getElementById('tcl-lines').textContent = (text ? text.split(/\r?\n/).length : 0).toLocaleString();
+  }
+
+  function cleanSpaces() {
+    box.value = box.value.replace(/[ \t\u00a0]+/g, ' ');
+  }
+  function trimLines() {
+    box.value = box.value.split(/\r?\n/).map(function (line) { return line.trim(); }).join('\n');
+  }
+  function removeBlank() {
+    box.value = box.value.split(/\r?\n/).filter(function (line) { return line.trim() !== ''; }).join('\n');
+  }
+  function joinLines() {
+    box.value = box.value.replace(/\s*\r?\n\s*/g, ' ').trim();
+  }
+  function straighten() {
+    box.value = box.value
+      .replace(/[\u2018\u2019\u201a\u201b]/g, "'")
+      .replace(/[\u201c\u201d\u201e\u201f]/g, '"')
+      .replace(/[\u2013\u2014]/g, '-')
+      .replace(/\u2026/g, '...');
+  }
+  function stripTags() {
+    box.value = box.value.replace(/<[^>]*>/g, '');
+  }
+  function dedupe() {
+    var seen = Object.create(null);
+    box.value = box.value.split(/\r?\n/).filter(function (line) {
+      if (line.trim() === '') return true;
+      if (seen[line]) return false;
+      seen[line] = 1;
+      return true;
+    }).join('\n');
+  }
+  function stripEmoji() {
+    box.value = box.value
+      .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{1F1E6}-\u{1F1FF}]/gu, '');
+  }
+
+  function label(id) {
+    var el = document.getElementById(id);
+    return el ? el.textContent : '';
+  }
+  function say(message) { status.textContent = message; }
+
+  function runClean() {
+    if (option('tcl-spaces')) cleanSpaces();
+    if (option('tcl-trim')) trimLines();
+    if (option('tcl-quotes')) straighten();
+    if (option('tcl-tags')) stripTags();
+    if (option('tcl-emoji')) stripEmoji();
+    if (option('tcl-dupes')) dedupe();
+    if (option('tcl-blank')) removeBlank();
+    if (option('tcl-join')) joinLines();
+    refresh();
+    say(label('tcl-cleaned-label'));
+  }
+
+  document.getElementById('tcl-clean').addEventListener('click', runClean);
+  document.getElementById('tcl-spaceonly').addEventListener('click', function () {
+    cleanSpaces(); trimLines(); refresh(); say(label('tcl-cleaned-label'));
+  });
+  document.getElementById('tcl-blankonly').addEventListener('click', function () {
+    removeBlank(); refresh(); say(label('tcl-cleaned-label'));
+  });
+  document.getElementById('tcl-copy').addEventListener('click', function () {
+    var value = box.value;
+    function done() { say(label('tcl-copied-label')); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, done);
+      return;
+    }
+    box.select();
+    try { document.execCommand('copy'); } catch (error) { /* ignore */ }
+    done();
+  });
+  document.getElementById('tcl-clear').addEventListener('click', function () {
+    box.value = '';
+    refresh();
+    say('');
+    box.focus();
+  });
+  box.addEventListener('input', refresh);
+  refresh();
+})();
 </script>
 </body>
 </html>

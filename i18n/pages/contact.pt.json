@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Entre em contato com WordCounterPro",
+  "description": "Entre em contato com WordCounterPro com uma pergunta ou sugestão, ou relate um bug.",
+  "ogTitle": "Entre em contato com WordCounterPro",
+  "ogDescription": "Entre em contato com WordCounterPro com uma pergunta ou sugestão, ou relate um bug."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Contate-nos</h1>\r\n<p class=\"lead\">Perguntas, sugestões e relatórios de bugs são bem-vindos.</p>\r\n<p>Você pode nos enviar um e-mail para <a data-mailto href=\"#\">email</a> ou usar o formulário abaixo. Lemos todas as mensagens, embora não possamos prometer uma resposta a cada uma delas.</p>\r\n<form class=\"form\" id=\"cform\">\r\n  <label>Do que se trata?<select name=\"type\"><option value=\"contact\">Pergunta ou sugestão geral</option><option value=\"bug\">Informar um bug</option></select></label>\r\n  <label>Seu nome (opcional)<input name=\"name\" autocomplete=\"name\"></label>\r\n  <label>Seu e-mail (para que possamos responder)<input name=\"email\" type=\"email\" autocomplete=\"email\"></label>\r\n  <div id=\"bugextra\" hidden>\r\n    <label>Qual página ou ferramenta?<input name=\"page\" placeholder=\"For example: Find &amp; replace\"></label>\r\n    <label class=\"chk\" style=\"font-weight:400\"><input type=\"checkbox\" name=\"tech\" checked style=\"width:auto\"> Incluir detalhes do meu navegador e da tela (nos ajuda a reproduzir o bug)</label>\r\n  </div>\r\n  <label>Mensagem<textarea name=\"message\" required placeholder=\"For a bug, tell us what you did, what you expected and what happened instead.\"></textarea></label>\r\n  <div><button class=\"solid\" type=\"submit\">Enviar mensagem</button></div>\r\n  <p id=\"cstatus\" role=\"status\" class=\"meta\"></p>\r\n</form>\r\n<p class=\"meta\">Por favor, não inclua texto privado ou confidencial em relatórios de bugs.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Um contador de palavras privado e gratuito que é executado no seu navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Ligações</p><span class=\"fl\"><a href=\"about.html\">sobre nós</a> | <a href=\"sitemap.html\">mapa do site</a> | <a href=\"terms.html\">termos de uso</a> | <a href=\"privacy.html\">política de privacidade</a> | <a href=\"contact.html\">contato</a> | <a href=\"contact.html?type=bug\">relatar um bug</a> | <a href=\"tools.html\">mais ferramentas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

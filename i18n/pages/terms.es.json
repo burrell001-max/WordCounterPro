@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Términos de uso – WordCounterPro",
+  "description": "Los términos para usar WordCounterPro, un contador de palabras en línea gratuito.",
+  "ogTitle": "Términos de uso – WordCounterPro",
+  "ogDescription": "Los términos para usar WordCounterPro, un contador de palabras en línea gratuito."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Condiciones de uso</h1>\r\n<p class=\"meta\">Última actualización: 5 de diciembre de 2026</p>\r\n<p>Al utilizar WordCounterPro, acepta estos términos. Si no está de acuerdo, no utilice el sitio.</p>\r\n<h2>El servicio</h2>\r\n<p>WordCounterPro es una herramienta de escritura en línea gratuita. Podemos cambiar, suspender o eliminar funciones en cualquier momento sin previo aviso.</p>\r\n<h2>Sin garantía</h2>\r\n<p>El sitio se proporciona \"tal cual\" y \"según disponibilidad\", sin garantías de ningún tipo. Los recuentos, el nivel de lectura, los tiempos de lectura, conversación y escritura a mano, el recuento de palabras del editor, la densidad de palabras clave y la puntuación de flujo son estimaciones y pueden diferir de otras herramientas o de las cifras que utiliza un editor, profesor o plataforma. Verifique cualquier límite que sea importante con los requisitos oficiales.</p>\r\n<h2>Tu contenido</h2>\r\n<p>Conservas todos los derechos sobre el texto que escribes. No lo recibimos ni reclamamos ningún derecho sobre él. Usted es responsable de su contenido y de realizar copias de seguridad del mismo; El almacenamiento del navegador se puede borrar en cualquier momento y no se garantiza que los documentos guardados persistan.</p>\r\n<h2>Uso aceptable</h2>\r\n<p>No utilice el sitio para infringir la ley, interferir con su funcionamiento o intentar copiarlo o sobrecargarlo con solicitudes automatizadas.</p>\r\n<h2>Publicidad y enlaces de terceros.</h2>\r\n<p>El sitio puede mostrar anuncios y enlaces a otros sitios web. No controlamos esos sitios y no somos responsables de su contenido o prácticas.</p>\r\n<h2>Limitación de responsabilidad</h2>\r\n<p>En la máxima medida permitida por la ley, no somos responsables de ninguna pérdida, incluida la pérdida de texto o datos, que surja de su uso del sitio.</p>\r\n<h2>Cambios y contacto</h2>\r\n<p>Podemos actualizar estos términos y cambiaremos la fecha anterior cuando lo hagamos. El uso continuo significa que acepta los términos actualizados. ¿Preguntas? Visita la <a href=\"contact.html\">página de contacto</a>.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p>Un contador de palabras privado y gratuito que se ejecuta en su navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\">sobre nosotros</a> | <a href=\"sitemap.html\">mapa del sitio</a> | <a href=\"terms.html\">condiciones de uso</a> | <a href=\"privacy.html\">política de privacidad</a> | <a href=\"contact.html\">contacto</a> | <a href=\"contact.html?type=bug\">informar un error</a> | <a href=\"tools.html\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

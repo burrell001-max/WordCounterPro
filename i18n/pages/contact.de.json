@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Kontaktieren Sie WordCounterPro",
+  "description": "Wenden Sie sich mit einer Frage oder einem Vorschlag an WordCounterPro oder melden Sie einen Fehler.",
+  "ogTitle": "Kontaktieren Sie WordCounterPro",
+  "ogDescription": "Wenden Sie sich mit einer Frage oder einem Vorschlag an WordCounterPro oder melden Sie einen Fehler."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Kontaktieren Sie uns</h1>\r\n<p class=\"lead\">Fragen, Vorschläge und Fehlerberichte sind willkommen.</p>\r\n<p>Sie können uns eine E-Mail an <a data-mailto href=\"#\">email</a> senden oder das untenstehende Formular verwenden. Wir lesen jede Nachricht, können jedoch nicht auf jede einzelne eine Antwort versprechen.</p>\r\n<form class=\"form\" id=\"cform\">\r\n  <label>Worum geht es?<select name=\"type\"><option value=\"contact\">Allgemeine Frage oder Vorschlag</option><option value=\"bug\">Einen Fehler melden</option></select></label>\r\n  <label>Ihr Name (optional)<input name=\"name\" autocomplete=\"name\"></label>\r\n  <label>Ihre E-Mail (damit wir antworten können)<input name=\"email\" type=\"email\" autocomplete=\"email\"></label>\r\n  <div id=\"bugextra\" hidden>\r\n    <label>Welche Seite oder welches Tool?<input name=\"page\" placeholder=\"For example: Find &amp; replace\"></label>\r\n    <label class=\"chk\" style=\"font-weight:400\"><input type=\"checkbox\" name=\"tech\" checked style=\"width:auto\"> Geben Sie meine Browser- und Bildschirmdetails an (hilft uns, den Fehler zu reproduzieren)</label>\r\n  </div>\r\n  <label>Nachricht<textarea name=\"message\" required placeholder=\"For a bug, tell us what you did, what you expected and what happened instead.\"></textarea></label>\r\n  <div><button class=\"solid\" type=\"submit\">Nachricht senden</button></div>\r\n  <p id=\"cstatus\" role=\"status\" class=\"meta\"></p>\r\n</form>\r\n<p class=\"meta\">Bitte fügen Sie in Fehlerberichten keinen privaten oder sensiblen Text ein.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"about.html\">Über uns</a> | <a href=\"sitemap.html\">Sitemap</a> | <a href=\"terms.html\">Nutzungsbedingungen</a> | <a href=\"privacy.html\">Datenschutzerklärung</a> | <a href=\"contact.html\">Kontakt</a> | <a href=\"contact.html?type=bug\">Fehler melden</a> | <a href=\"tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}

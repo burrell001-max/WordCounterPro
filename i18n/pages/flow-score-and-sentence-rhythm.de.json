@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Satzrhythmus: Verwenden des Flow-Scores zur Korrektur monotoner Schrift – WordCounterPro",
+  "description": "Warum sich unterschiedliche Satzlängen besser lesen lassen und wie man Satzhervorhebungen verwendet, um einen flachen Entwurf zu korrigieren.",
+  "ogTitle": "Satzrhythmus: Verwenden des Flow-Scores zur Korrektur monotoner Schrift – WordCounterPro",
+  "ogDescription": "Warum sich unterschiedliche Satzlängen besser lesen lassen und wie man Satzhervorhebungen verwendet, um einen flachen Entwurf zu korrigieren."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Alle Artikel</a> · Aktualisiert am 13. November 2026</p>\r\n<h1>Satzrhythmus: Verwenden des Flow-Scores zur Korrektur monotoner Schrift</h1>\r\n<p class=\"lead\">Zwei Entwürfe können identische Ideen enthalten und sich beim Lesen völlig unterschiedlich anfühlen. Der Unterschied liegt oft im Rhythmus.</p>\r\n<h2>Was Rhythmus bedeutet</h2>\r\n<p>Rhythmus entsteht durch die Mischung langer und kurzer Sätze. Fünf Sätze mit jeweils etwa fünfzehn Wörtern lesen sich wie ein Metronom. Mischen Sie eine kurze mit einer längeren, die eine Idee entfaltet, und dann eine mittlere, und der Leser bleibt wachsam.</p>\r\n<h2>Wie Flow Score Ihren Text liest</h2>\r\n<p>Flow Score sortiert jeden Satz in einen von sechs Längenbereichen: 1–5, 6–10, 11–15, 16–25, 26–35 und 36 oder mehr Wörter. In der hervorgehobenen Ansicht hat jedes Band seine eigene Farbe. Die Punktzahl steigt, wenn sich Ihre Sätze über mehrere Bänder verteilen, und sinkt, wenn Sie mehrere Sätze ähnlicher Länge hintereinander stapeln. Diese Läufe sind mit einer Wellenlinie unterstrichen.</p>\r\n<h2>Einen flachen Durchgang reparieren</h2>\r\n<ul><li>Suchen Sie einen unterstrichenen Satz und teilen Sie seinen längsten Satz in zwei Teile.</li>\r\n<li>Verbinden Sie zwei kurze, zusammenhängende Sätze mit einem Komma und einer Konjunktion oder einem Bindestrich.</li>\r\n<li>Fügen Sie nach einem langen Satz einen sehr kurzen Satz ein, wenn Sie Betonung wünschen.</li></ul>\r\n<h2>Eine Warnung</h2>\r\n<p>Eine hohe Punktzahl bedeutet nicht, dass man gut schreiben kann. In juristischen Texten, Anweisungen und technischen Texten dürfen zu Recht feste, gleichmäßige Sätze verwendet werden. Betrachten Sie die Partitur als Aufforderung, noch einmal hinzuschauen, und vertrauen Sie Ihrem Ohr und nicht der Zahl.</p>\r\n<p><a href=\"../index.html\">Probieren Sie den Wortzähler aus »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">Über uns</a> | <a href=\"../sitemap.html\">Sitemap</a> | <a href=\"../terms.html\">Nutzungsbedingungen</a> | <a href=\"../privacy.html\">Datenschutzerklärung</a> | <a href=\"../contact.html\">Kontakt</a> | <a href=\"../contact.html?type=bug\">Fehler melden</a> | <a href=\"../tools.html\">Weitere Tools</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Why varied sentence lengths read better, and how to use sentence highlights to fix a flat draft.": "Warum sich unterschiedliche Satzlängen besser lesen lassen und wie man Satzhervorhebungen verwendet, um einen flachen Entwurf zu korrigieren.",
+  "Sentence Rhythm: Using Flow Score to Fix Monotone Writing": "Satzrhythmus: Verwenden des Flow-Scores zur Korrektur monotoner Schrift"
+ }
+}

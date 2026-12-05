@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Tiempo de lectura, expresión oral y escritura a mano – WordCounterPro",
+  "description": "Cómo se estiman los tiempos de lectura, expresión oral y escritura a mano a partir de un recuento de palabras, y cómo ajustarlos para usted.",
+  "ogTitle": "¿Cuánto tiempo tardará? Tiempo de lectura, expresión oral y escritura a mano – WordCounterPro",
+  "ogDescription": "Cómo se estiman los tiempos de lectura, expresión oral y escritura a mano a partir de un recuento de palabras, y cómo ajustarlos para usted."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Todos los artículos</a> · Actualizado el 13 de noviembre de 2026</p>\r\n<h1>¿Cuánto tiempo tardará? Tiempo de lectura, expresión oral y escritura a mano</h1>\r\n<p class=\"lead\">Si estás cronometrando un discurso, un guión de vídeo o una publicación de blog, el recuento de palabras se convierte en minutos con una simple regla general.</p>\r\n<h2>Velocidades típicas</h2>\r\n<ul><li><strong>Lectura silenciosa:</strong> alrededor de 238 palabras por minuto para adultos que leen no ficción, según una investigación que se utiliza ampliamente para estimar el tiempo de lectura.</li>\r\n<li><strong>Hablando:</strong> a menudo entre 130 y 170 palabras por minuto en presentaciones. WordCounterPro utiliza 150.</li>\r\n<li><strong>Escritura a mano:</strong> mucho más lenta, comúnmente citada a alrededor de 20 palabras por minuto para copiar texto.</li></ul>\r\n<h2>Calculando el tiempo</h2>\r\n<p>Divide el número de palabras por la velocidad. Un artículo de 1.500 palabras leído en silencio a 238 palabras por minuto tarda unos seis minutos y 18 segundos. Hablado a 150 palabras por minuto, se necesitan diez minutos.</p>\r\n<h2>Haz que te quede bien</h2>\r\n<p>No eres un promedio. Lea un párrafo en voz alta con un cronómetro, calcule sus propias palabras por minuto e ingréselo en Configuración para que cada estimación coincida con su forma de leer, hablar o escribir. Recuerde que las pausas, las diapositivas, los términos técnicos y el material difícil hacen que los tiempos en el mundo real sean más largos que lo estimado.</p>\r\n<h2>Usándolo bien</h2>\r\n<p>Para una charla, apunta un poco debajo de tu ranura para tener espacio para respirar. Para el contenido web, el tiempo de lectura es una sugerencia útil para los lectores, pero nunca debe reemplazar buenos títulos y un primer párrafo claro.</p>\r\n<p><a href=\"../index.html\">Prueba el contador de palabras »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Contador de palabrasPro</p><p>Un contador de palabras privado y gratuito que se ejecuta en su navegador. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Campo de golf</p><span class=\"fl\"><a href=\"../about.html\">sobre nosotros</a> | <a href=\"../sitemap.html\">mapa del sitio</a> | <a href=\"../terms.html\">condiciones de uso</a> | <a href=\"../privacy.html\">política de privacidad</a> | <a href=\"../contact.html\">contacto</a> | <a href=\"../contact.html?type=bug\">informar un error</a> | <a href=\"../tools.html\">más herramientas</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Kent Williams": "kent williams",
+  "How reading, speaking and handwriting times are estimated from a word count, and how to adjust them for you.": "Cómo se estiman los tiempos de lectura, expresión oral y escritura a mano a partir de un recuento de palabras, y cómo ajustarlos para usted.",
+  "How Long Will It Take? Reading, Speaking and Handwriting Time": "¿Cuánto tiempo tardará? Tiempo de lectura, expresión oral y escritura a mano"
+ }
+}

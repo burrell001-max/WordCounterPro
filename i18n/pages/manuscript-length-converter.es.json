@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Conversor de longitud de manuscritos: palabras a páginas | Contador de palabrasPro",
+  "description": "Convierta un recuento de palabras en páginas manuscritas, tiempo de lectura, tiempo de conversación y tiempo de escritura a mano. Elija el tamaño de página, el tamaño de fuente y el espaciado, y ajuste cada velocidad.",
+  "ogTitle": "Conversor de longitud de manuscritos: palabras a páginas",
+  "ogDescription": "Convierta un recuento de palabras en páginas, tiempo de lectura, tiempo de conversación y tiempo de escritura a mano, con tamaño de página ajustable, tamaño de fuente y palabras por página.",
+  "twitterTitle": "Conversor de longitud de manuscritos – WordCounterPro",
+  "twitterDescription": "Palabras a páginas, tiempo de lectura y tiempo de conversación, con su propio tamaño de página, tamaño de fuente y velocidades."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Convertidor de longitud de manuscritos</h1>\n    <p>Ingrese un recuento de palabras para ver cuántas páginas ocupa, cuánto tiempo lleva leerlo, decirlo en voz alta y escribirlo a mano. Cada configuración a continuación es ajustable.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Cómo funciona la conversión</h2>\n    <p>Los editores, agentes y revistas todavía hablan de la extensión de las páginas, aunque la mayor parte de la escritura se realiza en un procesador de textos. El estándar al que se refieren es un manuscrito a doble espacio en tipografía de 12 puntos con márgenes de una pulgada: alrededor de 250 palabras por página. Esa cifra es una media, y es de la que parte este conversor.</p>\n    <h3>¿Qué cambia el número de páginas?</h3>\n    <ul>\n      <li><strong>Espaciado.</strong> El espacio simple reduce aproximadamente a la mitad el número de páginas, porque caben el doble de líneas.</li>\n      <li><strong>Tamaño de fuente.</strong> Al bajar de 12 pt a 11 pt cabe aproximadamente una décima parte más de palabras en cada página.</li>\n      <li><strong>Tamaño de página.</strong> El A4 es un poco más alto y más estrecho que el Carta estadounidense y contiene un poco más de texto en los mismos márgenes.</li>\n      <li><strong>Palabras por página.</strong> Anula la cifra cuando tu plantilla o editor indique una, por ejemplo, 300 palabras para un informe comercial.</li>\n    </ul>\n    <h3>Estimaciones de tiempo</h3>\n    <p>El tiempo de lectura divide el recuento de palabras por una velocidad de lectura silenciosa de 238 palabras por minuto. El tiempo de conversación utiliza 150 palabras por minuto, un ritmo cómodo para una presentación o un audiolibro. El tiempo de escritura a mano utiliza 20 palabras por minuto. Los tres son ajustables arriba, porque un guión técnico, una escena llena de diálogos y un argumento denso no toman el mismo tiempo de lectura.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Longitudes típicas de los manuscritos</h2>\n    <p>Estos rangos son convenciones en la publicación más que reglas. El género, la audiencia y el mercado los mueven.</p>\n    <table>\n      <thead><tr><th>Forma</th><th>Recuento de palabras</th><th>Páginas de 250 palabras.</th></tr></thead>\n      <tbody>\n        <tr><td>Cuento corto</td><td>1.000–7.500</td><td>4–30</td></tr>\n        <tr><td>Novela corta</td><td>7.500–17.500</td><td>30–70</td></tr>\n        <tr><td>Novela</td><td>17.500–40.000</td><td>70-160</td></tr>\n        <tr><td>Novedoso</td><td>40.000–100.000</td><td>160–400</td></tr>\n        <tr><td>Ensayo</td><td>500–5000</td><td>2–20</td></tr>\n        <tr><td>Tesis de maestría</td><td>20.000–50.000</td><td>80-200</td></tr>\n        <tr><td>Tesis doctoral</td><td>50.000-100.000</td><td>200–400</td></tr>\n      </tbody>\n    </table>\n    <p>El recuento de palabras viaja mejor que el recuento de páginas. Un documento con una fuente diferente o con márgenes más amplios puede ganar páginas sin ganar una sola palabra, y es por eso que la mayoría de las pautas de envío solicitan palabras. Utilice la cifra de la página para la planificación, no para el cumplimiento.</p>\n    <p>Para medir un borrador real en lugar de uno hipotético, péguelo en el <a href=\"index.html\">contador de palabras</a> y lea los totales en el panel Detalles. Si está preparando una charla, la <a href=\"blog-speech-writing-timing.html\">guía para cronometrar un discurso</a> cubre dónde reducir la velocidad.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Preguntas frecuentes</h2>\n    <h3>¿Cuántas palabras hay en una página a doble espacio?</h3>\n    <p>Una página a doble espacio en letra de 12 puntos en papel Carta estadounidense contiene aproximadamente 250 palabras con márgenes de una pulgada. El espacio simple lo duplica a aproximadamente 500 palabras. El papel A4 aguanta un poco más con la misma configuración.</p>\n    <h3>¿Por qué el recuento de páginas de mi procesador de textos es diferente?</h3>\n    <p>Los procesadores de texto cuentan páginas reales, por lo que los diálogos, los párrafos cortos, los títulos y las líneas en blanco cambian el total. Este conversor utiliza un promedio constante, que es a lo que se refieren los editores cuando solicitan una extensión en páginas.</p>\n    <h3>¿Cuánto tiempo se tarda en leer 1000 palabras?</h3>\n    <p>A una velocidad de lectura silenciosa de 238 palabras por minuto, unos cuatro minutos. Leer en voz alta a 150 palabras por minuto lleva cerca de siete minutos.</p>\n    <h3>¿Debo citar mi recuento de palabras o mi recuento de páginas?</h3>\n    <p>Cite el recuento de palabras a menos que las pautas soliciten páginas. El número de palabras no cambia según la fuente, el margen o el tamaño del papel, razón por la cual la mayoría de los editores, agentes y revistas las solicitan.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Herramientas relacionadas</h2>\n    <ul>\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a> – cuenta un borrador real y ve su tiempo de lectura y su nivel de lectura.</li>\n      <li><a href=\"syllable-counter.html\">Contador de caracteres y sílabas</a> – caracteres, sílabas y desgloses por palabra.</li>\n      <li><a href=\"readability-score-calculator.html\">Calculadora de puntuación de legibilidad</a>: qué tan difícil es leer el texto terminado.</li>\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">¿Cuánto tiempo debe tener una publicación de blog?</a> – guía de longitud para escribir en línea.</li>\n      <li><a href=\"tools.html\">Todas las herramientas</a> – todas las herramientas del sitio.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Convert a word count into manuscript pages, reading time, speaking time and handwriting time.": "Convierta un recuento de palabras en páginas manuscritas, tiempo de lectura, tiempo de conversación y tiempo de escritura a mano.",
+  "Manuscript Length Converter": "Convertidor de longitud de manuscritos",
+  "Quote the word count unless the guidelines ask for pages. Word counts do not change with font, margin or paper size, which is why most publishers, agents and journals ask for them.": "Cite el recuento de palabras a menos que las pautas soliciten páginas. El número de palabras no cambia según la fuente, el margen o el tamaño del papel, razón por la cual la mayoría de los editores, agentes y revistas las solicitan.",
+  "Should I quote my word count or my page count?": "¿Debo citar mi recuento de palabras o mi recuento de páginas?",
+  "At a silent reading speed of 238 words per minute, about four minutes. Reading aloud at 150 words per minute takes closer to seven minutes.": "A una velocidad de lectura silenciosa de 238 palabras por minuto, unos cuatro minutos. Leer en voz alta a 150 palabras por minuto lleva cerca de siete minutos.",
+  "How long does it take to read 1,000 words?": "¿Cuánto tiempo se tarda en leer 1000 palabras?",
+  "Word processors count real pages, so dialogue, short paragraphs, headings and blank lines change the total. This converter uses a steady average, which is what publishers mean when they ask for a length in pages.": "Los procesadores de texto cuentan páginas reales, por lo que los diálogos, los párrafos cortos, los títulos y las líneas en blanco cambian el total. Este conversor utiliza un promedio constante, que es a lo que se refieren los editores cuando solicitan una extensión en páginas.",
+  "Why is my word processor's page count different?": "¿Por qué el recuento de páginas de mi procesador de textos es diferente?",
+  "A double-spaced page in 12-point type on US Letter paper holds about 250 words with one-inch margins. Single spacing doubles that to roughly 500 words. A4 paper holds slightly more at the same settings.": "Una página a doble espacio en letra de 12 puntos en papel Carta estadounidense contiene aproximadamente 250 palabras con márgenes de una pulgada. El espacio simple lo duplica a aproximadamente 500 palabras. El papel A4 aguanta un poco más con la misma configuración.",
+  "How many words are on a double-spaced page?": "¿Cuántas palabras hay en una página a doble espacio?",
+  "All tools": "Todas las herramientas"
+ }
+}

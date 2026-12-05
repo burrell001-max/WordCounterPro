@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Analizador de densidad de palabras clave: compruebe la densidad de palabras clave gratis | Contador de palabrasPro",
+  "description": "Analizador gratuito de densidad de palabras clave. Vea con qué frecuencia aparece cada palabra y frase de dos o tres palabras en su texto, como porcentaje y por cada 1000 palabras, y detecte el uso excesivo antes de publicar.",
+  "ogTitle": "Analizador de densidad de palabras clave: verifique la densidad de palabras clave gratis",
+  "ogDescription": "Pegue su borrador para ver la densidad de cada palabra y frase, detecte términos usados ​​en exceso y compare su texto con un rango razonable de densidad de palabras clave.",
+  "twitterTitle": "Analizador de densidad de palabras clave – WordCounterPro",
+  "twitterDescription": "Comprueba con qué frecuencia aparece cada palabra y frase en tu texto, como porcentaje y por cada 1000 palabras."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Analizador de densidad de palabras clave</h1>\n    <p>Pegue su borrador para ver con qué frecuencia aparece cada palabra y frase, como porcentaje del recuento total de palabras y por cada 1000 palabras. Todo se ejecuta en tu navegador.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Cómo se calcula la densidad de palabras clave</h2>\n    <p>La densidad de palabras clave cuenta cuántas veces aparece un término y luego lo divide por el número total de palabras:</p>\n    <p><strong>densidad = (veces que aparece el término ÷ total de palabras) × 100</strong></p>\n    <p>Entonces, una frase utilizada 6 veces en un artículo de 600 palabras tiene una densidad del 1%. La columna \"por cada 1000 palabras\" utiliza los mismos recuentos en una escala fija, lo que facilita la comparación de páginas cortas y largas. Un término utilizado 6 veces en 600 palabras y 12 veces en 1200 palabras da como resultado 10 por 1000 palabras.</p>\n    <h3>¿Palabras o frases sueltas?</h3>\n    <p>Las palabras sueltas son útiles para detectar una palabra clave como \"realmente\" o \"simplemente\". Las frases de dos y tres palabras muestran la frecuencia con la que un concepto aparece como una unidad: “densidad de palabras clave” es una frase, mientras que “palabra clave” y “densidad” por sí solas pueden estar dispersas en la página por otras razones. Cambie entre las tres vistas antes de sacar conclusiones.</p>\n    <h3>Por qué es importante el filtro de palabras vacías</h3>\n    <p>Palabras como “the”, “and” y “of” son siempre los términos más frecuentes en inglés. Dejarlas ocultas las palabras que realmente te interesan, razón por la cual la vista predeterminada las omite. Cambie a \"incluir cada palabra\" cuando desee las cifras sin procesar.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>¿Qué cuenta como demasiado?</h2>\n    <p>No existe una densidad oficial de palabras clave que recompensen los motores de búsqueda. Google ha dicho repetidamente que clasifica las páginas útiles y relevantes en lugar de palabras repetidas. Los números a continuación son una guía práctica para la repetición, no una regla que debas cumplir:</p>\n    <table>\n      <thead><tr><th>Densidad</th><th>Lo que normalmente significa</th></tr></thead>\n      <tbody>\n        <tr><td>Menos del 0,5%</td><td>El término apenas se ve. Multa por menciones incidentales; demasiado bajo si pretende ser el tema de la página.</td></tr>\n        <tr><td>0,5% – 2,5%</td><td>Un rango natural para una palabra clave principal en prosa ordinaria.</td></tr>\n        <tr><td>2,5% – 4%</td><td>Haciéndose notorio. Suele ser una señal de un párrafo que se repite.</td></tr>\n        <tr><td>Más del 4%</td><td>Se lee como repetitivo para la mayoría de las personas y corre el riesgo de parecer un exceso de palabras clave.</td></tr>\n      </tbody>\n    </table>\n    <p>Utilice la figura como luz de advertencia. Si su término principal es alto, la solución suele ser eliminar una oración repetitiva o intercambiar un sinónimo, no agregar relleno para diluir el porcentaje. El ritmo de las oraciones importa tanto como la repetición: nuestro <a href=\"index.html\">contador de palabras</a> incluye una puntuación de flujo que resalta series de oraciones de la misma longitud.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Preguntas frecuentes</h2>\n    <h3>¿Qué es la densidad de palabras clave?</h3>\n    <p>La densidad de palabras clave es la cantidad de veces que aparece una palabra o frase, dividida por la cantidad total de palabras del texto, multiplicada por 100.</p>\n    <h3>¿Qué es una buena densidad de palabras clave para SEO?</h3>\n    <p>No hay un objetivo oficial. La escritura más natural mantiene una palabra clave principal entre el 0,5 y el 2,5 por ciento. Trate la densidad como una luz de advertencia para la repetición, no como un dial para llenar.</p>\n    <h3>¿Esta herramienta cuenta frases como palabras clave?</h3>\n    <p>Sí. Cambie entre una, dos y tres palabras para ver palabras individuales o frases cortas.</p>\n    <h3>¿Está subido mi texto?</h3>\n    <p>No. El análisis se ejecuta en su navegador y el texto nunca se envía a un servidor.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Herramientas relacionadas</h2>\n    <ul>\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a>: recuentos, tiempo de lectura, nivel de lectura, puntuación de flujo y densidad de palabras clave a medida que escribe.</li>\n      <li><a href=\"readability-score-calculator.html\">Calculadora de puntuación de legibilidad</a> – Facilidad de lectura Flesch, grado Flesch-Kincaid, Gunning Fog, SMOG y ARI.</li>\n      <li><a href=\"syllable-counter.html\">Contador de caracteres y sílabas</a> – sílabas por palabra, caracteres con y sin espacios.</li>\n      <li><a href=\"text-cleaner.html\">Limpiador de texto</a>: elimina espacios adicionales, líneas en blanco y etiquetas HTML antes de analizar un pegado.</li>\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Evitar el exceso de palabras clave</a> – cómo utilizar una palabra clave de forma natural.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Free browser-based keyword density analyzer for single words and two- and three-word phrases.": "Analizador gratuito de densidad de palabras clave basado en navegador para palabras individuales y frases de dos y tres palabras.",
+  "Keyword Density Analyzer": "Analizador de densidad de palabras clave",
+  "No. The analysis runs in your browser and the text is never sent to a server.": "No. El análisis se ejecuta en su navegador y el texto nunca se envía a un servidor.",
+  "Is my text uploaded?": "¿Está subido mi texto?",
+  "Yes. Switch between one, two and three words to see single words or short phrases. Two- and three-word phrases show how often a concept appears together rather than as separate words.": "Sí. Cambie entre una, dos y tres palabras para ver palabras individuales o frases cortas. Las frases de dos y tres palabras muestran con qué frecuencia un concepto aparece junto en lugar de palabras separadas.",
+  "Does this tool count phrases as keywords?": "¿Esta herramienta cuenta frases como palabras clave?",
+  "There is no official target. Most natural writing keeps a main keyword between 0.5 and 2.5 percent, and search engines rank helpful content rather than repeated phrases. Treat density as a warning light for repetition, not a dial to fill.": "No hay un objetivo oficial. La escritura más natural mantiene una palabra clave principal entre el 0,5 y el 2,5 por ciento, y los motores de búsqueda clasifican el contenido útil en lugar de las frases repetidas. Trate la densidad como una luz de advertencia para la repetición, no como un dial para llenar.",
+  "What is a good keyword density for SEO?": "¿Qué es una buena densidad de palabras clave para SEO?",
+  "Keyword density is the number of times a word or phrase appears, divided by the total number of words in the text, multiplied by 100. A phrase that appears 6 times in a 600-word article has a density of 1 percent.": "La densidad de palabras clave es la cantidad de veces que aparece una palabra o frase, dividida por la cantidad total de palabras en el texto, multiplicada por 100. Una frase que aparece 6 veces en un artículo de 600 palabras tiene una densidad del 1 por ciento.",
+  "What is keyword density?": "¿Qué es la densidad de palabras clave?",
+  "All tools": "Todas las herramientas"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Pulitore testo: rimuovi spazi aggiuntivi e righe vuote | WordCounterPro",
+  "description": "Pulisci il testo incollato: comprimi spazi ripetuti, taglia i bordi delle linee, rimuovi linee vuote, tag HTML, linee duplicate ed emoji. Gratuito, privato e basato su browser.",
+  "ogTitle": "Pulitore testo: rimuovi spazi aggiuntivi e righe vuote",
+  "ogDescription": "Pulisci il testo incollato con un clic: spazi ripetuti, righe vuote, tag HTML, virgolette inglesi, righe duplicate ed emoji. Gratuito e privato.",
+  "twitterTitle": "Pulitore di testo – WordCounterPro",
+  "twitterDescription": "Rimuovi spazi aggiuntivi, righe vuote, tag HTML e righe duplicate dal testo incollato."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Pulitore del testo</h1>\r\n    <p>Rimuovi la formattazione indesiderata dal testo incollato: spazi ripetuti, righe vuote, tag HTML, virgolette inglesi, righe duplicate ed emoji. Niente lascia il tuo browser.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Come utilizzare il pulitore di testo</h2>\r\n    <p>Il testo copiato da PDF, e-mail, pagine Web e vecchi documenti spesso arriva con spazi aggiuntivi, tabulazioni sparse e grandi spazi tra i paragrafi. Il pulitore del testo lo riordina. Cambia solo gli spazi bianchi e il disordine, mai le tue parole, e viene eseguito nel tuo browser, quindi il tuo testo non viene inviato ai nostri server.</p>\r\n    <ol>\r\n      <li><strong>Incolla il tuo testo</strong> nella casella in alto.</li>\r\n      <li><strong>Segna le pulizie che desideri.</strong> Le prime tre sono attive per impostazione predefinita: spazi ripetuti, bordi di riga e righe vuote.</li>\r\n      <li><strong>Fai clic su Pulisci testo.</strong> Utilizza i due pulsanti di scelta rapida quando hai bisogno di eseguire un solo lavoro.</li>\r\n      <li><strong>Controlla il risultato</strong>, quindi fai clic su Copia testo. Non è possibile annullare, quindi conserva una copia dell'originale se potresti averne bisogno.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Cosa fa ciascuna opzione</h2>\r\n    <table>\r\n      <thead><tr><th>Opzione</th><th>Cosa fa</th></tr></thead>\r\n      <tbody>\r\n        <tr><td>Comprimi gli spazi ripetuti</td><td>Sostituisce ogni sequenza di spazi o tabulazioni con un singolo spazio. Due spazi dopo un punto diventano uno e una scheda diventa uno spazio. Le interruzioni di riga non vengono toccate.</td></tr>\r\n        <tr><td>Taglia gli spazi ai bordi della linea</td><td>Rimuove spazi e tabulazioni all'inizio e alla fine di ogni riga, compreso il rientro.</td></tr>\r\n        <tr><td>Rimuovi le righe vuote</td><td>Elimina completamente le righe vuote, inclusa la singola riga vuota tra i paragrafi. Lascialo disattivato se hai bisogno di interruzioni di paragrafo.</td></tr>\r\n        <tr><td>Rimuovi tutte le interruzioni di riga</td><td>Unisce il testo in un paragrafo. Utile quando ogni riga di un PDF incollato termina con un'interruzione.</td></tr>\r\n        <tr><td>Raddrizza le virgolette ricci</td><td>Trasforma virgolette tipografiche, trattini ed ellissi in semplici caratteri della tastiera.</td></tr>\r\n        <tr><td>Rimuovi i tag HTML</td><td>Elimina i tag come <code><p></code> e <code><br></code> ma mantiene le parole tra di loro.</td></tr>\r\n        <tr><td>Rimuovi le righe duplicate</td><td>Mantiene la prima apparizione di ogni riga e elimina le ripetizioni esatte successive.</td></tr>\r\n        <tr><td>Rimuovi le emoji</td><td>Elimina emoji e simboli pittografici, lasciando lettere, numeri e segni di punteggiatura.</td></tr>\r\n      </tbody>\r\n    </table>\r\n    <h3>Cosa non fa</h3>\r\n    <ul>\r\n      <li><strong>Non corregge l'ortografia o la grammatica.</strong> Cambia solo il layout e i caratteri che hai chiesto di rimuovere.</li>\r\n      <li><strong>Potrebbe non rilevare tutti i caratteri invisibili.</strong> I caratteri speciali come gli spazi unificatori al centro di una riga possono sopravvivere alla pulizia.</li>\r\n      <li><strong>Non mantiene la formattazione.</strong> La casella contiene testo semplice, quindi grassetto, corsivo e collegamenti scompaiono già quando incolli.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Domande frequenti</h2>\r\n    <h3>Il pulitore di testo cambia le mie parole?</h3>\r\n    <p>No. Cambia solo gli spazi, le tabulazioni, le righe vuote e la spaziatura ai bordi delle righe. Le tue parole e la punteggiatura rimangono le stesse.</p>\r\n    <h3>Perché alcune interruzioni di riga sono ancora presenti?</h3>\r\n    <p>Lo strumento riduce le righe vuote ma non rimuove le interruzioni di riga all'interno di un paragrafo a meno che non si selezioni Rimuovi tutte le interruzioni di riga.</p>\r\n    <h3>La pulizia cambierà il conteggio delle mie parole?</h3>\r\n    <p>Il conteggio delle parole rimane lo stesso perché nessuna parola cambia, ma il conteggio dei caratteri potrebbe diminuire perché vengono rimossi gli spazi extra.</p>\r\n    <h3>Rimuove il grassetto, il corsivo o i collegamenti?</h3>\r\n    <p>La casella contiene testo semplice, quindi incollandola viene già eliminata la formattazione come grassetto, corsivo e collegamenti. Rimane solo il testo stesso.</p>\r\n    <h3>Posso annullare la pulizia?</h3>\r\n    <p>Non è presente alcun pulsante Annulla in questa pagina. Copia il testo originale prima di pulirlo se vuoi conservarlo.</p>\r\n    <h3>Il mio testo viene caricato o salvato?</h3>\r\n    <p>No. La pulizia avviene nel tuo browser e questa pagina non invia il tuo testo ai nostri server né lo salva.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Più strumenti di scrittura</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Contatore parole e contatore caratteri</a>: conteggi, tempo di lettura, livello di lettura e punteggio di flusso.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – cambia il testo in maiuscolo, minuscolo, maiuscolo/minuscolo o maiuscolo/frase.</li>\r\n      <li><a href=\"goal-tracker.html\">Goal Tracker</a> – traccia un obiettivo di conteggio delle parole.</li>\r\n      <li><a href=\"keyword-density-analyzer.html\">Analizzatore densità parole chiave</a>: controlla la ripetizione dopo la pulizia.</li>\r\n      <li><a href=\"voice-proofreader.html\">Correttore di bozze vocale</a>: ascolta la tua scrittura letta ad alta voce.</li>\r\n    </ul>\r\n    <h3>Guide che vale la pena leggere</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Ridurre una bozza a un limite di parole rigoroso</a></li>\r\n      <li><a href=\"blog-avoiding-keyword-stuffing.html\">Evitare il riempimento di parole chiave</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Un contatore di parole privato e gratuito che viene eseguito nel tuo browser.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Collegamenti</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">chi siamo</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mappa del sito</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">termini di utilizzo</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">informativa sulla privacy</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contatto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">segnala un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">altri strumenti</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Richiede JavaScript",
+  "Free browser-based text cleaner for extra spaces, blank lines, HTML tags, duplicate lines and emoji.": "Pulitore di testo gratuito basato su browser per spazi aggiuntivi, righe vuote, tag HTML, righe duplicate ed emoji.",
+  "Text Cleaner": "Pulitore del testo",
+  "No. Cleaning happens in your browser, and this page does not send your text to our servers or save it.": "No. La pulizia avviene nel tuo browser e questa pagina non invia il tuo testo ai nostri server né lo salva.",
+  "Is my text uploaded or saved?": "Il mio testo viene caricato o salvato?",
+  "There is no undo button on this page. Copy your original text before cleaning if you want to keep it.": "Non è presente alcun pulsante Annulla in questa pagina. Copia il testo originale prima di pulirlo se vuoi conservarlo.",
+  "Can I undo the cleaning?": "Posso annullare la pulizia?",
+  "The box holds plain text, so pasting into it already drops formatting such as bold, italics and links. Only the text itself remains.": "La casella contiene testo semplice, quindi incollandola viene già eliminata la formattazione come grassetto, corsivo e collegamenti. Rimane solo il testo stesso.",
+  "Does it remove bold, italics or links?": "Rimuove il grassetto, il corsivo o i collegamenti?",
+  "Your word count stays the same because no words change, but your character count may drop because extra spaces are removed.": "Il conteggio delle parole rimane lo stesso perché nessuna parola cambia, ma il conteggio dei caratteri potrebbe diminuire perché vengono rimossi gli spazi extra.",
+  "Will cleaning change my word count?": "La pulizia cambierà il conteggio delle mie parole?",
+  "The tool reduces runs of blank lines but does not remove line breaks inside a paragraph unless you tick Remove all line breaks.": "Lo strumento riduce le righe vuote ma non rimuove le interruzioni di riga all'interno di un paragrafo a meno che non si selezioni Rimuovi tutte le interruzioni di riga.",
+  "Why are some of my line breaks still there?": "Perché alcune interruzioni di riga sono ancora presenti?",
+  "No. It only changes spaces, tabs, blank lines and spacing at the edges of lines. Your words and punctuation stay the same.": "No. Cambia solo gli spazi, le tabulazioni, le righe vuote e la spaziatura ai bordi delle righe. Le tue parole e la punteggiatura rimangono le stesse.",
+  "Does the Text Cleaner change my words?": "Il Text Cleaner cambia le mie parole?",
+  "All tools": "Tutti gli strumenti"
+ }
+}

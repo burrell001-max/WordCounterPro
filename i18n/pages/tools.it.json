@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Tutti gli strumenti di scrittura gratuiti – WordCounterPro",
+  "description": "Contatore di parole, analizzatore di densità di parole chiave, calcolatore di leggibilità, contatore di sillabe, convertitore di casi, pulitore di testo, tracciatore di obiettivi e correttore di bozze vocale. Gratuito e privato.",
+  "ogTitle": "Tutti gli strumenti di scrittura gratuiti – WordCounterPro",
+  "ogDescription": "Contatore di parole, analizzatore di densità di parole chiave, calcolatore di leggibilità, contatore di sillabe, convertitore di casi, pulitore di testo, tracciatore di obiettivi e correttore di bozze vocale. Gratuito e privato.",
+  "twitterTitle": "Tutti gli strumenti di scrittura gratuiti – WordCounterPro",
+  "twitterDescription": "Contatore di parole, analizzatore di densità di parole chiave, calcolatore di leggibilità, contatore di sillabe, convertitore di casi, pulitore di testo, tracciatore di obiettivi e correttore di bozze vocale. Gratuito e privato."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\n  <div class=\"intro\">\n    <h1>Tutti gli strumenti</h1>\n    <p>Ogni strumento viene eseguito nel tuo browser e non richiede alcun account. Scegline uno per aprirlo; il tuo testo non viene mai caricato.</p>\n  </div>\n  <section class=\"card\" style=\"padding:22px\">\n    <div class=\"cards\"><a href=\"index.html\"><strong>Contatore parole e contatore caratteri</strong><span>Parole, caratteri, frasi, paragrafi, tempo e livello di lettura, punteggio di flusso e densità delle parole chiave durante la digitazione.</span></a>\n    <a href=\"keyword-density-analyzer.html\"><strong>Analizzatore densità parole chiave</strong><span>Scopri la frequenza con cui ogni parola e frase appare, in percentuale e per 1.000 parole.</span></a>\n    <a href=\"readability-score-calculator.html\"><strong>Calcolatore del punteggio di leggibilità</strong><span>Flesch Reading Ease, Flesch–Kincaid, Gunning Fog, SMOG, ARI e Coleman–Liau, con un verdetto in linguaggio semplice.</span></a>\n    <a href=\"syllable-counter.html\"><strong>Contatore di caratteri e sillabe</strong><span>Caratteri con e senza spazi, lettere, cifre, sillabe e sillabe per parola.</span></a>\n    <a href=\"manuscript-length-converter.html\"><strong>Convertitore della lunghezza del manoscritto</strong><span>Trasforma il conteggio delle parole in pagine, tempo di lettura, tempo di conversazione e tempo di scrittura.</span></a>\n    <a href=\"case-converter.html\"><strong>Convertitore di maiuscole e minuscole</strong><span>MAIUSCOLO, minuscolo, maiuscolo/minuscolo del titolo e maiuscolo della frase in un clic.</span></a>\n    <a href=\"text-cleaner.html\"><strong>Pulizia testo</strong><span>Rimuovi spazi extra, righe vuote, interruzioni di riga, tag HTML, righe duplicate ed emoji.</span></a>\n    <a href=\"goal-tracker.html\"><strong>Tracciatore obiettivi</strong><span>Imposta una parola o un carattere target e guarda una barra di avanzamento mentre scrivi.</span></a>\n    <a href=\"voice-proofreader.html\"><strong>Correttore di bozze vocale</strong><span>Ascolta la tua bozza letta ad alta voce per cogliere frasi goffe e parole mancanti.</span></a></div>\n  </section>\n  <div class=\"adslot\" data-slot=\"inarticle\" aria-label=\"Advertisement\"><small data-i18n=\"ui.advertisement\">Pubblicità</small></div>\n  <section class=\"card prose\" style=\"margin-top:18px\">\n    <h2>Limiti di lunghezza pratici</h2>\n    <div class=\"tablewrap\"><table><thead><tr><th>Dove</th><th>Limite tipico</th></tr></thead><tbody><tr><td>Post X (Twitter), account standard</td><td>280 caratteri</td></tr><tr><td>Didascalia di Instagram</td><td>2.200 caratteri</td></tr><tr><td>Messaggio su LinkedIn</td><td>3.000 caratteri</td></tr><tr><td>Titolo del video di YouTube</td><td>100 caratteri</td></tr><tr><td>Messaggio di testo SMS (caratteri GSM di base)</td><td>160 caratteri per messaggio</td></tr><tr><td>Titolo della pagina (SEO)</td><td>circa 50–60 caratteri prima che venga tagliato</td></tr><tr><td>Meta descrizione (SEO)</td><td>circa 150–160 caratteri prima che venga tagliato</td></tr><tr><td>Saggio di applicazione comune</td><td>250–650 parole, a seconda della richiesta</td></tr></tbody></table></div>\n    <p class=\"meta\">Le piattaforme cambiano questi numeri di tanto in tanto, quindi controlla le regole attuali prima di pubblicare.</p>\n    <h2>Quale strumento dovrei usare?</h2>\n    <p>Per un conteggio veloce, utilizza il <a href=\"index.html\">contatore di parole</a>. Per verificare se una pagina ripete una frase troppo spesso, utilizza l'<a href=\"keyword-density-analyzer.html\">analizzatore di densità delle parole chiave</a>. Per vedere se la scrittura è troppo densa per il suo pubblico, utilizza il <a href=\"readability-score-calculator.html\">calcolatore di leggibilità</a>. Individua prima le maiuscole accidentali e la formattazione vagante con il <a href=\"text-cleaner.html\">pulitore di testo</a> e il <a href=\"case-converter.html\">convertitore di maiuscole e minuscole</a>.</p>\n  </section>\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Un contatore di parole privato e gratuito che viene eseguito nel tuo browser.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Collegamenti</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">chi siamo</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mappa del sito</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">termini di utilizzo</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">informativa sulla privacy</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contatto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">segnala un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">altri strumenti</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Word counter, keyword density analyzer, readability calculator, syllable counter, case converter, text cleaner, goal tracker and voice proofreader. Free and private.": "Contatore di parole, analizzatore di densità di parole chiave, calcolatore di leggibilità, contatore di sillabe, convertitore di casi, pulitore di testo, tracciatore di obiettivi e correttore di bozze vocale. Gratuito e privato.",
+  "All Free Writing Tools – WordCounterPro": "Tutti gli strumenti di scrittura gratuiti – WordCounterPro",
+  "Voice Proofreader": "Correttore di bozze vocale",
+  "Goal Tracker": "Monitoraggio degli obiettivi",
+  "Text Cleaner": "Pulitore del testo",
+  "Case Converter": "Convertitore di casi",
+  "Manuscript Length Converter": "Convertitore di lunghezza del manoscritto",
+  "Character & Syllable Counter": "Contatore di caratteri e sillabe",
+  "Readability Score Calculator": "Calcolatore del punteggio di leggibilità",
+  "Keyword Density Analyzer": "Analizzatore della densità delle parole chiave",
+  "Word Counter & Character Counter": "Contatore di parole e contatore di caratteri",
+  "All tools": "Tutti gli strumenti"
+ }
+}

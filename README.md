@@ -1,25 +1,112 @@
-# WordCounterPro – setup
+# WordCounterPro
 
-Plain HTML/CSS/JS. No build step, no server. Upload the contents of this folder (not the folder itself) to a GitHub repository.
+A free, private word counter and writing toolkit at
+[burrell001-max.github.io/WordCounterPro](https://burrell001-max.github.io/WordCounterPro/).
+Plain HTML, CSS and JavaScript: no build step, no backend, no database, no
+accounts. Everything runs in the visitor's browser.
 
-## 1. Fill in your details (2 minutes)
-1. Open `assets/site.js` and set `email`, and later `adsenseClient` and `adSlots`.
-2. Find & replace `https://YOUR-DOMAIN.com` with your real address in every file (canonical tags, `sitemap.xml`, `robots.txt`).
-3. Optional: paste a Formspree/Basin form URL into `formEndpoint` so the contact form sends directly instead of opening the visitor's email app.
+## Pages
 
-## 2. Publish on GitHub Pages
-1. Create a repository, upload these files to the root.
-2. Settings > Pages > Deploy from branch > `main` / root.
-3. For AdSense, use your own domain: Settings > Pages > Custom domain, then add the DNS records GitHub shows you. Turn on "Enforce HTTPS".
+- `index.html` — the word counter and character counter, with Details panel,
+  goals, activity, Flow Score, keyword density, find and replace, text
+  cleaning, case changes, voice tools, settings, print and download.
+- Tool pages, each with its own copy, FAQ and structured data:
+  `keyword-density-analyzer.html`, `readability-score-calculator.html`,
+  `syllable-counter.html`, `manuscript-length-converter.html`,
+  `case-converter.html`, `text-cleaner.html`, `goal-tracker.html`,
+  `voice-proofreader.html`. `tools.html` is the hub.
+- `blog.html` plus 19 `blog-*.html` / standalone article pages. The index is
+  generated from the articles' own metadata, so it cannot drift.
+- `about.html`, `contact.html`, `privacy.html`, `terms.html`, `sitemap.html`,
+  `404.html`.
 
-## 3. AdSense checklist
-- Add your site in AdSense and verify it. Ads stay off until `adsenseClient` is filled in.
-- Put the exact line AdSense gives you into `ads.txt`.
-- Ad slots exist at `data-slot="inarticle"` and `data-slot="sidebar"`. Paste each ad unit's ID into `adSlots`.
-- If you have visitors in the EEA, UK or Switzerland, Google requires a certified consent management platform (CMP). Set one up in AdSense > Privacy & messaging.
-- Have the privacy policy reviewed for your situation; it is a general template, not legal advice.
+## Languages
 
-## Files
-- `index.html` – the tool plus its SEO content and FAQ
-- `assets/app.js` – all editor features; `assets/site.js` – settings, ads, contact form; `assets/style.css`
-- `about, contact, tools, privacy, terms, sitemap, blog` pages, `404.html`, `robots.txt`, `sitemap.xml`, `ads.txt`
+English markup is the source; it is never rewritten in storage.
+
+- `i18n/pages/<page>.<lang>.json` — translated regions, metadata and JSON-LD
+  for one page in one language, fetched only when that page is opened with
+  `?lang=xx`.
+- `i18n/chrome.<lang>.json` — shared UI labels keyed by `data-i18n`.
+- `assets/i18n-languages.js` — generated list of languages with a complete
+  pack set; the switcher only offers those.
+- `assets/i18n.js` — the runtime: reads `?lang=` then `localStorage`, sets
+  `<html lang dir>` before paint, swaps `[data-i18n-region]` prose, updates
+  title/description/Open Graph/canonical/hreflang/JSON-LD, translates labels
+  and any text app.js writes after load, and carries the choice on internal
+  links. Arabic switches the document to `dir="rtl"`.
+- English is the x-default. Every page declares static `hreflang` alternates,
+  and `sitemap.xml` repeats them as `xhtml:link` entries.
+
+Languages: Spanish, French, German, Portuguese, Italian, Dutch, Japanese,
+Korean, Arabic.
+
+## Checks
+
+Run from the repository root:
+
+| Command | What it proves |
+| --- | --- |
+| `python tools/check_site.py` | No placeholder domains, no broken links or anchors, one `<h1>` per page, no heading jumps, JSON-LD parses, titles/descriptions in range, canonical on the live origin, every advertised language has a pack, sitemap matches the files on disk. |
+| `python tools/build_sitemap.py --check` | `sitemap.xml`, `robots.txt` and the static `hreflang` blocks are current. |
+| `python tools/build_indexes.py --check` | `blog.html`, `tools.html` and `sitemap.html` match the pages and metadata on disk. |
+| `python tools/normalize.py` | Adds the language scripts and region markers to any new page. Idempotent. |
+| `python tools/i18n_build.py` | Rebuilds the packs, shared labels and `i18n-languages.js`. It translates through a public endpoint, caches every string in `tools/.i18n-cache.json`, and only sends new or changed text. `--lang fr` or `--page blog.html` narrows a run. |
+
+After editing English anywhere, run `normalize.py` (new pages only), then
+`i18n_build.py`, then `build_indexes.py` and `build_sitemap.py`.
+
+## Deployment
+
+GitHub Pages serves the repository root on `main`. The canonical origin is
+`https://burrell001-max.github.io/WordCounterPro/`. If a custom domain is
+added later, change `BASE` in `tools/build_sitemap.py`,
+`tools/build_indexes.py`, every `<link rel="canonical">`, the `og:url` tags,
+`robots.txt` and the JSON-LD URLs together — `check_site.py` fails until the
+canonicals point at the live origin.
+
+### IndexNow
+
+`tools/ping_indexnow.py` submits the URLs in `sitemap.xml` to
+`api.indexnow.org` using the key file `<key>.txt` at the repository root.
+The key is public by design: the file proves you control the host. Run it
+after a push:
+
+```bash
+python tools/ping_indexnow.py
+```
+
+Google does not participate in IndexNow. Submit the sitemap once in Google
+Search Console and in Bing Webmaster Tools (Bing forwards IndexNow to Yahoo
+and other participating engines), then let the sitemap and last-modified
+dates do the rest.
+
+### Search Console / Bing Webmaster Tools
+
+1. Verify the property: `https://burrell001-max.github.io/WordCounterPro/`.
+   Both services accept the HTML file or DNS method; a GitHub Pages project
+   site can also be verified by the URL-prefix method plus a meta tag on
+   `index.html`.
+2. Submit `https://burrell001-max.github.io/WordCounterPro/sitemap.xml`.
+3. Use URL inspection to request indexing for the home page and each new
+   tool page.
+
+## Advertising
+
+`assets/site.js` holds the site configuration:
+
+```js
+window.SITE = {
+  name: 'WordCounterPro',
+  email: 'WordCounterPro@outlook.com',
+  formEndpoint: '',
+  adsenseClient: '',
+  adSlots: { inarticle: '', sidebar: '' }
+};
+```
+
+Ads do not load until `adsenseClient` is filled in. Ad units only render
+inside `.adslot` containers, which reserve their height so the page does not
+shift when an ad arrives, and which sit away from the editor controls. Put
+the `ads.txt` line AdSense gives you into `ads.txt`, and set up a certified
+consent management platform in AdSense for EEA, UK and Swiss visitors.

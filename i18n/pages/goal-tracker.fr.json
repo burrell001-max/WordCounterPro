@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Suivi des objectifs d'écriture – Barre de progression du nombre de mots en direct | Compteur de motsPro",
+  "description": "Définissez un objectif de nombre de mots et regardez une barre de progression en direct se remplir au fur et à mesure que vous écrivez. Gratuit, privé, sans inscription et fonctionne entièrement dans votre navigateur.",
+  "ogTitle": "Suivi des objectifs d'écriture - Barre de progression du nombre de mots en direct",
+  "ogDescription": "Définissez un objectif de nombre de mots et regardez une barre de progression en direct se remplir au fur et à mesure que vous écrivez. Gratuit, privé et basé sur un navigateur.",
+  "twitterTitle": "Suivi des objectifs d'écriture – WordCounterPro",
+  "twitterDescription": "Définissez un mot cible et regardez une barre de progression en direct se remplir au fur et à mesure que vous tapez."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\r\n    <h1>Suivi des objectifs d'écriture</h1>\r\n    <p>Définissez le nombre de mots que vous souhaitez écrire et regardez la barre de progression se remplir au fur et à mesure que vous tapez. Aucune inscription, aucun téléchargement, aucune copie enregistrée sur nos serveurs.</p>\r\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\r\n    <h2>Comment utiliser le suivi des objectifs</h2>\r\n    <p>Le suivi des objectifs transforme un nombre de mots en une cible que vous pouvez voir. Définissez le nombre de mots que vous souhaitez écrire, puis regardez la barre de progression se remplir au fur et à mesure que vous tapez. Il s'exécute dans votre navigateur et n'envoie pas votre texte à nos serveurs.</p>\r\n    <ol>\r\n      <li><strong>Entrez votre mot cible.</strong> La valeur par défaut est 500. Utilisez un nombre supérieur à zéro.</li>\r\n      <li><strong>Commencez à écrire ou collez votre texte.</strong> La ligne d'état est mise à jour en direct, affichant vos mots, votre objectif et le pourcentage d'avancement.</li>\r\n      <li><strong>Surveillez le bar.</strong> Lorsqu'il est plein, vous avez atteint votre objectif. Si vous continuez à écrire, le nombre de mots continue d'augmenter, mais le pourcentage s'arrête à 100 %.</li>\r\n      <li><strong>Copiez votre travail avant de partir.</strong> Cette page n'enregistre pas votre texte ni votre cible, donc l'actualiser ou la fermer efface tout. Pour les documents enregistrés automatiquement, utilisez l'<a href=\"index.html\">éditeur principal</a>.</li>\r\n    </ol>\r\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\r\n    <h2>Comment les mots sont comptés</h2>\r\n    <p>Le suivi des objectifs compte les mots de la même manière que le compteur principal WordCounterPro. Un mot commence par une lettre ou un chiffre et peut inclure des apostrophes et des traits d’union, donc « ne pas » et « bien connu » comptent chacun pour un mot. D'autres signes de ponctuation terminent un mot, donc un nombre tel que 3,5 ou une adresse Web est compté comme plusieurs mots.</p>\r\n    <p>D'autres programmes peuvent compter différemment, donc si vous travaillez dans le respect d'une limite stricte fixée par une école, un éditeur ou un employeur, vérifiez comment cette organisation compte.</p>\r\n    <h3>Choisir un mot cible</h3>\r\n    <ul>\r\n      <li><strong>250 mots :</strong> une douce habitude quotidienne, environ un court paragraphe ou deux.</li>\r\n      <li><strong>500 mots :</strong> un objectif quotidien constant ou une section d'article de blog.</li>\r\n      <li><strong>1 000 mots :</strong> un objectif quotidien sérieux pour les écrivains expérimentés.</li>\r\n      <li><strong>1 667 mots :</strong> le rythme quotidien nécessaire pour écrire un brouillon de roman de 50 000 mots en 30 jours.</li>\r\n      <li><strong>Une limite d'affectation :</strong> saisissez la longueur requise et utilisez les guides ci-dessous pour la diviser par section.</li>\r\n    </ul>\r\n    <h3>Conseils</h3>\r\n    <ul>\r\n      <li><strong>Commencez plus petit que vous ne le pensez.</strong> Un objectif que vous atteignez chaque jour surpasse un objectif important que vous sautez.</li>\r\n      <li><strong>Fixez un objectif par section.</strong> Notre guide pour <a href=\"blog-improving-academic-essays.html\">structurer les essais académiques</a> montre comment budgétiser les mots dans un essai.</li>\r\n      <li><strong>Utilisez-le comme limite.</strong> Si vous avez un maximum, saisissez-le comme cible. Une barre pleine signifie que vous l'avez atteint, alors vérifiez le numéro dans la ligne d'état pour voir si vous l'avez dépassé.</li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\r\n    <h2>Questions fréquemment posées</h2>\r\n    <h3>Le suivi des objectifs enregistre-t-il ma progression ?</h3>\r\n    <p>Non. Votre texte et votre cible ne sont pas enregistrés sur cette page, copiez donc votre travail avant de le fermer ou de l'actualiser. L'éditeur principal peut enregistrer automatiquement vos documents dans votre navigateur.</p>\r\n    <h3>Est-ce qu'il suit les caractères ou les pages ?</h3>\r\n    <p>Non, cet outil ne suit que les mots. Le compteur de mots principal affiche les caractères, les phrases, les paragraphes et bien plus encore.</p>\r\n    <h3>Pourquoi mon décompte est-il différent d'un autre outil ?</h3>\r\n    <p>Les outils suivent différentes règles de comptage, notamment pour les mots avec trait d'union, les contractions, les nombres et les symboles. Vérifiez quelle règle votre école ou votre éditeur utilise.</p>\r\n    <h3>Que se passe-t-il si je dépasse mon objectif ?</h3>\r\n    <p>La barre reste pleine et le pourcentage reste à 100 %, mais le nombre de mots dans la ligne d'état continue d'augmenter, afin que vous puissiez voir jusqu'où vous en êtes.</p>\r\n    <h3>Que se passe-t-il si je laisse la cible vide ou si je la mets à zéro ?</h3>\r\n    <p>Le tracker le traite comme une cible de 1, donc la barre se remplira dès que vous écrivez un mot. Entrez un nombre supérieur à zéro pour un objectif utile.</p>\r\n    <h3>Mon texte est-il téléchargé ?</h3>\r\n    <p>Non. Le décompte s'effectue dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs.</p>\r\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\r\n    <h2>Plus d'outils d'écriture</h2>\r\n    <ul>\r\n      <li><a href=\"index.html\">Compteur de mots et compteur de caractères</a> – nombre de caractères, niveau de lecture, score de flux et documents enregistrés.</li>\r\n      <li><a href=\"case-converter.html\">Case Converter</a> – modifier la capitalisation.</li>\r\n      <li><a href=\"text-cleaner.html\">Text Cleaner</a> – supprime les espaces supplémentaires et les lignes vides.</li>\r\n      <li><a href=\"voice-proofreader.html\">Lecteur vocal</a> – écoutez vos écrits lus à haute voix.</li>\r\n      <li><a href=\"manuscript-length-converter.html\">Convertisseur de longueur de manuscrit</a> – convertissez un nombre de mots en pages et en temps de lecture.</li>\r\n    </ul>\r\n    <h3>Des guides à lire</h3>\r\n    <ul>\r\n      <li><a href=\"blog-cutting-word-limits.html\">Réduire un brouillon à une limite stricte de mots</a></li>\r\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">Combien de temps un article de blog doit-il durer pour le référencement ?</a></li>\r\n    </ul>\r\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p data-i18n=\"footer.tagline\">Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">à propos de nous</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">plan du site</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">conditions d'utilisation</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">politique de confidentialité</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacter</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">signaler un bug</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Nécessite JavaScript",
+  "Free browser-based writing goal tracker with a live word-count progress bar.": "Suivi gratuit des objectifs d'écriture basé sur un navigateur avec une barre de progression du nombre de mots en direct.",
+  "Writing Goal Tracker": "Suivi des objectifs d'écriture",
+  "No. The count happens in your browser, and this page does not send your text to our servers.": "Non. Le décompte s'effectue dans votre navigateur et cette page n'envoie pas votre texte à nos serveurs.",
+  "Is my text uploaded?": "Mon texte est-il téléchargé ?",
+  "The tracker treats it as a target of 1, so the bar fills as soon as you write a word. Enter a number above zero for a useful goal.": "Le tracker le traite comme une cible de 1, donc la barre se remplit dès que vous écrivez un mot. Entrez un nombre supérieur à zéro pour un objectif utile.",
+  "What if I leave the target empty or set it to zero?": "Que se passe-t-il si je laisse la cible vide ou si je la mets à zéro ?",
+  "The bar stays full and the percentage stays at 100 percent, but the word count in the status line keeps rising, so you can see how far over you are.": "La barre reste pleine et le pourcentage reste à 100 %, mais le nombre de mots dans la ligne d'état ne cesse d'augmenter, afin que vous puissiez voir jusqu'où vous en êtes.",
+  "What happens if I go over my target?": "Que se passe-t-il si je dépasse mon objectif ?",
+  "Tools follow different counting rules, especially for hyphenated words, contractions, numbers and symbols. Check which rule your school or publisher uses.": "Les outils suivent différentes règles de comptage, notamment pour les mots avec trait d'union, les contractions, les nombres et les symboles. Vérifiez quelle règle votre école ou votre éditeur utilise.",
+  "Why is my count different from another tool?": "Pourquoi mon décompte est-il différent d'un autre outil ?",
+  "No, this tool tracks words only. The main word counter shows characters, sentences, paragraphs and more.": "Non, cet outil ne suit que les mots. Le compteur de mots principal affiche les caractères, les phrases, les paragraphes et bien plus encore.",
+  "Does it track characters or pages?": "Est-ce qu'il suit les caractères ou les pages ?",
+  "No. Your text and target are not saved on this page, so copy your work before closing or refreshing it. The main editor can auto-save your documents in your browser.": "Non. Votre texte et votre cible ne sont pas enregistrés sur cette page, copiez donc votre travail avant de le fermer ou de l'actualiser. L'éditeur principal peut enregistrer automatiquement vos documents dans votre navigateur.",
+  "Does the Goal Tracker save my progress?": "Le Goal Tracker enregistre-t-il ma progression ?",
+  "Goal Tracker": "Suivi des objectifs",
+  "All tools": "Tous les outils"
+ }
+}

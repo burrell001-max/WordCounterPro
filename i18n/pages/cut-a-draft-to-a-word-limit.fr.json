@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Comment réduire un brouillon à une limite de mots – WordCounterPro",
+  "description": "Des moyens pratiques pour réduire un essai ou un article à la limite de mots sans perdre votre point de vue.",
+  "ogTitle": "Comment réduire un brouillon à une limite de mots – WordCounterPro",
+  "ogDescription": "Des moyens pratiques pour réduire un essai ou un article à la limite de mots sans perdre votre point de vue."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Tous les articles</a> · Mis à jour le 13 novembre 2026</p>\r\n<h1>Comment réduire un brouillon à une limite de mots</h1>\r\n<p class=\"lead\">Dépasser la limite de 200 mots est pire qu'il ne l'est. La plupart des brouillons contiennent bien plus de 200 mots de remplissage.</p>\r\n<h2>Commencez par les chiffres</h2>\r\n<p>Collez le brouillon dans le compteur et notez combien de mots vous devez perdre. Transformez-le en un objectif par paragraphe. Supprimer dix mots de chacun des vingt paragraphes est plus facile que de couper un paragraphe que vous aimez.</p>\r\n<h2>Couper dans cet ordre</h2>\r\n<ol><li><strong>Ouvertures pour racler la gorge.</strong> Des expressions telles que « Il est important de noter que » n'ajoutent rien. Supprimez-les et commencez par le point.</li>\r\n<li><strong>Mots doublés.</strong> « Clair et évident », « plans et objectifs ». Gardez le mot plus fort.</li>\r\n<li><strong>Intensificateurs faibles.</strong> Des mots comme « très », « vraiment » et « assez » sont rarement utiles.</li>\r\n<li><strong>Points répétés.</strong> Si deux phrases disent la même chose, gardez la meilleure.</li>\r\n<li><strong>Longues introductions.</strong> « Dans le cas où » devient « si ». « En raison du fait que » devient « parce que ».</li></ol>\r\n<h2>Utiliser les outils</h2>\r\n<p>La densité des mots clés montre les mots que vous abusez, et la fonction Rechercher et remplacer vous permet de rechercher une habitude telle que « ça » ou « juste » et de décider, une par une, si chacune est nécessaire. Fixez un objectif maximum pour que la barre de progression vous indique le moment où vous atteignez la limite.</p>\r\n<h2>Savoir quand s'arrêter</h2>\r\n<p>Ne coupez pas jusqu'à ce que l'écriture soit à bout de souffle. Si vous avez encore fini, supprimez un exemple ou une section entière plutôt que de presser chaque phrase. Lisez le résultat à haute voix avec la relecture pour vérifier qu'il semble toujours naturel.</p>\r\n<p><a href=\"../index.html\">Essayez le compteur de mots »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"../about.html\">à propos de nous</a> | <a href=\"../sitemap.html\">plan du site</a> | <a href=\"../terms.html\">conditions d'utilisation</a> | <a href=\"../privacy.html\">politique de confidentialité</a> | <a href=\"../contact.html\">contacter</a> | <a href=\"../contact.html?type=bug\">signaler un bug</a> | <a href=\"../tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Practical ways to trim an essay or article to a word limit without losing your point.": "Des moyens pratiques pour réduire un essai ou un article à la limite de mots sans perdre votre point de vue.",
+  "How to Cut a Draft to a Word Limit": "Comment réduire un brouillon à une limite de mots"
+ }
+}

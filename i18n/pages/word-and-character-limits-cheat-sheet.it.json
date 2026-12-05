@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Limiti di parole e caratteri: una guida rapida – WordCounterPro",
+  "description": "Limiti di caratteri tipici per post social, titoli e meta descrizioni, oltre al conteggio delle parole comuni per saggi e articoli.",
+  "ogTitle": "Limiti di parole e caratteri: una guida rapida – WordCounterPro",
+  "ogDescription": "Limiti di caratteri tipici per post social, titoli e meta descrizioni, oltre al conteggio delle parole comuni per saggi e articoli."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "<article class=\"card\">\r\n<p class=\"meta\"><a href=\"../blog.html\">← Tutti gli articoli</a> · Aggiornato il 13 novembre 2026</p>\r\n<h1>Limiti di parole e caratteri: una guida rapida</h1>\r\n<p class=\"lead\">I limiti variano in base alla piattaforma e cambiano nel tempo, ma questi sono i numeri che gli scrittori chiedono di più.</p>\r\n<h2>Caratteri</h2><div class=\"tablewrap\"><table><thead><tr><th>Dove</th><th>Limite tipico</th></tr></thead><tbody><tr><td>Post X (Twitter), account standard</td><td>280 caratteri</td></tr><tr><td>Didascalia di Instagram</td><td>2.200 caratteri</td></tr><tr><td>Messaggio su LinkedIn</td><td>3.000 caratteri</td></tr><tr><td>Titolo del video di YouTube</td><td>100 caratteri</td></tr><tr><td>Messaggio di testo SMS (caratteri GSM di base)</td><td>160 caratteri per messaggio</td></tr><tr><td>Titolo della pagina (SEO)</td><td>circa 50–60 caratteri prima che venga tagliato</td></tr><tr><td>Meta descrizione (SEO)</td><td>circa 150–160 caratteri prima che venga tagliato</td></tr><tr><td>Saggio di applicazione comune</td><td>250–650 parole, a seconda della richiesta</td></tr></tbody></table></div><p class=\"meta\">Le piattaforme cambiano questi numeri di tanto in tanto, quindi controlla le regole attuali prima di pubblicare.</p>\r\n<h2>Parole</h2>\r\n<p>Come guida approssimativa, un breve post sul blog contiene 600-1.000 parole, un articolo standard 1.000-2.000 parole e una guida lunga 2.500 o più. Una pagina di testo con interlinea doppia contiene circa 250-300 parole, mentre una pagina con interlinea singola ne contiene circa 500. Queste sono convenzioni, non regole, quindi segui sempre il brief che ti è stato dato.</p>\r\n<h2>Gli spazi contano?</h2>\r\n<p>Dipende. La maggior parte delle piattaforme limita il conteggio degli spazi e della punteggiatura. Alcuni brief accademici o di traduzione specificano i caratteri senza spazi. Il pannello Dettagli mostra entrambe le cifre, quindi controlla quale utilizza il tuo limite.</p>\r\n<p><a href=\"../index.html\">Prova il contatore di parole »</a></p>\r\n</article>"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">WordCounterPro</p><p>Un contatore di parole privato e gratuito che viene eseguito nel tuo browser. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Collegamenti</p><span class=\"fl\"><a href=\"../about.html\">chi siamo</a> | <a href=\"../sitemap.html\">mappa del sito</a> | <a href=\"../terms.html\">termini di utilizzo</a> | <a href=\"../privacy.html\">informativa sulla privacy</a> | <a href=\"../contact.html\">contatto</a> | <a href=\"../contact.html?type=bug\">segnala un bug</a> | <a href=\"../tools.html\">altri strumenti</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {
+  "Kent Williams": "KentWilliams",
+  "Typical character limits for social posts, titles and meta descriptions, plus common word counts for essays and articles.": "Limiti di caratteri tipici per post social, titoli e meta descrizioni, oltre al conteggio delle parole comuni per saggi e articoli.",
+  "Word and Character Limits: A Quick Reference": "Limiti di parole e caratteri: una guida rapida"
+ }
+}

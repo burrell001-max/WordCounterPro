@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Contador de caracteres y sílabas: contar sílabas gratis | Contador de palabrasPro",
+  "description": "Contador gratuito de caracteres y sílabas. Cuente caracteres con y sin espacios, letras, dígitos, palabras y sílabas, y vea el recuento de sílabas de cada palabra larga.",
+  "ogTitle": "Contador de caracteres y sílabas: contar sílabas gratis",
+  "ogDescription": "Cuente caracteres con y sin espacios, letras, dígitos, palabras y sílabas, y vea cuántas sílabas tiene cada palabra larga.",
+  "twitterTitle": "Contador de caracteres y sílabas – WordCounterPro",
+  "twitterDescription": "Caracteres con y sin espacios, letras, dígitos, palabras, sílabas y sílabas por palabra."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Contador de caracteres y sílabas</h1>\n    <p>Pega tu texto para contar caracteres con y sin espacios, letras, dígitos, palabras y sílabas, y para ver cómo se descompone cada palabra larga.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>Cómo se cuentan los caracteres y las sílabas</h2>\n    <p>Los personajes se cuentan exactamente, uno por uno. La cifra principal incluye espacios, puntuación y saltos de línea, porque eso es lo que miden la mayoría de los límites de las plataformas. La cifra \"sin espacios\" elimina espacios, tabulaciones y saltos de línea, pero mantiene la puntuación. La cifra de letras cuenta solo de la A a la Z, y los dígitos solo del 0 al 9.</p>\n    <h3>Contar sílabas a partir de la ortografía.</h3>\n    <p>Las sílabas son los tiempos de una palabra: \"win\" tiene uno, \"window\" tiene dos, \"windowed\" también tiene dos. El contador funciona a partir de la ortografía en lugar de un diccionario, utilizando reglas que se ajustan a la mayoría de las palabras en inglés:</p>\n    <ol>\n      <li>Cada grupo de vocales cuenta como una sílaba, por lo que \"hermosa\" da \"eau\", \"i\" y \"u\".</li>\n      <li>Se elimina una “e” muda final, por lo que “make” cuenta como una sílaba en lugar de dos.</li>\n      <li>Una palabra que termina en consonante más “le” mantiene esa última sílaba, dando a “mesa”, “pequeño” y “púrpura” dos cada una.</li>\n      <li>Las palabras de tres letras o menos cuentan como una sílaba.</li>\n    </ol>\n    <p>La tabla de desglose enumera las palabras con más sílabas, las más largas primero, para que pueda verificar las que parecen incorrectas.</p>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Donde estos recuentos importan</h2>\n    <table>\n      <thead><tr><th>Usar</th><th>Que mirar</th></tr></thead>\n      <tbody>\n        <tr><td>Publicaciones y anuncios sociales</td><td>Límites estrictos de caracteres por red; Los espacios y enlaces cuentan.</td></tr>\n        <tr><td>Meta descripciones y títulos</td><td>Alrededor de 150 a 160 caracteres para una descripción, 50 a 60 para un título, antes de truncarse.</td></tr>\n        <tr><td>Poesía y letras</td><td>Sílabas por línea, no palabras, marca la métrica.</td></tr>\n        <tr><td>Denominación y lemas</td><td>Los nombres cortos y de pocas sílabas son más fáciles de decir y recordar.</td></tr>\n        <tr><td>Legibilidad</td><td>Las sílabas por palabra son la mitad de las fórmulas de Flesch.</td></tr>\n      </tbody>\n    </table>\n    <h3>Límites que debes conocer</h3>\n    <p>El acento cambia el recuento de sílabas en el habla real. “Fuego” puede ser una sílaba o dos, “cada” dos o tres, “poema” uno o dos. Los nombres, los préstamos y el vocabulario técnico a menudo infringen las reglas ortográficas. Para la prosa inglesa, la estimación es lo suficientemente cercana en cuanto a legibilidad y longitud de línea; para un haiku estricto o una línea en verso métrico, lea la línea en voz alta y ajústela de oído.</p>\n    <p>Si su objetivo es un nivel de grado en lugar de un recuento bruto, la <a href=\"readability-score-calculator.html\">calculadora de puntuación de legibilidad</a> convierte estos totales de sílabas en puntuaciones de Flesch y SMOG. Para la extensión total, el <a href=\"index.html\">contador de palabras</a> agrega tiempo de lectura, párrafos y objetivos.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Preguntas frecuentes</h2>\n    <h3>¿Cómo se cuentan las sílabas?</h3>\n    <p>Cada palabra se divide en grupos de vocales. Se elimina una e final silenciosa, una palabra que termina en consonante más le mantiene esa última sílaba y las palabras de tres letras o menos cuentan como una. Es una estimación basada en reglas en lugar de una búsqueda en un diccionario.</p>\n    <h3>¿Por qué el recuento de sílabas difiere del de otra calculadora?</h3>\n    <p>El recuento de sílabas depende del acento y del diccionario que utiliza la herramienta. Palabras como fuego, hora y cada se pronuncian comúnmente con diferentes recuentos de sílabas, por lo que son normales pequeñas diferencias entre herramientas.</p>\n    <h3>¿Los espacios y los saltos de línea cuentan como caracteres?</h3>\n    <p>La cifra de caracteres incluye espacios, puntuación y saltos de línea, lo que coincide con lo que miden la mayoría de los límites de caracteres. La cifra sin espacios elimina todos los espacios, tabulaciones y saltos de línea, y la cifra de letras cuenta solo de la A a la Z.</p>\n    <h3>¿Para qué se utilizan los recuentos de sílabas?</h3>\n    <p>Proporcionan fórmulas de legibilidad como Flesch Reading Ease, marcan el ritmo de la poesía y las letras de las canciones, y ayudan a nombrar productos o escribir eslóganes que sean fáciles de decir.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Herramientas relacionadas</h2>\n    <ul>\n      <li><a href=\"readability-score-calculator.html\">Calculadora de puntuación de legibilidad</a>: seis fórmulas basadas en estos recuentos de sílabas y oraciones.</li>\n      <li><a href=\"index.html\">Contador de palabras y contador de caracteres</a> – palabras, caracteres, tiempo de lectura y ritmo de oración.</li>\n      <li><a href=\"manuscript-length-converter.html\">Convertidor de longitud de manuscritos</a> – palabras a páginas, tiempo de lectura y tiempo de conversación.</li>\n      <li><a href=\"case-converter.html\">Convertidor de casos</a> – cambia las mayúsculas antes de contar.</li>\n      <li><a href=\"tools.html\">Todas las herramientas</a> – todas las herramientas de WordCounterPro en una lista.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">Contador de palabrasPro</p><p data-i18n=\"footer.tagline\">Un contador de palabras privado y gratuito que se ejecuta en su navegador.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Campo de golf</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">sobre nosotros</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">mapa del sitio</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">condiciones de uso</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">política de privacidad</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">contacto</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">informar un error</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">más herramientas</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Requiere JavaScript",
+  "Free browser-based counter for characters, letters, digits, words and syllables, with a syllable breakdown for each word.": "Contador gratuito basado en navegador para caracteres, letras, dígitos, palabras y sílabas, con un desglose de sílabas para cada palabra.",
+  "Character & Syllable Counter": "Contador de caracteres y sílabas",
+  "They feed readability formulas such as Flesch Reading Ease, they set the metre of poetry and song lyrics, and they help name products or write slogans that are easy to say.": "Proporcionan fórmulas de legibilidad como Flesch Reading Ease, marcan el ritmo de la poesía y las letras de las canciones, y ayudan a nombrar productos o escribir eslóganes que sean fáciles de decir.",
+  "What are syllable counts used for?": "¿Para qué se utilizan los recuentos de sílabas?",
+  "The characters figure includes spaces, punctuation and line breaks, which matches what most character limits measure. The without-spaces figure removes every space, tab and line break, and the letters figure counts only A to Z.": "La cifra de caracteres incluye espacios, puntuación y saltos de línea, lo que coincide con lo que miden la mayoría de los límites de caracteres. La cifra sin espacios elimina todos los espacios, tabulaciones y saltos de línea, y la cifra de letras cuenta solo de la A a la Z.",
+  "Do spaces and line breaks count as characters?": "¿Los espacios y los saltos de línea cuentan como caracteres?",
+  "Syllable counts depend on accent and on the dictionary a tool uses. Words such as fire, hour and every are commonly pronounced with different syllable counts, so small differences between tools are normal.": "El recuento de sílabas depende del acento y del diccionario que utiliza la herramienta. Palabras como fuego, hora y cada se pronuncian comúnmente con diferentes recuentos de sílabas, por lo que son normales pequeñas diferencias entre herramientas.",
+  "Why does the syllable count differ from another calculator?": "¿Por qué el recuento de sílabas difiere del de otra calculadora?",
+  "Each word is broken into vowel groups. A silent final e is dropped, a word ending in a consonant plus le keeps that last syllable, and words of three letters or fewer count as one. It is a rule-based estimate rather than a dictionary lookup.": "Cada palabra se divide en grupos de vocales. Se elimina una e final silenciosa, una palabra que termina en consonante más le mantiene esa última sílaba y las palabras de tres letras o menos cuentan como una. Es una estimación basada en reglas en lugar de una búsqueda en un diccionario.",
+  "How are syllables counted?": "¿Cómo se cuentan las sílabas?",
+  "All tools": "Todas las herramientas"
+ }
+}

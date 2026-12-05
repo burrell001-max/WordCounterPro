@@ -1,0 +1,56 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Schreibziel-Tracker – Live-Wortzähl-Fortschrittsbalken | WordCounterPro",
+  "description": "Legen Sie ein Ziel für die Wortanzahl fest und beobachten Sie, wie sich beim Schreiben ein Live-Fortschrittsbalken füllt. Kostenlos, privat, keine Anmeldung, und es läuft vollständig in Ihrem Browser.",
+  "ogTitle": "Writing Goal Tracker – Live-Wortzähl-Fortschrittsbalken",
+  "ogDescription": "Legen Sie ein Ziel für die Wortanzahl fest und beobachten Sie, wie sich beim Schreiben ein Live-Fortschrittsbalken füllt. Kostenlos, privat und browserbasiert.",
+  "twitterTitle": "Ziel-Tracker schreiben – WordCounterPro",
+  "twitterDescription": "Legen Sie ein Wortziel fest und beobachten Sie, wie sich während der Eingabe ein Live-Fortschrittsbalken füllt."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Zielverfolgung schreiben</h1>\n    <p>Legen Sie die Anzahl der Wörter fest, die Sie schreiben möchten, und beobachten Sie, wie sich der Fortschrittsbalken während der Eingabe füllt. Keine Anmeldung, kein Upload, keine gespeicherte Kopie auf unseren Servern.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So verwenden Sie den Ziel-Tracker</h2>\n    <p>Der Ziel-Tracker verwandelt eine Wortanzahl in ein sichtbares Ziel. Legen Sie die Anzahl der Wörter fest, die Sie schreiben möchten, und beobachten Sie, wie sich der Fortschrittsbalken während der Eingabe füllt. Es läuft in Ihrem Browser und sendet Ihren Text nicht an unsere Server.</p>\n    <ol>\n      <li><strong>Geben Sie Ihr Wortziel ein.</strong> Der Standardwert ist 500. Verwenden Sie eine Zahl über Null.</li>\n      <li><strong>Beginnen Sie mit dem Schreiben oder fügen Sie Ihren Text ein.</strong> Die Statuszeile wird live aktualisiert und zeigt Ihre Wörter, Ihr Ziel und den Fertigstellungsgrad an.</li>\n      <li><strong>Beobachten Sie die Bar.</strong> Wenn sie voll ist, haben Sie Ihr Ziel erreicht. Wenn Sie weiter schreiben, steigt die Wortzahl weiter an, aber der Prozentsatz bleibt bei 100 % stehen.</li>\n      <li><strong>Kopieren Sie Ihre Arbeit, bevor Sie gehen.</strong> Diese Seite speichert weder Ihren Text noch Ihr Ziel, daher wird durch Aktualisieren oder Schließen alles gelöscht. Für automatisch gespeicherte Dokumente verwenden Sie den <a href=\"index.html\">Haupteditor</a>.</li>\n    </ol>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Wie Wörter gezählt werden</h2>\n    <p>Der Ziel-Tracker zählt Wörter auf die gleiche Weise wie der Hauptzähler von WordCounterPro. Ein Wort beginnt mit einem Buchstaben oder einer Zahl und kann Apostrophe und Bindestriche enthalten, sodass „nicht“ und „bekannt“ jeweils als ein Wort zählen. Andere Satzzeichen beenden ein Wort, sodass eine Zahl wie 3,5 oder eine Webadresse als mehrere Wörter gezählt wird.</p>\n    <p>Andere Programme zählen möglicherweise anders. Wenn Sie also an einem strengen Limit arbeiten, das von einer Schule, einem Verlag oder einem Arbeitgeber festgelegt wurde, prüfen Sie, wie diese Organisation zählt.</p>\n    <h3>Auswahl eines Wortziels</h3>\n    <ul>\n      <li><strong>250 Wörter:</strong> eine sanfte tägliche Gewohnheit, etwa ein oder zwei kurze Absätze.</li>\n      <li><strong>500 Wörter:</strong> ein festes Tagesziel oder ein Blog-Beitragsabschnitt.</li>\n      <li><strong>1.000 Wörter:</strong> ein ernstes tägliches Ziel für erfahrene Autoren.</li>\n      <li><strong>1.667 Wörter:</strong> Das tägliche Tempo, das erforderlich ist, um in 30 Tagen einen Romanentwurf mit 50.000 Wörtern zu schreiben.</li>\n      <li><strong>Ein Aufgabenlimit:</strong> Geben Sie Ihre erforderliche Länge ein und verwenden Sie die Anleitungen unten, um sie nach Abschnitten aufzuteilen.</li>\n    </ul>\n    <h3>Tipps</h3>\n    <ul>\n      <li><strong>Fangen Sie kleiner an, als Sie denken.</strong> Ein Ziel, das Sie jeden Tag erreichen, übertrifft ein großes Ziel, das Sie überspringen.</li>\n      <li><strong>Legen Sie ein Ziel pro Abschnitt fest.</strong> Unser Leitfaden zur <a href=\"blog-improving-academic-essays.html\">Strukturierung akademischer Aufsätze</a> zeigt, wie Sie Wörter in einem Aufsatz einplanen.</li>\n      <li><strong>Verwenden Sie es als Grenze.</strong> Wenn Sie ein Maximum haben, geben Sie es als Ziel ein. Ein voller Balken bedeutet, dass Sie ihn erreicht haben. Überprüfen Sie daher die Zahl in der Statuszeile, um festzustellen, ob Sie ihn erreicht haben.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Speichert der Ziel-Tracker meinen Fortschritt?</h3>\n    <p>Nein. Ihr Text und Ihr Ziel werden auf dieser Seite nicht gespeichert. Kopieren Sie daher Ihre Arbeit, bevor Sie sie schließen oder aktualisieren. Der Haupteditor kann Ihre Dokumente automatisch in Ihrem Browser speichern.</p>\n    <h3>Verfolgt es Zeichen oder Seiten?</h3>\n    <p>Nein, dieses Tool verfolgt nur Wörter. Der Hauptwortzähler zeigt Zeichen, Sätze, Absätze und mehr an.</p>\n    <h3>Warum unterscheidet sich meine Zählung von der eines anderen Tools?</h3>\n    <p>Tools folgen unterschiedlichen Zählregeln, insbesondere für Wörter mit Bindestrich, Kontraktionen, Zahlen und Symbolen. Prüfen Sie, welche Regel Ihre Schule oder Ihr Verlag anwendet.</p>\n    <h3>Was passiert, wenn ich mein Ziel überschreite?</h3>\n    <p>Der Balken bleibt voll und der Prozentsatz bleibt bei 100 %, aber die Wortanzahl in der Statuszeile steigt weiter an, sodass Sie sehen können, wie weit Sie über Ihrem Wert sind.</p>\n    <h3>Was passiert, wenn ich das Ziel leer lasse oder auf Null setze?</h3>\n    <p>Der Tracker behandelt es als Zielwert 1, sodass sich die Leiste füllt, sobald Sie ein Wort schreiben. Geben Sie für ein nützliches Ziel eine Zahl über Null ein.</p>\n    <h3>Ist mein Text hochgeladen?</h3>\n    <p>Nein. Die Zählung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Weitere Schreibwerkzeuge</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – Anzahl, Zeichen, Leseniveau, Flow Score und gespeicherte Dokumente.</li>\n      <li><a href=\"case-converter.html\">Groß-/Kleinschreibung</a> – Groß-/Kleinschreibung ändern.</li>\n      <li><a href=\"text-cleaner.html\">Textreiniger</a> – Entfernen Sie zusätzliche Leerzeichen und Leerzeilen.</li>\n      <li><a href=\"voice-proofreader.html\">Sprachkorrektor</a> – Hören Sie sich Ihre Texte vorlesen.</li>\n      <li><a href=\"manuscript-length-converter.html\">Manuskriptlängenkonverter</a> – wandeln Sie die Anzahl der Wörter in Seiten und Lesezeit um.</li>\n    </ul>\n    <h3>Lesenswerte Ratgeber</h3>\n    <ul>\n      <li><a href=\"blog-cutting-word-limits.html\">Einen Entwurf auf eine strikte Wortbeschränkung kürzen</a></li>\n      <li><a href=\"blog-ideal-blog-post-length-seo.html\">Wie lang sollte ein Blogbeitrag für SEO sein?</a></li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Free browser-based writing goal tracker with a live word-count progress bar.": "Kostenloser browserbasierter Schreibziel-Tracker mit einem Live-Fortschrittsbalken für die Wortzählung.",
+  "Writing Goal Tracker": "Zielverfolgung schreiben",
+  "No. The count happens in your browser, and this page does not send your text to our servers.": "Nein. Die Zählung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server.",
+  "Is my text uploaded?": "Ist mein Text hochgeladen?",
+  "The tracker treats it as a target of 1, so the bar fills as soon as you write a word. Enter a number above zero for a useful goal.": "Der Tracker behandelt es als Zielwert 1, sodass sich der Balken füllt, sobald Sie ein Wort schreiben. Geben Sie für ein nützliches Ziel eine Zahl über Null ein.",
+  "What if I leave the target empty or set it to zero?": "Was passiert, wenn ich das Ziel leer lasse oder auf Null setze?",
+  "The bar stays full and the percentage stays at 100 percent, but the word count in the status line keeps rising, so you can see how far over you are.": "Der Balken bleibt voll und der Prozentsatz bleibt bei 100 Prozent, aber die Wortanzahl in der Statuszeile steigt weiter an, sodass Sie sehen können, wie weit Sie über Ihrem Wert sind.",
+  "What happens if I go over my target?": "Was passiert, wenn ich mein Ziel überschreite?",
+  "Tools follow different counting rules, especially for hyphenated words, contractions, numbers and symbols. Check which rule your school or publisher uses.": "Tools folgen unterschiedlichen Zählregeln, insbesondere für Wörter mit Bindestrich, Kontraktionen, Zahlen und Symbolen. Prüfen Sie, welche Regel Ihre Schule oder Ihr Verlag anwendet.",
+  "Why is my count different from another tool?": "Warum unterscheidet sich meine Zählung von der eines anderen Tools?",
+  "No, this tool tracks words only. The main word counter shows characters, sentences, paragraphs and more.": "Nein, dieses Tool verfolgt nur Wörter. Der Hauptwortzähler zeigt Zeichen, Sätze, Absätze und mehr an.",
+  "Does it track characters or pages?": "Verfolgt es Zeichen oder Seiten?",
+  "No. Your text and target are not saved on this page, so copy your work before closing or refreshing it. The main editor can auto-save your documents in your browser.": "Nein. Ihr Text und Ihr Ziel werden auf dieser Seite nicht gespeichert. Kopieren Sie daher Ihre Arbeit, bevor Sie sie schließen oder aktualisieren. Der Haupteditor kann Ihre Dokumente automatisch in Ihrem Browser speichern.",
+  "Does the Goal Tracker save my progress?": "Speichert der Goal Tracker meinen Fortschritt?",
+  "Goal Tracker": "Zielverfolgung",
+  "All tools": "Alle Werkzeuge"
+ }
+}

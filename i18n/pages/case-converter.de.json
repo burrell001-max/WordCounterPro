@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Groß- und Kleinschreibung – Groß- und Kleinschreibung, Groß-/Kleinschreibung | WordCounterPro",
+  "description": "Wandeln Sie Text mit einem Klick in GROSSBUCHSTABEN, Kleinbuchstaben, Titel- oder Satzbuchstaben um. Kostenlos, privat und läuft in Ihrem Browser, ohne dass ein Wort hochgeladen werden muss.",
+  "ogTitle": "Groß-/Kleinschreibung – Großbuchstaben, Kleinbuchstaben, Titelbuchstaben",
+  "ogDescription": "Wandeln Sie Text mit einem Klick in GROSSBUCHSTABEN, Kleinbuchstaben, Titel- oder Satzbuchstaben um. Kostenlos, privat und browserbasiert.",
+  "twitterTitle": "Fallkonverter – WordCounterPro",
+  "twitterDescription": "Ändern Sie Text mit einem Klick in Großbuchstaben, Kleinbuchstaben, Titel- oder Satzbuchstaben."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Fallkonverter</h1>\n    <p>Fügen Sie Ihren Text ein und klicken Sie auf eine Schaltfläche, um die Groß- und Kleinschreibung sofort zu ändern. Großbuchstaben, Kleinbuchstaben, Titel- und Satzbuchstaben, alles in Ihrem Browser.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So verwenden Sie den Fallkonverter</h2>\n    <p>Der Konverter ändert die Groß- und Kleinschreibung Ihres Textes mit einem Klick. Verwenden Sie es, um einen mit aktivierter Feststelltaste eingegebenen Absatz zu korrigieren, eine Überschrift zu formatieren oder Text aus verschiedenen Quellen konsistent zu machen. Die Konvertierung erfolgt in Ihrem Browser und der von Ihnen eingegebene Text wird nicht an unsere Server gesendet.</p>\n    <ol>\n      <li><strong>Fügen Sie Ihren Text hinzu.</strong> Geben Sie ihn ein oder fügen Sie ihn in das Feld oben ein.</li>\n      <li><strong>Klicken Sie auf eine Groß-/Kleinschreibungsschaltfläche.</strong> Wählen Sie Großbuchstaben, Kleinbuchstaben, Titelbuchstaben oder Satzbuchstaben. Der Text im Feld wird sofort ersetzt.</li>\n      <li><strong>Überprüfen Sie das Ergebnis.</strong> Es gibt keine Schaltfläche zum Rückgängigmachen. Behalten Sie daher eine Kopie Ihres Originaltexts, wenn Sie ihn möglicherweise zurückhaben möchten.</li>\n      <li><strong>Kopieren Sie ihn.</strong> Klicken Sie auf Text kopieren, um den konvertierten Text in Ihre Zwischenablage zu legen, und fügen Sie ihn dann an der gewünschten Stelle ein.</li>\n    </ol>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Was jede Option bewirkt</h2>\n    <table>\n      <thead><tr><th>Taste</th><th>Ergebnis</th></tr></thead>\n      <tbody>\n        <tr><td>GROSSBUCHSTABEN</td><td>Jeder Buchstabe wird zu einem Großbuchstaben.</td></tr>\n        <tr><td>Kleinbuchstaben</td><td>Jeder Buchstabe wird zu einem Kleinbuchstaben.</td></tr>\n        <tr><td>Titelfall</td><td>Wandelt alles zuerst in Kleinbuchstaben um und schreibt dann den ersten Buchstaben jedes Wortes groß, einschließlich kurzer Wörter wie „und“, „von“ und „der“. Jeder Teil eines getrennten Wortes wird ebenfalls großgeschrieben.</td></tr>\n        <tr><td>Satzfall</td><td>Wandelt alles zuerst in Kleinbuchstaben um und schreibt dann den ersten Buchstaben des Textes und jedes Satzes, der auf einen Punkt, ein Fragezeichen oder ein Ausrufezeichen folgt, groß.</td></tr>\n      </tbody>\n    </table>\n    <h3>Dinge, die nach der Konvertierung überprüft werden müssen</h3>\n    <ul>\n      <li><strong>Kleine Wörter in Titeln.</strong> Styleguides wie AP, APA und Chicago halten kurze Wörter wie „a“, „the“ und „of“ in Kleinbuchstaben. Dieses Tool schreibt jedes Wort groß. Passen Sie diese also manuell an, wenn Ihr Styleguide dies erfordert.</li>\n      <li><strong>Namen und Akronyme.</strong> Bei der Groß- und Kleinschreibung von Sätzen wird alles kleingeschrieben, bevor der Satz beginnt. Daher müssen Namen, Orte, Akronyme wie NASA und das Wort „I“ neu geschrieben werden.</li>\n      <li><strong>Sprachregeln.</strong> Das Tool funktioniert mit Buchstaben aus vielen Alphabeten, wendet jedoch keine sprachspezifischen Groß- und Kleinschreibungsregeln an.</li>\n    </ul>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Was ist der Unterschied zwischen Title Case und Sentence Case?</h3>\n    <p>In der Groß-/Kleinschreibung wird der erste Buchstabe jedes Wortes wie in einer Überschrift großgeschrieben. Bei der Groß-/Kleinschreibung wird nur das erste Wort jedes Satzes groß geschrieben, wie beim normalen Schreiben.</p>\n    <h3>Schreibt die Groß-/Kleinschreibung Wörter wie „und“ und „der“ groß?</h3>\n    <p>Ja. Dieses Tool schreibt jedes Wort groß. Wenn in Ihrem Styleguide kleine Wörter in Kleinbuchstaben geschrieben bleiben, ändern Sie sie nach der Konvertierung manuell.</p>\n    <h3>Kann ich eine Konvertierung rückgängig machen?</h3>\n    <p>Auf dieser Seite gibt es keine Schaltfläche zum Rückgängigmachen. Kopieren Sie Ihren Originaltext vor der Konvertierung irgendwohin, wenn Sie ihn behalten möchten.</p>\n    <h3>Wird mein Text hochgeladen oder gespeichert?</h3>\n    <p>Nein. Die Konvertierung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server oder speichert ihn.</p>\n    <h3>Warum wurden Namen und Akronyme nach der Groß-/Kleinschreibung von Sätzen in Kleinbuchstaben umgewandelt?</h3>\n    <p>Das Tool schreibt zunächst den gesamten Text in Kleinbuchstaben und schreibt dann die Satzanfänge groß, sodass alles, was mitten im Satz großgeschrieben werden sollte, wie etwa Namen und Akronyme, von Hand korrigiert werden muss.</p>\n    <h3>Funktioniert es mit anderen Sprachen als Englisch?</h3>\n    <p>Es funktioniert mit Buchstaben aus vielen Alphabeten, wendet jedoch keine speziellen Groß-/Kleinschreibungsregeln an, die in einigen Sprachen gelten. Überprüfen Sie das Ergebnis, wenn Sie nicht-englischen Text konvertieren.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Weitere Schreibwerkzeuge</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – zählt, Lesezeit, Leseniveau und Flow-Score während der Eingabe.</li>\n      <li><a href=\"text-cleaner.html\">Textreiniger</a> – Entfernen Sie zusätzliche Leerzeichen, Leerzeilen und HTML-Tags.</li>\n      <li><a href=\"goal-tracker.html\">Zielverfolgung</a> – Verfolgen Sie ein Wortzahlziel mit einem Live-Fortschrittsbalken.</li>\n      <li><a href=\"voice-proofreader.html\">Sprachkorrektor</a> – Hören Sie sich Ihre Texte vorlesen.</li>\n      <li><a href=\"case-converter.html\">Fallkonverter</a> – die Seite, auf der Sie sich befinden.</li>\n    </ul>\n    <h3>Lesenswerte Ratgeber</h3>\n    <ul>\n      <li><a href=\"blog-cutting-word-limits.html\">Einen Entwurf auf eine strikte Wortbeschränkung kürzen</a></li>\n      <li><a href=\"blog-sentence-flow-rhythm.html\">Flow Score verwenden, um monotones Schreiben zu korrigieren</a></li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript": "Erfordert JavaScript",
+  "Free browser-based case converter for uppercase, lowercase, Title Case and Sentence case.": "Kostenloser browserbasierter Groß- und Kleinschreibungskonverter für Groß- und Kleinschreibung sowie Titel- und Satzschreibung.",
+  "Case Converter": "Fallkonverter",
+  "It works with letters from many alphabets, but it does not apply special casing rules that some languages have. Check the result if you convert non-English text.": "Es funktioniert mit Buchstaben aus vielen Alphabeten, wendet jedoch keine speziellen Groß-/Kleinschreibungsregeln an, die in einigen Sprachen gelten. Überprüfen Sie das Ergebnis, wenn Sie nicht-englischen Text konvertieren.",
+  "Does it work with languages other than English?": "Funktioniert es mit anderen Sprachen als Englisch?",
+  "The tool lowercases all text first and then capitalises sentence starts, so anything that should be capitalised mid-sentence, such as names and acronyms, needs fixing by hand.": "Das Tool schreibt zunächst den gesamten Text in Kleinbuchstaben und schreibt dann die Satzanfänge groß, sodass alles, was mitten im Satz großgeschrieben werden sollte, wie etwa Namen und Akronyme, von Hand korrigiert werden muss.",
+  "Why did names and acronyms turn lowercase after Sentence case?": "Warum wurden Namen und Akronyme nach der Groß-/Kleinschreibung von Sätzen in Kleinbuchstaben umgewandelt?",
+  "No. The conversion runs in your browser, and this page does not send your text to our servers or save it.": "Nein. Die Konvertierung erfolgt in Ihrem Browser und diese Seite sendet Ihren Text nicht an unsere Server oder speichert ihn.",
+  "Is my text uploaded or stored?": "Wird mein Text hochgeladen oder gespeichert?",
+  "There is no undo button on this page. Copy your original text somewhere before converting if you want to keep it.": "Auf dieser Seite gibt es keine Schaltfläche zum Rückgängigmachen. Kopieren Sie Ihren Originaltext vor der Konvertierung irgendwohin, wenn Sie ihn behalten möchten.",
+  "Can I undo a conversion?": "Kann ich eine Konvertierung rückgängig machen?",
+  "Yes. This tool capitalises every word. If your style guide keeps small words lowercase, change them manually after converting.": "Ja. Dieses Tool schreibt jedes Wort groß. Wenn in Ihrem Styleguide kleine Wörter in Kleinbuchstaben geschrieben bleiben, ändern Sie sie nach der Konvertierung manuell.",
+  "Does Title Case capitalise words like and and the?": "Schreibt die Groß-/Kleinschreibung Wörter wie „and“ und „the“ groß?",
+  "Title Case capitalises the first letter of every word, as in a headline. Sentence case capitalises only the first word of each sentence, as in normal writing.": "In der Groß-/Kleinschreibung wird der erste Buchstabe jedes Wortes wie in einer Überschrift großgeschrieben. Bei der Groß-/Kleinschreibung wird nur das erste Wort jedes Satzes groß geschrieben, wie beim normalen Schreiben.",
+  "What is the difference between Title Case and Sentence case?": "Was ist der Unterschied zwischen Title Case und Sentence Case?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

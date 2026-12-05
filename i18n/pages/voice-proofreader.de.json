@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Sprachkorrekturleser – Hören Sie sich Ihr Schreiben laut vorlesen | WordCounterPro",
+  "description": "Hören Sie sich Ihre Texte mit der integrierten Stimme Ihres Browsers vorlesen, um Tippfehler, Wortwiederholungen und umständliche Formulierungen zu erkennen. Kostenlose, private und einstellbare Geschwindigkeit.",
+  "ogTitle": "Sprachkorrekturleser – Hören Sie, wie Sie Ihre Texte laut vorlesen",
+  "ogDescription": "Hören Sie sich Ihre Texte mit der integrierten Stimme Ihres Browsers vorlesen, um Tippfehler, Wortwiederholungen und umständliche Formulierungen zu erkennen.",
+  "twitterTitle": "Sprachkorrekturleser – WordCounterPro",
+  "twitterDescription": "Hören Sie sich Ihren Entwurf vorlesen, um Tippfehler und ungeschickte Formulierungen zu erkennen."
+ },
+ "sections": [
+  {
+   "sel": "intro",
+   "html": "\n    <h1>Sprachkorrektor</h1>\n    <p>Hören Sie sich den vorgelesenen Text an, um unangenehme Formulierungen, sich wiederholende Wörter und Tippfehler zu erkennen, die Ihre Augen übersehen. Die Stimme kommt von Ihrem eigenen Browser.</p>\n  "
+  },
+  {
+   "sel": "how",
+   "html": "\n    <h2>So verwenden Sie den Sprachkorrektor</h2>\n    <p>Ihr Ohr fängt Probleme auf, die Ihre Augen übersehen. Wenn Sie still lesen, ergänzt Ihr Gehirn fehlende Wörter und glättet ungeschickte Sätze. Wenn Sie den Text laut hören, werden diese Probleme deutlich. Der Sprachkorrektor liest Ihren Entwurf mithilfe der integrierten Sprachstimme Ihres Browsers vor.</p>\n    <ol>\n      <li><strong>Fügen Sie Ihren Text ein oder geben Sie ihn ein</strong> in das Feld oben.</li>\n      <li><strong>Stellen Sie die Geschwindigkeit</strong> mit dem Schieberegler ein, von 0,5 (langsam) bis 2 (schnell). Die Geschwindigkeit wird angewendet, wenn der Lesevorgang beginnt. Halten Sie also an und beginnen Sie erneut, um sie zu ändern.</li>\n      <li><strong>Klicken Sie auf „Vorlesen starten“.</strong> Folgen Sie den Texten auf dem Bildschirm, während Sie zuhören.</li>\n      <li><strong>Pausieren oder stoppen Sie</strong>, wann immer Sie etwas reparieren möchten, und beginnen Sie nach der Bearbeitung erneut.</li>\n    </ol>\n  "
+  },
+  {
+   "sel": "ranges",
+   "html": "\n    <h2>Worauf man achten sollte</h2>\n    <ul>\n      <li><strong>Fehlende oder wiederholte Wörter.</strong> Doppelte Wörter wie „the the“ und weggelassene Wörter sind leicht zu hören und auf der Seite leicht zu übersehen.</li>\n      <li><strong>Folgesätze.</strong> Wenn Ihnen vor dem Ende des Satzes die Puste ausgeht, ist er wahrscheinlich zu lang. Teilen Sie es auf.</li>\n      <li><strong>Ungeschickter Rhythmus.</strong> Eine Passage, die flach oder abgehackt klingt, erfordert möglicherweise Sätze unterschiedlicher Länge. Unser Leitfaden zur <a href=\"blog-sentence-flow-rhythm.html\">Verwendung von Flow Score zur Korrektur monotonen Schreibens</a> zeigt, wie.</li>\n      <li><strong>Wiederholte Wörter und Sätze.</strong> Die dreimalige Verwendung desselben Wortes in ein paar Zeilen wird beim Sprechen deutlich.</li>\n      <li><strong>Verstümmelte Wörter.</strong> Ein Tippfehler wird oft falsch ausgesprochen, was es leicht macht, ihn zu erkennen.</li>\n    </ul>\n    <h3>Was man beim Zuhören nicht versteht</h3>\n    <p>Wörter, die gleich klingen, wie „ihr“, „dort“ und „sie sind“, werden identisch ausgesprochen, sodass Sie den Unterschied nicht hören können. Überprüfen Sie diese mit dem Auge. Die Stimme liest auch genau vor, was geschrieben steht, sodass sie Ihnen nicht sagt, ob Ihre Grammatik oder Fakten korrekt sind.</p>\n    <h3>Browser- und Datenschutzhinweise</h3>\n    <p>Das Tool nutzt die in Ihren Browser und Ihr Gerät integrierte Sprachstimme, sodass Klang und Qualität davon abhängen. Wenn nichts abgespielt wird, überprüfen Sie die Lautstärke, versuchen Sie es mit einem anderen Browser oder stellen Sie sicher, dass auf Ihrem Gerät eine Text-to-Speech-Stimme installiert ist. Einige Browser verwenden Online-Stimmen. In diesem Fall kann der Text vom Sprachdienst des Browserherstellers verarbeitet werden. Verwenden Sie für vertraulichen Text einen Browser oder eine Stimme, die offline funktioniert. Weitere Einzelheiten finden Sie in unserer <a href=\"privacy.html\">Datenschutzerklärung</a>.</p>\n  "
+  },
+  {
+   "sel": "faq",
+   "html": "\n    <h2>Häufig gestellte Fragen</h2>\n    <h3>Überprüft der Sprachkorrektor Grammatik oder Rechtschreibung?</h3>\n    <p>Nein. Der Text wird nur laut vorgelesen. Es korrigiert, hebt oder kennzeichnet nichts, Sie hören also zu.</p>\n    <h3>Kann ich die Stimme ändern?</h3>\n    <p>Nicht auf dieser Seite. Es verwendet die Standardstimme Ihres Browsers. Normalerweise können Sie dies in den Spracheinstellungen Ihres Geräts oder Browsers ändern.</p>\n    <h3>Kann ich die Geschwindigkeit während des Lesens ändern?</h3>\n    <p>Die Geschwindigkeit wird beim Lesestart eingestellt. Um es zu ändern, klicken Sie auf Stopp, passen Sie den Schieberegler an und beginnen Sie erneut.</p>\n    <h3>Warum läuft nichts?</h3>\n    <p>Stellen Sie sicher, dass das Textfeld nicht leer ist, die Lautstärke hoch ist und Ihr Gerät über eine Text-zu-Sprache-Stimme verfügt. Wenn es immer noch nicht funktioniert, versuchen Sie es mit einem anderen Browser.</p>\n    <h3>Wird meine SMS irgendwohin gesendet?</h3>\n    <p>Diese Seite sendet Ihren Text nicht an unsere Server. Abhängig von Ihrem Browser und der verwendeten Stimme kann der Text vom Sprachdienst des Browsers verarbeitet werden.</p>\n    <h3>Wie viel Text kann auf einmal gelesen werden?</h3>\n    <p>Das hängt von Ihrem Browser ab. Wenn das Lesen eines langen Entwurfs vorzeitig stoppt, versuchen Sie, ihn in kleinere Abschnitte einzufügen.</p>\n  "
+  },
+  {
+   "sel": "more",
+   "html": "\n    <h2>Weitere Schreibwerkzeuge</h2>\n    <ul>\n      <li><a href=\"index.html\">Wortzähler und Zeichenzähler</a> – umfasst Vorlesen, Spracheingabe und Flow Score.</li>\n      <li><a href=\"text-cleaner.html\">Textreiniger</a> – Entfernen Sie vor dem Lesen zusätzliche Leerzeichen und Leerzeilen.</li>\n      <li><a href=\"case-converter.html\">Groß-/Kleinschreibung</a> – Groß-/Kleinschreibung ändern.</li>\n      <li><a href=\"goal-tracker.html\">Zielverfolgung</a> – Verfolgen Sie ein Wortanzahlziel.</li>\n      <li><a href=\"readability-score-calculator.html\">Lesbarkeits-Score-Rechner</a> – prüfen Sie, wie einfach Ihr Entwurf zu lesen ist.</li>\n    </ul>\n    <h3>Lesenswerte Ratgeber</h3>\n    <ul>\n      <li><a href=\"blog-speech-writing-timing.html\">Redenschreiben: Timing und Wortanzahl</a></li>\n      <li><a href=\"blog-improving-academic-essays.html\">Strukturierung wissenschaftlicher Aufsätze und Forschungsarbeiten</a></li>\n    </ul>\n  "
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Requires JavaScript and a speech synthesis voice": "Erfordert JavaScript und eine Sprachsynthesestimme",
+  "Free browser-based voice proofreader that reads your writing aloud using the device speech voice.": "Kostenloser browserbasierter Sprachkorrekturleser, der Ihre Texte mit der Sprachstimme des Geräts vorliest.",
+  "Voice Proofreader": "Sprachkorrektor",
+  "That depends on your browser. If reading stops early on a long draft, try pasting it in smaller sections.": "Das hängt von Ihrem Browser ab. Wenn das Lesen eines langen Entwurfs vorzeitig stoppt, versuchen Sie, ihn in kleinere Abschnitte einzufügen.",
+  "How much text can it read at once?": "Wie viel Text kann auf einmal gelesen werden?",
+  "This page does not send your text to our servers. Depending on your browser and the voice it uses, the text may be handled by the browser's speech service.": "Diese Seite sendet Ihren Text nicht an unsere Server. Abhängig von Ihrem Browser und der verwendeten Stimme kann der Text vom Sprachdienst des Browsers verarbeitet werden.",
+  "Is my text sent anywhere?": "Wird meine SMS irgendwohin gesendet?",
+  "Make sure the text box is not empty, your volume is up and your device has a text-to-speech voice. If it still does not work, try a different browser.": "Stellen Sie sicher, dass das Textfeld nicht leer ist, die Lautstärke hoch ist und Ihr Gerät über eine Text-zu-Sprache-Stimme verfügt. Wenn es immer noch nicht funktioniert, versuchen Sie es mit einem anderen Browser.",
+  "Why is nothing playing?": "Warum läuft nichts?",
+  "The speed is set when reading starts. To change it, click Stop, adjust the slider and start again.": "Die Geschwindigkeit wird beim Lesestart eingestellt. Um es zu ändern, klicken Sie auf Stopp, passen Sie den Schieberegler an und beginnen Sie erneut.",
+  "Can I change the speed while it is reading?": "Kann ich die Geschwindigkeit während des Lesens ändern?",
+  "Not on this page. It uses your browser's default voice. You can usually change that in your device or browser speech settings.": "Nicht auf dieser Seite. Es verwendet die Standardstimme Ihres Browsers. Normalerweise können Sie dies in den Spracheinstellungen Ihres Geräts oder Browsers ändern.",
+  "Can I change the voice?": "Kann ich die Stimme ändern?",
+  "No. It only reads your text aloud. It does not correct, highlight or flag anything, so you do the listening.": "Nein. Der Text wird nur laut vorgelesen. Es wird nichts korrigiert, hervorgehoben oder markiert, Sie müssen also zuhören.",
+  "Does the Voice Proofreader check grammar or spelling?": "Überprüft der Voice Proofreader Grammatik oder Rechtschreibung?",
+  "All tools": "Alle Werkzeuge"
+ }
+}

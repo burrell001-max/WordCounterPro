@@ -1,7 +1,7 @@
 /* ==== EDIT THESE FOUR VALUES BEFORE YOU PUBLISH ==== */
 window.SITE = {
   name: 'WordCounterPro',
-  email: 'hello@YOUR-DOMAIN.com',      // shown on Contact/Privacy pages; also receives mailto messages
+  email: 'WordCounterPro@outlook.com',      // shown on Contact/Privacy pages; also receives mailto messages
   formEndpoint: '',                     // optional: a Formspree/Basin URL. Leave '' to use the visitor's email app
   adsenseClient: '',                    // e.g. 'ca-pub-1234567890123456' (leave '' until AdSense approves you)
   adSlots: { inarticle: '', sidebar: '' } // ad unit IDs from AdSense (numbers as text)
@@ -40,11 +40,49 @@ window.SITE = {
 
     var tg = $('#navtoggle'), nl = $('.navlinks');
     if (tg) tg.onclick = function () { var o = nl.classList.toggle('open'); tg.setAttribute('aria-expanded', o); };
-    var mb = $('#morenav'), mm = $('#moremenu');
-    if (mb) mb.onclick = function () { mm.classList.toggle('open'); };
-    document.addEventListener('click', function (e) {
-      all('.menu.open').forEach(function (m) { if (!m.contains(e.target)) m.classList.remove('open'); });
+    /* Every dropdown in the header works the same way: the direct child
+       button toggles its own menu. */
+    all('.menu').forEach(function (menu) {
+      var toggle = menu.querySelector('button');
+      if (!toggle) return;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.addEventListener('click', function (event) {
+        event.stopPropagation();
+        var open = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        all('.menu.open').forEach(function (other) {
+          if (other === menu) return;
+          other.classList.remove('open');
+          var button = other.querySelector('button');
+          if (button) button.setAttribute('aria-expanded', 'false');
+        });
+      });
     });
+    document.addEventListener('click', function (e) {
+      var picked = e.target.closest && e.target.closest('.menu a');
+      all('.menu.open').forEach(function (m) {
+        if (m.contains(e.target) && !picked) return;
+        m.classList.remove('open');
+        var button = m.querySelector('button');
+        if (button) button.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* The quick-tool grid keeps the counter one click away: jumping to it
+       also puts the cursor in the editor. */
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest && event.target.closest('[data-focus-editor]');
+      if (!link) return;
+      var area = document.getElementById('t');
+      if (area) setTimeout(function () { area.focus({ preventScroll: true }); }, 60);
+    });
+
+    /* Coming from the Tools menu on another page (index.html#editor): start
+       with the caret in the editor rather than at the top of the page. */
+    if (location.hash === '#editor') {
+      var landing = document.getElementById('t');
+      if (landing) requestAnimationFrame(function () { landing.focus({ preventScroll: true }); });
+    }
 
     /* AdSense: only loads when you've filled in adsenseClient */
     if (SITE.adsenseClient) {

@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Alle kostenlosen Schreibtools – WordCounterPro",
+  "description": "Wortzähler, Keyword-Dichte-Analysator, Lesbarkeitsrechner, Silbenzähler, Groß-/Kleinschreibungsumrechner, Textreiniger, Zielverfolgung und Sprachkorrekturleser. Kostenlos und privat.",
+  "ogTitle": "Alle kostenlosen Schreibtools – WordCounterPro",
+  "ogDescription": "Wortzähler, Keyword-Dichte-Analysator, Lesbarkeitsrechner, Silbenzähler, Groß-/Kleinschreibungsumrechner, Textreiniger, Zielverfolgung und Sprachkorrekturleser. Kostenlos und privat.",
+  "twitterTitle": "Alle kostenlosen Schreibtools – WordCounterPro",
+  "twitterDescription": "Wortzähler, Keyword-Dichte-Analysator, Lesbarkeitsrechner, Silbenzähler, Groß-/Kleinschreibungsumrechner, Textreiniger, Zielverfolgung und Sprachkorrekturleser. Kostenlos und privat."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\n  <div class=\"intro\">\n    <h1>Alle Werkzeuge</h1>\n    <p>Jedes Tool läuft in Ihrem Browser und erfordert kein Konto. Wählen Sie eines aus, um es zu öffnen. Ihr Text wird nie hochgeladen.</p>\n  </div>\n  <section class=\"card\" style=\"padding:22px\">\n    <div class=\"cards\"><a href=\"index.html\"><strong>Wortzähler und Zeichenzähler</strong><span>Wörter, Zeichen, Sätze, Absätze, Lesezeit und -niveau, Flow Score und Keyword-Dichte während der Eingabe.</span></a><a href=\"keyword-density-analyzer.html\"><strong>Keyword-Dichte-Analysator</strong><span>Sehen Sie, wie oft jedes Wort und jede Phrase als Prozentsatz und pro 1.000 Wörter vorkommt.</span></a><a href=\"readability-score-calculator.html\"><strong>Rechner für den Lesbarkeitswert</strong><span>Flesch Reading Ease, Flesch–Kincaid, Gunning Fog, SMOG, ARI und Coleman–Liau, mit einem klaren Urteil.</span></a><a href=\"syllable-counter.html\"><strong>Zeichen- und Silbenzähler</strong><span>Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Silben und Silben pro Wort.</span></a><a href=\"manuscript-length-converter.html\"><strong>Manuskriptlängenkonverter</strong><span>Wandeln Sie die Anzahl der Wörter in Seiten, Lesezeit, Sprechzeit und Handschriftzeit um.</span></a><a href=\"case-converter.html\"><strong>Fallkonverter</strong><span>Großbuchstaben, Kleinbuchstaben, Titel- und Satzbuchstaben mit einem Klick.</span></a><a href=\"text-cleaner.html\"><strong>Textreiniger</strong><span>Entfernen Sie zusätzliche Leerzeichen, Leerzeilen, Zeilenumbrüche, HTML-Tags, doppelte Zeilen und Emojis.</span></a><a href=\"goal-tracker.html\"><strong>Zielverfolgung</strong><span>Legen Sie ein Wort- oder Zeichenziel fest und beobachten Sie beim Schreiben einen Fortschrittsbalken.</span></a><a href=\"voice-proofreader.html\"><strong>Sprachkorrektor</strong><span>Hören Sie sich Ihren Entwurf vorlesen, um ungeschickte Formulierungen und fehlende Wörter zu erkennen.</span></a></div>\n  </section>\n  <div class=\"adslot\" data-slot=\"inarticle\" aria-label=\"Advertisement\"><small data-i18n=\"ui.advertisement\">Werbung</small></div>\n  <section class=\"card prose\" style=\"margin-top:18px\">\n    <h2>Praktische Längenbegrenzungen</h2>\n    <div class=\"tablewrap\"><table><thead><tr><th>Wo</th><th>Typische Grenze</th></tr></thead><tbody><tr><td>X (Twitter)-Beitrag, Standardkonten</td><td>280 Zeichen</td></tr><tr><td>Instagram-Bildunterschrift</td><td>2.200 Zeichen</td></tr><tr><td>LinkedIn-Beitrag</td><td>3.000 Zeichen</td></tr><tr><td>YouTube-Videotitel</td><td>100 Zeichen</td></tr><tr><td>SMS-Textnachricht (grundlegende GSM-Zeichen)</td><td>160 Zeichen pro Nachricht</td></tr><tr><td>Seitentitel (SEO)</td><td>ca. 50–60 Zeichen, bevor es abgeschnitten werden kann</td></tr><tr><td>Meta-Beschreibung (SEO)</td><td>Es dauert etwa 150–160 Zeichen, bevor es abgeschnitten werden kann</td></tr><tr><td>Gemeinsamer Bewerbungsaufsatz</td><td>250–650 Wörter, je nach Aufforderung</td></tr></tbody></table></div>\n    <p class=\"meta\"></p>\n    <h2>Welches Werkzeug soll ich verwenden?</h2>\n    <p>Für eine schnelle Zählung verwenden Sie den <a href=\"index.html\">Wortzähler</a>. Um zu überprüfen, ob eine Seite eine Phrase zu oft wiederholt, verwenden Sie den <a href=\"keyword-density-analyzer.html\">Keyword-Dichte-Analysator</a>. Um zu sehen, ob die Schrift für das Publikum zu dicht ist, verwenden Sie den <a href=\"readability-score-calculator.html\">Lesbarkeitsrechner</a>. Erkennen Sie versehentliche Großbuchstaben und fehlerhafte Formatierungen zunächst mit dem <a href=\"text-cleaner.html\">Textreiniger</a> und dem <a href=\"case-converter.html\">Groß-/Kleinschreibungsumrechner</a>.</p>\n  </section>\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\n  <section><p class=\"fh\">WordCounterPro</p><p data-i18n=\"footer.tagline\">Ein kostenloser, privater Wortzähler, der in Ihrem Browser läuft.</p><p>© <span data-year>2026</span> WordCounterPro.</p></section>\n  <section><p class=\"fh\" data-i18n=\"footer.links\">Links</p><span class=\"fl\"><a href=\"about.html\" data-i18n=\"footer.about\">Über uns</a> | <a href=\"sitemap.html\" data-i18n=\"footer.sitemap\">Sitemap</a> | <a href=\"terms.html\" data-i18n=\"footer.terms\">Nutzungsbedingungen</a> | <a href=\"privacy.html\" data-i18n=\"footer.privacy\">Datenschutzerklärung</a> | <a href=\"contact.html\" data-i18n=\"footer.contact\">Kontakt</a> | <a href=\"contact.html?type=bug\" data-i18n=\"footer.bug\">Fehler melden</a> | <a href=\"tools.html\" data-i18n=\"footer.tools\">Weitere Tools</a></span></section>\n</div>"
+  }
+ ],
+ "ld": {
+  "Word counter, keyword density analyzer, readability calculator, syllable counter, case converter, text cleaner, goal tracker and voice proofreader. Free and private.": "Wortzähler, Keyword-Dichte-Analysator, Lesbarkeitsrechner, Silbenzähler, Groß-/Kleinschreibungsumrechner, Textreiniger, Zielverfolgung und Sprachkorrekturleser. Kostenlos und privat.",
+  "All Free Writing Tools – WordCounterPro": "Alle kostenlosen Schreibtools – WordCounterPro",
+  "Voice Proofreader": "Sprachkorrektor",
+  "Goal Tracker": "Zielverfolgung",
+  "Text Cleaner": "Textreiniger",
+  "Case Converter": "Fallkonverter",
+  "Manuscript Length Converter": "Manuskriptlängenkonverter",
+  "Character & Syllable Counter": "Zeichen- und Silbenzähler",
+  "Readability Score Calculator": "Rechner für den Lesbarkeitswert",
+  "Keyword Density Analyzer": "Keyword-Dichte-Analysator",
+  "Word Counter & Character Counter": "Wortzähler und Zeichenzähler",
+  "All tools": "Alle Werkzeuge"
+ }
+}

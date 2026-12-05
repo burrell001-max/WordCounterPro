@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "meta": {
+  "title": "Contacter WordCounterPro",
+  "description": "Contactez WordCounterPro avec une question ou une suggestion, ou signalez un bug.",
+  "ogTitle": "Contacter WordCounterPro",
+  "ogDescription": "Contactez WordCounterPro avec une question ou une suggestion, ou signalez un bug."
+ },
+ "sections": [
+  {
+   "sel": "main",
+   "html": "\r\n<article class=\"card\">\r\n\r\n<h1>Contactez-nous</h1>\r\n<p class=\"lead\">Les questions, suggestions et rapports de bogues sont tous les bienvenus.</p>\r\n<p>Vous pouvez nous envoyer un e-mail à <a data-mailto href=\"#\">email</a> ou utiliser le formulaire ci-dessous. Nous lisons chaque message, mais nous ne pouvons pas promettre de réponse à chacun.</p>\r\n<form class=\"form\" id=\"cform\">\r\n  <label>De quoi s'agit-il ?<select name=\"type\"><option value=\"contact\">Question générale ou suggestion</option><option value=\"bug\">Signaler un bug</option></select></label>\r\n  <label>Votre nom (facultatif)<input name=\"name\" autocomplete=\"name\"></label>\r\n  <label>Votre email (pour que nous puissions vous répondre)<input name=\"email\" type=\"email\" autocomplete=\"email\"></label>\r\n  <div id=\"bugextra\" hidden>\r\n    <label>Quelle page ou quel outil ?<input name=\"page\" placeholder=\"For example: Find &amp; replace\"></label>\r\n    <label class=\"chk\" style=\"font-weight:400\"><input type=\"checkbox\" name=\"tech\" checked style=\"width:auto\"> Inclure les détails de mon navigateur et de mon écran (nous aide à reproduire le bug)</label>\r\n  </div>\r\n  <label>Message<textarea name=\"message\" required placeholder=\"For a bug, tell us what you did, what you expected and what happened instead.\"></textarea></label>\r\n  <div><button class=\"solid\" type=\"submit\">Envoyer un message</button></div>\r\n  <p id=\"cstatus\" role=\"status\" class=\"meta\"></p>\r\n</form>\r\n<p class=\"meta\">Veuillez ne pas inclure de texte privé ou sensible dans les rapports de bogues.</p>\r\n</article>\r\n"
+  },
+  {
+   "sel": "footer",
+   "html": "<div>\r\n  <section><p class=\"fh\">Compteur de motsPro</p><p>Un compteur de mots gratuit et privé qui s'exécute dans votre navigateur. © <span data-year>2026</span> WordCounterPro.</p></section>\r\n  <section><p class=\"fh\">Links</p><span class=\"fl\"><a href=\"about.html\">à propos de nous</a> | <a href=\"sitemap.html\">plan du site</a> | <a href=\"terms.html\">conditions d'utilisation</a> | <a href=\"privacy.html\">politique de confidentialité</a> | <a href=\"contact.html\">contacter</a> | <a href=\"contact.html?type=bug\">signaler un bug</a> | <a href=\"tools.html\">plus d'outils</a></span></section>\r\n</div>"
+  }
+ ],
+ "ld": {}
+}
