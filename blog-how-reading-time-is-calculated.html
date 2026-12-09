@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Reading Time Is Calculated and Why It Varies – WordCounterPro</title>
+<meta name="description" content="Reading time is a word count divided by reading speed. Where 238 words per minute comes from, what the estimate ignores, and how to state assumptions.">
+<link rel="canonical" href="https://YOURDOMAIN.com/blog-how-reading-time-is-calculated.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="How Reading Time Is Calculated and Why It Varies">
+<meta property="og:description" content="Where 238 words per minute comes from, what a reading-time estimate ignores, and how to state the assumption openly.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://YOURDOMAIN.com/blog-how-reading-time-is-calculated.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How Reading Time Is Calculated">
+<meta name="twitter:description" content="The formula, the research behind 238 words per minute, and what the badge leaves out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How Reading Time Is Calculated and Why It Varies","description":"Reading time is a word count divided by reading speed. Where 238 words per minute comes from, what the estimate ignores, and how to state assumptions.","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Person","name":"Kent Williams","url":"https://YOURDOMAIN.com/about.html"},"publisher":{"@type":"Organization","name":"WordCounterPro"},"mainEntityOfPage":"https://YOURDOMAIN.com/blog-how-reading-time-is-calculated.html","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://YOURDOMAIN.com/blog.html"},{"@type":"ListItem","position":3,"name":"How reading time is calculated","item":"https://YOURDOMAIN.com/blog-how-reading-time-is-calculated.html"}]}</script>
+<script data-goatcounter="https://wordcounterpro.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small>Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span>Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor>Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html">Readability score</a></li>
+        <li><a href="syllable-counter.html">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html">Text cleaner</a></li>
+        <li><a href="tools.html">All tools</a></li>
+      </ul></div>
+    <a href="blog.html">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span>More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html?type=bug">Report a bug</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</div></nav>
+
+<main class="wrap" id="main">
+  <article>
+    <div class="intro">
+      <h1>How Reading Time Is Calculated and Why It Varies</h1>
+      <p class="meta">By Kent Williams &middot; Published December 4, 2026 &middot; 6 min read</p>
+      <p>That “6 min read” line above an article looks like a measurement. It is an estimate built from two numbers, one of which you control and one of which you do not. Here is how the arithmetic works, where the usual reading speeds come from, and what the badge quietly leaves out.</p>
+    </div>
+
+    <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small>Advertisement</small></div>
+
+    <section class="card prose">
+      <h2>The formula is a single division</h2>
+      <p>Reading time is the word count divided by a reading speed in words per minute, then converted from decimal minutes into minutes and seconds. Nothing else is involved: no sentence length, no difficulty score, no account of what the text says.</p>
+      <p>A 800-word article at 238 words a minute takes 800 ÷ 238 = 3.36 minutes, which is 3 minutes and 22 seconds. The same 800 words at 200 words a minute takes exactly 4 minutes. At 250 words a minute it takes 3 minutes and 12 seconds. Three speeds, three badges, same text.</p>
+      <p>This is why two sites can disagree about an identical page: the word count is rarely the problem, and the assumed speed usually is. A badge reading “5 min” where yours reads “7 min” means someone assumed a faster reader, or counted differently, or both.</p>
+      <p>This site uses 238 words per minute for silent reading, 150 for speaking and 20 for handwriting. All three are changeable in Settings on the <a href="index.html">word counter</a>, and the figure the estimate used is named in the tooltip beside the number, so you are never guessing which assumption produced it.</p>
+
+      <h2>Where 238 words per minute comes from</h2>
+      <p><p>The number is not folklore. It comes from a review and meta-analysis of reading-rate studies by Marc Brysbaert: Brysbaert, M. (2019). How many words do we read per minute? A review and meta-analysis of reading rate. Journal of Memory and Language, 109, 104047. The review concluded that adults reading English silently average a little under 250 words per minute for non-fiction, that fiction is read somewhat faster, and that reading aloud is slower still. It also argued that the much higher figures often quoted in popular writing overstate how fast most people read.</p>
+      <p><p>Two details most summaries drop. First, an average describes a crowd: individual speeds spread widely around it, so the same page can honestly take one reader half as long as another. Second, the figures describe adults reading in their first language, on task, under ordinary conditions. Children, readers over 60 and readers working in a second language all read more slowly.</p>
+      <p>
+
+      <h2>What a word count cannot see</h2>
+      <p>The formula prices every word the same. That is fine for running prose and wrong for almost everything else. When you estimate time from a count, these items are invisible or mispriced:</p>
+      <ul>
+        <li><strong>Code.</strong> A block of forty lines is not forty words. Readers trace variable names, compare brackets and re-read lines, which can take far longer than the same area of prose.</li>
+        <li><strong>Tables.</strong> A table is scanned across and down, often twice; its cell text may be a tenth of the word count and a third of the reading time.</li>
+        <li><strong>Images, charts and diagrams.</strong> Reading a chart is real work. Captions add more, and a diagram with a legend takes longer than its caption suggests.</li>
+        <li><strong>Headings, bullets and short lists.</strong> These usually speed a reader up rather than slow them down, because they invite skimming. A page that is mostly bullets reads faster than its word count implies.</li>
+      </ul>
+      <p>Pauses matter too. Nobody reads for six unbroken minutes, and a paragraph read twice because the first pass did not land costs as much as two paragraphs.</p>
+      <p>The practical response is to add time rather than to pretend the estimate is exact. A 900-word tutorial with three code blocks and one table is closer to the reading time of a 1,300-word essay. If a page is mostly prose, the raw division is good enough.</p>
+
+      <h2>Why the number changes with the reader and the screen</h2>
+      <p>Speed is not a property of the text alone. A dense technical paragraph full of unfamiliar nouns slows everyone, because comprehension, not eye movement, is the bottleneck. The same page on a phone is read more slowly than on a desktop screen: less text is visible at once, and more scrolling is required. Reading to learn something is slower than reading for pleasure. Someone skimming for a specific sentence may take twenty seconds and call it done.</p>
+      <p>An estimate should therefore describe a typical reader of that kind of page rather than a typical human, and it only means something measured against another page or another slot in a programme.</p>
+
+      <h2>How to state the assumption</h2>
+      <p>Anyone publishing a reading time is publishing an assumption, and hiding it is what makes the badge untrustworthy. Three habits fix that:</p>
+      <ol>
+        <li><strong>Name the speed somewhere.</strong> A tooltip, a methods note or a line in the settings is enough: “reading time assumes 230 words a minute”.</li>
+        <li><strong>Round up, not down.</strong> A four-and-a-half minute piece is “5 min read”. Rounding down flatters the page and disappoints the reader.</li>
+        <li><strong>Add margin where being wrong is expensive.</strong> For a speech, a video script or a timed slot, add ten to twenty per cent, because pauses, slides and audience reaction all cost seconds.</li>
+      </ol>
+      <p>Never use a reading-time badge where a hard limit applies. If a form rejects text past 650 words, count the words. An estimate is a courtesy to the reader; a word count is a fact about the document.</p>
+
+      <h2>Where the estimate does earn its place</h2>
+      <p>Reading time is most useful as a triage signal. A reader deciding what to open is asking “have I got time for this?”, and “7 min read” answers that honestly enough. Editors use it to see that a piece has drifted from 900 to 1,400 words, and anyone adapting an article into audio uses it to check a script against a runtime.</p>
+      <p>It is also a good diagnostic: a page making one point should not take fifteen minutes to read. The <a href="manuscript-length-converter.html">manuscript length converter</a> will show words, pages, reading time and speaking time side by side, which makes that comparison quick.</p>
+      <p>For anything spoken rather than read, use a speaking rate instead: the arithmetic is the same but the number is smaller, and it is covered in <a href="reading-time-speaking-time-and-handwriting-time.html">reading, speaking and handwriting time</a>.</p>
+
+      <h2>A thirty-second self-check</h2>
+      <p>Take an article you have already read and time yourself on it. If you finish noticeably faster or slower than the badge predicted, that is your personal speed, not an error. Enter it in Settings and every estimate afterwards will be built on your reading rather than an average. The badge is most honest when it is measuring the person who actually has to read the page.</p>
+      <h2>Short answers</h2>
+      <h3>Does the reading time include headings and captions?</h3>
+      <p>Yes. Everything in the editor is counted, so a heading is words and a caption is words. An image with no text adds nothing to the figure, even though it adds time.</p>
+      <h3>Why does another site say four minutes when this one says five?</h3>
+      <p>Usually two things at once: a different assumed speed, and rounding in opposite directions. A page that takes four minutes forty seconds is “4 min” to a badge that truncates and “5 min” to one that rounds up.</p>
+      <p><strong>From the author:</strong> The reading time on this site is a plain division — words ÷ 238, rounded up — with no allowance for images or code blocks. You can change the speed in Settings, and the tooltip beside the figure names the value it used.</p>
+    </section>
+
+    <section class="card prose" style="margin-top:18px">
+      <h2>Keep reading</h2>
+      <ul>
+        <li><a href="manuscript-length-converter.html">Manuscript Length Converter</a> – words to pages, reading time and speaking time.</li>
+        <li><a href="reading-time-speaking-time-and-handwriting-time.html">Reading, speaking and handwriting time</a> – the short version, with typical speeds.</li>
+        <li><a href="blog-speech-writing-timing.html">Speech writing: timing and word counts</a> – how many words a slot needs.</li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<footer><div>
+  <section><p class="fh">WordCounterPro</p><p>A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh">Links</p><span class="fl"><a href="about.html">about us</a> | <a href="sitemap.html">sitemap</a> | <a href="terms.html">terms of use</a> | <a href="privacy.html">privacy policy</a> | <a href="contact.html">contact</a> | <a href="contact.html?type=bug">report a bug</a> | <a href="tools.html">more tools</a></span></section>
+</div></footer>
+</body>
+</html>
+
+<!-- VERIFY BEFORE PUBLISHING:
+     1. The citation is kept exactly as: Brysbaert, M. (2019). How many words do we read per minute?
+        A review and meta-analysis of reading rate. Journal of Memory and Language, 109, 104047.
+        The specific study counts and ranges were removed from the article on purpose: re-check the
+        paper before quoting any figure other than the 238 words per minute used by this site.
+     2. WordCounterPro's own defaults (238 reading / 150 speaking / 20 handwriting) are
+        asserted from assets/app.js, not from research: only 238 is research-based.
+     3. The claim that phone screens slow reading is stated qualitatively; no figure is given.
+-->

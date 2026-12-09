@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Clean Text Pasted from PDFs and Web Pages – WordCounterPro</title>
+<meta name="description" content="Why a PDF paste arrives with a line break per line, how soft hyphens and non-breaking spaces survive, and a clean-up order that keeps your paragraphs.">
+<link rel="canonical" href="https://YOURDOMAIN.com/blog-clean-text-from-pdf.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#14213d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="How to Clean Text Pasted from PDFs and Web Pages">
+<meta property="og:description" content="Why a PDF paste arrives with a line break per line, and how to fix it without merging your paragraphs.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://YOURDOMAIN.com/blog-clean-text-from-pdf.html">
+<meta property="og:site_name" content="WordCounterPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Clean Text Pasted from PDFs and Web Pages">
+<meta name="twitter:description" content="Why a PDF paste arrives with a line break per line, and how to fix it without merging your paragraphs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/i18n-languages.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Clean Text Pasted from PDFs and Web Pages","description":"Why a PDF paste arrives with a line break per line, how soft hyphens and non-breaking spaces survive, and a clean-up order that keeps your paragraphs.","datePublished":"2026-12-02","dateModified":"2026-12-02","author":{"@type":"Person","name":"Kent Williams","url":"https://YOURDOMAIN.com/about.html"},"publisher":{"@type":"Organization","name":"WordCounterPro"},"mainEntityOfPage":"https://YOURDOMAIN.com/blog-clean-text-from-pdf.html","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WordCounterPro","item":"https://YOURDOMAIN.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://YOURDOMAIN.com/blog.html"},{"@type":"ListItem","position":3,"name":"Cleaning text pasted from PDFs","item":"https://YOURDOMAIN.com/blog-clean-text-from-pdf.html"}]}</script>
+<script data-goatcounter="https://wordcounterpro.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div>
+  <a class="logo" href="index.html"><span>WordCounter<b>Pro</b></span><small>Every Word Counts</small></a>
+  <button id="navtoggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  <div class="navlinks" id="navlinks">
+    <a href="index.html">Home</a>
+    <div class="menu" id="toolsmenu"><button id="toolsnav" aria-haspopup="true"><span>Tools</span> ▾</button>
+      <ul>
+        <li><a href="index.html#editor" data-focus-editor>Word &amp; character counter</a></li>
+        <li><a href="keyword-density-analyzer.html">Keyword density</a></li>
+        <li><a href="readability-score-calculator.html">Readability score</a></li>
+        <li><a href="syllable-counter.html">Character &amp; syllable counter</a></li>
+        <li><a href="case-converter.html">Case &amp; text cleaner</a></li>
+        <li><a href="text-cleaner.html">Text cleaner</a></li>
+        <li><a href="tools.html">All tools</a></li>
+      </ul></div>
+    <a href="blog.html">Blog</a>
+    <div class="menu" id="moremenu"><button id="morenav" aria-haspopup="true"><span>More</span> ▾</button>
+      <ul>
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html?type=bug">Report a bug</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="sitemap.html">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+</div></nav>
+
+<main class="wrap" id="main">
+  <article>
+    <div class="intro">
+      <h1>How to Clean Text Pasted from PDFs and Web Pages</h1>
+      <p class="meta">By Kent Williams &middot; Published December 2, 2026 &middot; 5 min read</p>
+      <p>A paragraph copied out of a PDF usually arrives as six short lines, each indented by a space. Nothing is broken: the file never stored a paragraph in the first place.</p>
+    </div>
+
+    <div class="adslot" data-slot="inarticle" aria-label="Advertisement"><small>Advertisement</small></div>
+
+    <section class="card prose">
+      <h2>Why a PDF paste arrives broken</h2>
+      <p>A PDF describes a printed page, not a document. Its text is stored as runs of glyphs, each with a position, a font and a size. There is no paragraph object and no line object. When you drag across the page, the viewer rebuilds a selection from those positioned runs and inserts a break wherever it decides a visual line ended. That guess becomes a real break in your clipboard, with no relation to the writer’s paragraphs.</p>
+      <p>Web pages are usually kinder, because HTML has real paragraphs and browsers copy them as such. The exceptions are the pages people copy at work: a table, a code sample, a PDF converted to HTML, or text split across elements for layout. Those behave like a PDF.</p>
+
+      <h2>A soft wrap and a hard break look identical</h2>
+      <p>On screen the two are indistinguishable. A soft wrap is the reader pushing a word onto the next line because the column is narrow; no character exists in the file at all. A hard break is a character. Widen the window before you copy: soft-wrapped text reflows and the breaks vanish, while real breaks stay. If your PDF reader reflows text on screen, switch that off first, because a reflowed view invents soft wraps that are not in the file.</p>
+
+      <h2>Words split at the end of a line</h2>
+      <p>Justified text is hyphenated, so a word at a line ending arrives in pieces: “con-”, a break, then “sider”. Three different cases hide behind that.</p>
+      <ul>
+        <li><strong>A real hyphen.</strong> “Well-known” broken at its own hyphen keeps the hyphen and loses only the break.</li>
+        <li><strong>An inserted break.</strong> “Consider” has no hyphen in the dictionary, so the hyphen and the break both go and the word rejoins.</li>
+        <li><strong>A soft hyphen.</strong> Unicode U+00AD is invisible until a line ends there, when it draws a hyphen. It travels with the copied text and can reappear as a stray hyphen once you re-wrap it elsewhere.</li>
+      </ul>
+      <p>You cannot find a soft hyphen by searching for “-”, because it is not that character. Look for the symptom, a hyphen in an impossible place, and retype the join.</p>
+
+      <h2>Invisible characters that survive a normal replace</h2>
+      <p>Several characters look exactly like things they are not, which is why a clean-up aimed at ordinary spaces leaves them behind. The usual offenders are the non-breaking space (U+00A0), the narrow no-break space (U+202F), the zero-width space (U+200B) and the tab. None of them is an ordinary space, so replacing “space with space” matches none of them.</p>
+      <p>The symptom is a word that misbehaves. It fails a search you run for it, it will not match in a spreadsheet column, and it may split a word count in one tool but not another. Text copied from a web page can also carry a zero-width space inside a long word, which looks correct and fails every comparison.</p>
+      <p>Quotes and dashes are the other group. A PDF almost always uses typographic quotes, an en dash for ranges, and one glyph for an ellipsis. In prose that is correct typography and worth keeping. In code, CSV, JSON or a query, a curly apostrophe is not the character expected and a lookup fails with no obvious cause. The <a href="text-cleaner.html">text cleaner</a> has one option that straightens quotes, dashes and ellipses when you need plain ASCII.</p>
+
+      <h2>Headers, footers and page numbers on every page</h2>
+      <p>Copy across several pages and the running header, the footer, the confidentiality line and the citation that repeats on each page all arrive mid-text, once per page. They are ordinary lines, so no amount of whitespace cleaning touches them.</p>
+      <p>Two problems hide here. A line that is identical every time can be reduced with duplicate-line removal, which keeps the first copy and drops later ones; you still delete that last copy by hand, because a tool cannot know which line is furniture. A line that changes, such as “Page 4 of 12”, is not a duplicate at all and has to be matched on the part that stays the same.</p>
+
+      <h2>A clean-up order that keeps your paragraphs</h2>
+      <p>Order matters more than any single option, because a later step can destroy the evidence an earlier one needed.</p>
+      <ol>
+        <li><strong>Decide the paragraph structure first.</strong> Note where the real paragraphs begin; you cannot recover them later.</li>
+        <li><strong>Remove repeated furniture</strong> while the lines are still separate.</li>
+        <li><strong>Rejoin split words</strong> by hand before joining lines, or you lose track of which hyphens were real.</li>
+        <li><strong>Normalise non-breaking spaces</strong> so later steps can see them.</li>
+        <li><strong>Collapse repeated spaces and trim line edges.</strong></li>
+        <li><strong>Only now join line breaks</strong>, and only if the paste is a single paragraph.</li>
+      </ol>
+
+      <h2>When joining line breaks destroys your work</h2>
+      <p>Joining every break is right for one paragraph and ruinous for five. The blanket option cannot tell them apart, which is why it starts switched off.</p>
+      <p>Protect the boundaries instead. Replace each blank line between paragraphs with a marker that appears nowhere in the text; a short nonsense word will do. Then join all the remaining breaks, which now merges only the breaks inside each paragraph. Replace the marker with a blank line and the paragraphs are back. Run it on a copy: reloading the page does not restore the original, and rebuilding three thousand words from a PDF is not an afternoon you want.</p>
+
+      <h2>Check the result before you use it</h2>
+      <p>Whitespace cleaning should not change your word count, so a drop means something else happened: two words merged, a duplicate line went, or a header containing words disappeared. A falling character count is expected, because collapsed spaces and joined lines remove characters.</p>
+      <p>Read the first and last sentence of each paragraph, which is where a mistaken join or a stranded fragment shows up. If a sentence now begins with a lower-case word, a break was joined mid-sentence. Paste the result into the <a href="index.html">word counter</a> to confirm the count and reading time, and compare one paragraph against the original on screen before you trust the whole document.</p>
+
+      <p>The goal is not text that looks tidy in the box. It is text that behaves: the same words, the right paragraphs, and no hidden characters waiting to break a search three steps later.</p>
+      <p><strong>From the author:</strong> The text cleaner can remove line breaks, blank lines, doubled spaces and HTML tags, but it cannot tell a deliberate line break from a PDF wrap. That is why the order in this guide matters: join first, then repair the paragraphs by hand.</p>
+    </section>
+
+    <section class="card prose" style="margin-top:18px">
+      <h2>Keep reading</h2>
+      <ul>
+        <li><a href="text-cleaner.html">Text Cleaner</a> – the options described here, with a before-and-after example.</li>
+        <li><a href="index.html">Word Counter &amp; Character Counter</a> – check the count after a clean-up.</li>
+        <li><a href="blog-cutting-word-limits.html">Cutting a draft to a strict word limit</a> – what to do next.</li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<footer><div>
+  <section><p class="fh">WordCounterPro</p><p>A free, private word counter that runs in your browser.</p><p>&copy; <span data-year>2026</span> WordCounterPro.</p></section>
+  <section><p class="fh">Links</p><span class="fl"><a href="about.html">about us</a> | <a href="sitemap.html">sitemap</a> | <a href="terms.html">terms of use</a> | <a href="privacy.html">privacy policy</a> | <a href="contact.html">contact</a> | <a href="contact.html?type=bug">report a bug</a> | <a href="tools.html">more tools</a></span></section>
+</div></footer>
+</body>
+<!-- VERIFY BEFORE PUBLISHING:
+  1. "Justified text is hyphenated" — a general statement about typesetting, not every PDF.
+  2. Code points named in print: soft hyphen U+00AD, non-breaking space U+00A0,
+     narrow no-break space U+202F, zero-width space U+200B. Confirm you are happy naming them.
+  3. "duplicate-line removal keeps the first copy and drops later ones" — matches how the
+     text cleaner on this site behaves; re-check if that option ever changes.
+  4. "Page 4 of 12" is an illustration of a changing footer, not a claim about any document.
+-->
+</html>
