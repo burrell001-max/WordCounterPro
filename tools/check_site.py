@@ -12,6 +12,7 @@ Exits non-zero and lists every problem it finds:
   * images without alt text
   * titles or descriptions outside a sensible length
   * pages missing a language pack that the switcher offers
+  * pages without exactly one GoatCounter snippet just before </head>
   * sitemap entries that do not match the pages on disk
 """
 
@@ -24,6 +25,9 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
 SKIP = {'footer-snippet.html'}
+# Analytics tag every published page must carry. Keep in step with the pages
+# and with the HEAD template in tools/build_indexes.py.
+GOATCOUNTER_SITE = 'https://wordcounterpro.goatcounter.com/count'
 problems = []
 
 
@@ -51,7 +55,7 @@ def check_placeholders():
 
 def resolve(name, href):
     """Return an existing target file for an internal href, or None."""
-    if not href or href.startswith(('http://', 'https://', 'mailto:', 'tel:', 'data:', 'javascript:', '#')):
+    if not href or href.startswith(('http://', 'https://', '//', 'mailto:', 'tel:', 'data:', 'javascript:', '#')):
         return None
     parsed = urllib.parse.urlsplit(href)
     path = urllib.parse.unquote(parsed.path)
@@ -76,7 +80,7 @@ def check_links():
             if not found:
                 continue
             href = found.group(1).strip()
-            if href.startswith(('http://', 'https://', 'mailto:', 'tel:', 'data:', 'javascript:')):
+            if href.startswith(('http://', 'https://', '//', 'mailto:', 'tel:', 'data:', 'javascript:')):
                 continue
             parsed = urllib.parse.urlsplit(href)
             if parsed.path:
@@ -174,6 +178,23 @@ def check_packs():
                 break
 
 
+def check_analytics():
+    for name in pages():
+        source = read(os.path.join(ROOT, name))
+        tags = list(re.finditer(r'<script\b[^>]*data-goatcounter=[^>]*>', source, re.I))
+        if len(tags) != 1:
+            problem(name, 'has %d GoatCounter snippets (expected 1)' % len(tags))
+            continue
+        tag = tags[0].group()
+        if GOATCOUNTER_SITE not in tag:
+            problem(name, 'GoatCounter snippet does not use %s' % GOATCOUNTER_SITE)
+        head_end = source.find('</head>')
+        if head_end == -1:
+            problem(name, 'no </head> for the GoatCounter snippet')
+        elif tags[0].start() > head_end:
+            problem(name, 'GoatCounter snippet is not inside <head>')
+
+
 def check_sitemap():
     path = os.path.join(ROOT, 'sitemap.xml')
     if not os.path.exists(path):
@@ -206,6 +227,7 @@ def main():
     check_jsonld()
     check_meta()
     check_packs()
+    check_analytics()
     check_sitemap()
     if problems:
         print('\n'.join(problems))
