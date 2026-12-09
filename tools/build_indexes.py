@@ -101,6 +101,8 @@ HEAD = '''<!DOCTYPE html>
 <script src="assets/i18n.js"></script>
 <script src="assets/site.js"></script>
 {jsonld}
+<script data-goatcounter="https://wordcounterpro.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>'''
 
 
