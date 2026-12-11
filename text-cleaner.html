@@ -6,6 +6,13 @@
 <title>Text Cleaner – Remove Extra Spaces and Blank Lines | WordCounterPro</title>
 <meta name="description" content="Clean pasted text: collapse repeated spaces, trim line edges, remove blank lines, HTML tags, duplicate lines and emoji. Free, private and browser-based.">
 <link rel="canonical" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html">
+  <link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html">
+  <link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=de">
+  <link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=es">
+  <link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=fr">
+  <link rel="alternate" hreflang="it" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=it">
+  <link rel="alternate" hreflang="pt" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=pt">
+  <link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#14213d">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -139,6 +146,24 @@
       <li><strong>It may not catch every invisible character.</strong> Special characters such as non-breaking spaces in the middle of a line can survive cleaning.</li>
       <li><strong>It doesn’t keep formatting.</strong> The box holds plain text, so bold, italics and links are already gone when you paste.</li>
     </ul>
+  </section>
+
+  <section class="card prose" style="margin-top:18px">
+    <h2>Where messy text comes from</h2>
+    <p>Almost every paste problem has one of five causes, and knowing which one you have saves you from ticking the wrong box.</p>
+    <ul>
+      <li><strong>PDFs</strong> store text as positioned fragments rather than paragraphs, so a copy often brings a line break at the end of every visual line, and sometimes a space where a line was justified.</li>
+      <li><strong>Web pages</strong> carry invisible markup. Copying from a rendered page usually gives clean text, but copying from a code view or a table can bring tags, non-breaking spaces and stray tabs along with the words.</li>
+      <li><strong>Word processors</strong> add typographic quotes, em dashes, and a double space after every full stop if the document was written that way.</li>
+      <li><strong>Email threads</strong> arrive with quote markers, indentation and repeated signatures, which is where removing duplicate lines earns its place.</li>
+      <li><strong>Spreadsheet cells</strong> often hold trailing spaces that are invisible on screen but break a lookup, a sort or a word count later.</li>
+    </ul>
+  </section>
+
+  <section class="card prose" style="margin-top:18px">
+    <h2>A worked example</h2>
+    <p>Copy a paragraph out of a PDF and paste it here. It commonly arrives as five or six short lines, each ending wherever the page happened to break, with two spaces after each full stop and a blank line between the pairs of lines. Ticking the default clean-ups changes three things at once: the doubled spaces collapse, the indentation at the start of each line goes, and the blank lines are removed.</p>
+    <p>That still leaves a line break wherever the PDF had one. If the paste is a single paragraph, also tick <em>Remove all line breaks</em> and it becomes one block of running text. If it is several paragraphs, leave that box alone and untick <em>Remove blank lines</em> as well, because between them they would merge every paragraph into one long block. That is the decision people most often get wrong, which is exactly why <em>Remove all line breaks</em> starts switched off.</p>
   </section>
 
   <section class="card prose" data-i18n-region="faq" style="margin-top:18px">

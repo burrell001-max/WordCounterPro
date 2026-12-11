@@ -24,6 +24,8 @@ import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
+# Canonical site origin. Keep in step with tools/build_sitemap.py.
+BASE = 'https://burrell001-max.github.io/WordCounterPro/'
 SKIP = {'footer-snippet.html'}
 # Analytics tag every published page must carry. Keep in step with the pages
 # and with the HEAD template in tools/build_indexes.py.
@@ -49,7 +51,8 @@ def check_placeholders():
         if not name.endswith(('.html', '.js', '.xml', '.txt', '.md')):
             continue
         text = read(os.path.join(ROOT, name))
-        if 'YOUR-DOMAIN' in text or 'YOURDOMAIN' in text:
+        # Every canonical, hreflang and JSON-LD URL must name the live origin.
+        if 'YOURDOMAIN' in text or 'YOUR-DOMAIN' in text:
             problem(name, 'placeholder domain still present')
 
 
@@ -128,23 +131,36 @@ def check_jsonld():
 
 
 def check_meta():
+    titles = {}
+    descriptions = {}
     for name in pages():
         source = read(os.path.join(ROOT, name))
         title = re.search(r'<title>(.*?)</title>', source, re.S)
         description = re.search(r'<meta name="description" content="(.*?)"', source, re.S)
         canonical = re.search(r'<link rel="canonical" href="([^"]+)"', source)
+        expected = BASE if name == 'index.html' else BASE + name
         if not canonical:
             problem(name, 'no canonical link')
-        elif not canonical.group(1).startswith('https://burrell001-max.github.io/WordCounterPro/'):
-            problem(name, 'canonical is not on the live origin: %s' % canonical.group(1))
+        elif canonical.group(1) != expected:
+            problem(name, 'canonical should be %s, found %s' % (expected, canonical.group(1)))
         if not title:
             problem(name, 'no <title>')
-        elif not 15 <= len(title.group(1)) <= 75:
-            problem(name, 'title length %d outside 15-75' % len(title.group(1)))
+        else:
+            value = title.group(1).strip()
+            if not 15 <= len(value) <= 75:
+                problem(name, 'title length %d outside 15-75' % len(value))
+            if value in titles:
+                problem(name, 'title duplicates %s' % titles[value])
+            titles.setdefault(value, name)
         if not description:
             problem(name, 'no meta description')
-        elif not 50 <= len(description.group(1)) <= 180:
-            problem(name, 'description length %d outside 50-180' % len(description.group(1)))
+        else:
+            value = description.group(1).strip()
+            if not 50 <= len(value) <= 180:
+                problem(name, 'description length %d outside 50-180' % len(value))
+            if value in descriptions:
+                problem(name, 'description duplicates %s' % descriptions[value])
+            descriptions.setdefault(value, name)
 
 
 def check_packs():
@@ -204,7 +220,7 @@ def check_sitemap():
     urls = re.findall(r'<loc>(.*?)</loc>', source)
     listed = set()
     for url in urls:
-        tail = url.replace('https://burrell001-max.github.io/WordCounterPro/', '').split('?')[0]
+        tail = url.replace(BASE, '').split('?')[0]
         listed.add(tail or 'index.html')
     for name in pages():
         if name == '404.html':

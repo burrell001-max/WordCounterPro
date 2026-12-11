@@ -150,6 +150,8 @@
 
   /* ---------- head metadata ---------- */
   function applyAlternates() {
+    /* A noindex page (404) has no alternates to advertise. */
+    if (/\bnoindex\b/i.test(metaContent('meta[name="robots"]'))) return;
     qsa('link[rel="alternate"][hreflang]').forEach(function (el) {
       el.parentNode.removeChild(el);
     });

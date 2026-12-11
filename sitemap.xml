@@ -3,9 +3,10 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/about.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/about.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/about.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/about.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/about.html?lang=fr"/>
@@ -16,17 +17,18 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-500-word-essay.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-500-word-essay.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-500-word-essay.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-avoiding-keyword-stuffing.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-avoiding-keyword-stuffing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-avoiding-keyword-stuffing.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-avoiding-keyword-stuffing.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-avoiding-keyword-stuffing.html?lang=fr"/>
@@ -37,25 +39,26 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-clean-text-from-pdf.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-clean-text-from-pdf.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-clean-text-from-pdf.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-college-essay-word-counts.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-college-essay-word-counts.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-college-essay-word-counts.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-cutting-word-limits.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-cutting-word-limits.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-cutting-word-limits.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-cutting-word-limits.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-cutting-word-limits.html?lang=fr"/>
@@ -66,9 +69,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-flesch-kincaid-readability.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-flesch-kincaid-readability.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-flesch-kincaid-readability.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-flesch-kincaid-readability.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-flesch-kincaid-readability.html?lang=fr"/>
@@ -79,25 +83,26 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-how-many-words-is-a-page.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-how-many-words-is-a-page.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-how-many-words-is-a-page.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-how-reading-time-is-calculated.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-how-reading-time-is-calculated.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-how-reading-time-is-calculated.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-ideal-blog-post-length-seo.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-ideal-blog-post-length-seo.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-ideal-blog-post-length-seo.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-ideal-blog-post-length-seo.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-ideal-blog-post-length-seo.html?lang=fr"/>
@@ -108,9 +113,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-improving-academic-essays.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-improving-academic-essays.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-improving-academic-essays.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-improving-academic-essays.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-improving-academic-essays.html?lang=fr"/>
@@ -121,25 +127,26 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-keyword-density-guide.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-keyword-density-guide.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-keyword-density-guide.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-meta-title-description-length.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-meta-title-description-length.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-meta-title-description-length.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-sentence-flow-rhythm.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-flow-rhythm.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-flow-rhythm.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-flow-rhythm.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-flow-rhythm.html?lang=fr"/>
@@ -149,25 +156,26 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-sentence-variety.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-variety.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-sentence-variety.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-social-media-character-limits.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-social-media-character-limits.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-social-media-character-limits.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-speech-writing-timing.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-speech-writing-timing.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog-speech-writing-timing.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog-speech-writing-timing.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog-speech-writing-timing.html?lang=fr"/>
@@ -177,17 +185,18 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog-words-vs-characters.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog-words-vs-characters.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://burrell001-max.github.io/WordCounterPro/blog-words-vs-characters.html"/>
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/blog.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/blog.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/blog.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/blog.html?lang=fr"/>
@@ -197,9 +206,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/case-converter.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/case-converter.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/case-converter.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/case-converter.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/case-converter.html?lang=fr"/>
@@ -209,9 +219,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/character-limits-for-social-media-and-ads.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/character-limits-for-social-media-and-ads.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/character-limits-for-social-media-and-ads.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/character-limits-for-social-media-and-ads.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/character-limits-for-social-media-and-ads.html?lang=fr"/>
@@ -221,9 +232,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/contact.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/contact.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/contact.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/contact.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/contact.html?lang=fr"/>
@@ -233,9 +245,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/cut-a-draft-to-a-word-limit.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/cut-a-draft-to-a-word-limit.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/cut-a-draft-to-a-word-limit.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/cut-a-draft-to-a-word-limit.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/cut-a-draft-to-a-word-limit.html?lang=fr"/>
@@ -245,9 +258,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/editing-checklist-for-any-draft.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/editing-checklist-for-any-draft.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/editing-checklist-for-any-draft.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/editing-checklist-for-any-draft.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/editing-checklist-for-any-draft.html?lang=fr"/>
@@ -257,9 +271,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/essay-and-college-application-word-limits.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/essay-and-college-application-word-limits.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/essay-and-college-application-word-limits.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/essay-and-college-application-word-limits.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/essay-and-college-application-word-limits.html?lang=fr"/>
@@ -269,9 +284,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/flow-score-and-sentence-rhythm.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/flow-score-and-sentence-rhythm.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/flow-score-and-sentence-rhythm.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/flow-score-and-sentence-rhythm.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/flow-score-and-sentence-rhythm.html?lang=fr"/>
@@ -281,9 +297,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/goal-tracker.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/goal-tracker.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/goal-tracker.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/goal-tracker.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/goal-tracker.html?lang=fr"/>
@@ -293,9 +310,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/how-to-write-a-500-word-article.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/how-to-write-a-500-word-article.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/how-to-write-a-500-word-article.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/how-to-write-a-500-word-article.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/how-to-write-a-500-word-article.html?lang=fr"/>
@@ -305,9 +323,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/?lang=fr"/>
@@ -317,9 +336,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/keyword-density-analyzer.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/keyword-density-analyzer.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/keyword-density-analyzer.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/keyword-density-analyzer.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/keyword-density-analyzer.html?lang=fr"/>
@@ -329,9 +349,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/manuscript-length-converter.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/manuscript-length-converter.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/manuscript-length-converter.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/manuscript-length-converter.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/manuscript-length-converter.html?lang=fr"/>
@@ -341,9 +362,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/privacy.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/privacy.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/privacy.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/privacy.html?lang=fr"/>
@@ -353,9 +375,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/readability-score-calculator.html?lang=fr"/>
@@ -365,9 +388,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/reading-time-speaking-time-and-handwriting-time.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/reading-time-speaking-time-and-handwriting-time.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/reading-time-speaking-time-and-handwriting-time.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/reading-time-speaking-time-and-handwriting-time.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/reading-time-speaking-time-and-handwriting-time.html?lang=fr"/>
@@ -377,9 +401,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/seo-title-and-meta-description-lengths.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/seo-title-and-meta-description-lengths.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/seo-title-and-meta-description-lengths.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/seo-title-and-meta-description-lengths.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/seo-title-and-meta-description-lengths.html?lang=fr"/>
@@ -389,9 +414,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/sitemap.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/sitemap.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/sitemap.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/sitemap.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/sitemap.html?lang=fr"/>
@@ -401,9 +427,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/syllable-counter.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/syllable-counter.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/syllable-counter.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/syllable-counter.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/syllable-counter.html?lang=fr"/>
@@ -413,9 +440,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/syllables-characters-and-word-counts.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/syllables-characters-and-word-counts.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/syllables-characters-and-word-counts.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/syllables-characters-and-word-counts.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/syllables-characters-and-word-counts.html?lang=fr"/>
@@ -425,9 +453,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/terms.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/terms.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/terms.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/terms.html?lang=fr"/>
@@ -437,9 +466,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/text-cleaner.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/text-cleaner.html?lang=fr"/>
@@ -449,9 +479,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/tools.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/tools.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/tools.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/tools.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/tools.html?lang=fr"/>
@@ -461,9 +492,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/voice-proofreader.html?lang=fr"/>
@@ -473,9 +505,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/word-and-character-limits-cheat-sheet.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/word-and-character-limits-cheat-sheet.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/word-and-character-limits-cheat-sheet.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/word-and-character-limits-cheat-sheet.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/word-and-character-limits-cheat-sheet.html?lang=fr"/>
@@ -485,9 +518,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/word-count-in-google-docs-word-and-pages.html?lang=fr"/>
@@ -497,9 +531,10 @@
   </url>
   <url>
     <loc>https://burrell001-max.github.io/WordCounterPro/writing-for-the-web.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://burrell001-max.github.io/WordCounterPro/writing-for-the-web.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://burrell001-max.github.io/WordCounterPro/writing-for-the-web.html?lang=de"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://burrell001-max.github.io/WordCounterPro/writing-for-the-web.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://burrell001-max.github.io/WordCounterPro/writing-for-the-web.html?lang=fr"/>

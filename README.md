@@ -56,14 +56,20 @@ Run from the repository root:
 After editing English anywhere, run `normalize.py` (new pages only), then
 `i18n_build.py`, then `build_indexes.py` and `build_sitemap.py`.
 
+`build_sitemap.py` dates each page from its last git commit, or from the file
+date when the page has uncommitted edits. Run it once more after a commit so
+the sitemap picks up the new commit dates, and commit the result if it changed.
+
 ## Deployment
 
-GitHub Pages serves the repository root on `main`. The canonical origin is
-`https://burrell001-max.github.io/WordCounterPro/`. If a custom domain is
-added later, change `BASE` in `tools/build_sitemap.py`,
-`tools/build_indexes.py`, every `<link rel="canonical">`, the `og:url` tags,
-`robots.txt` and the JSON-LD URLs together — `check_site.py` fails until the
-canonicals point at the live origin.
+GitHub Pages serves the repository root of `main` as the project site
+`https://burrell001-max.github.io/WordCounterPro/`. That URL is the canonical
+origin used by every canonical link, `og:url`, JSON-LD block and the sitemap.
+
+If the repository is renamed or moved to its own domain, change `BASE` in
+`tools/build_sitemap.py`, `tools/build_indexes.py` and `tools/check_site.py`,
+then rerun them; `check_site.py` fails until every canonical points at the
+new origin.
 
 ### IndexNow
 

@@ -11,11 +11,16 @@ article's own metadata, so the index cannot drift from the articles.
 import argparse
 import html
 import json
+import math
 import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_sitemap  # noqa: E402 - same folder, adds the hreflang block
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Canonical site origin. Keep in step with tools/build_sitemap.py.
 BASE = 'https://burrell001-max.github.io/WordCounterPro/'
 
 TOOLS = [
@@ -82,6 +87,7 @@ HEAD = '''<!DOCTYPE html>
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="canonical" href="{canonical}">
+{alternates}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Ctext x='32' y='45' font-size='34' font-weight='700' text-anchor='middle' fill='%23f2a900' font-family='Georgia,serif'%3EW%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#14213d">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -116,9 +122,29 @@ def write(path, text):
         handle.write(text)
 
 
+def head_alternates(name):
+    """The hreflang block for a generated page, from the same source as the sitemap."""
+    return build_sitemap.alternate_block(name, build_sitemap.available_languages(name[:-5]))
+
+
 def text_of(fragment):
     fragment = re.sub(r'<[^>]+>', '', fragment)
     return re.sub(r'\s+', ' ', html.unescape(fragment)).strip()
+
+
+# Reading time, in whole minutes, at the speed the word counter uses.
+WPM = 238
+
+
+def reading_minutes(source):
+    """Visible words in the article, divided by the site's 238 words per minute."""
+    body = re.search(r'<article\b.*?</article>', source, re.S)
+    fragment = body.group(0) if body else source.split('<main', 1)[-1]
+    fragment = re.sub(r'<p class="meta">.*?</p>', ' ', fragment, flags=re.S)
+    fragment = re.sub(r'<section class="card prose" style="margin-top:18px">.*?</section>', ' ',
+                      fragment, flags=re.S)
+    count = len([word for word in text_of(fragment).split() if re.search(r'\w', word)])
+    return max(1, int(math.ceil(count / float(WPM))))
 
 
 def articles():
@@ -134,7 +160,8 @@ def articles():
         date = re.search(r'"datePublished":\s*"([\d-]+)"', source) or re.search(r'Published (\w+ \d{1,2}, \d{4})', source)
         if not title_match:
             continue
-        reading = re.search(r'(\d+)\s*min read', source)
+        reading = re.search(r'<p class="(?:byline|meta)">(?:(?!</p>).)*?(\d+)\s*min read</p>',
+                            source, re.S)
         date_value = date.group(1) if date else '2026-11-13'
         if len(date_value) > 10:
             import datetime as _dt
@@ -147,7 +174,7 @@ def articles():
             'title': text_of(title_match.group(1)),
             'description': text_of(desc.group(1)) if desc else '',
             'date': date_value,
-            'minutes': reading.group(1) if reading else '8',
+            'minutes': reading.group(1) if reading else str(reading_minutes(source)),
         })
     out.sort(key=lambda item: (item['date'], item['file']), reverse=True)
     return out
@@ -185,7 +212,8 @@ def blog_page():
     ]
     blocks = '\n'.join('<script type="application/ld+json">%s</script>' % json.dumps(block)
                        for block in jsonld)
-    return HEAD.format(title=title, description=description, canonical=canonical, jsonld=blocks) + '''
+    return HEAD.format(title=title, description=description, canonical=canonical,
+                       alternates=head_alternates('blog.html'), jsonld=blocks) + '''
 <body>
 <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
 ''' + NAV + '''
@@ -225,16 +253,31 @@ def tools_page():
          "name": title, "url": canonical, "description": description, "inLanguage": "en"},
         {"@context": "https://schema.org", "@type": "ItemList",
          "itemListElement": [
-             {"@type": "ListItem", "position": index + 1, "url": BASE + href, "name": name}
+             {"@type": "ListItem", "position": index + 1,
+              "url": BASE if href == 'index.html' else BASE + href, "name": name}
              for index, (href, name, _) in enumerate(TOOLS)]},
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
          "itemListElement": [
              {"@type": "ListItem", "position": 1, "name": "WordCounterPro", "item": BASE},
              {"@type": "ListItem", "position": 2, "name": "All tools", "item": canonical}]},
+        {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en",
+         "mainEntity": [
+             {"@type": "Question", "name": "Are these tools free?",
+              "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account, no trial and no payment. The site is funded by advertising, which never reads your text."}},
+             {"@type": "Question", "name": "Is my text uploaded or stored?",
+              "acceptedAnswer": {"@type": "Answer", "text": "No. Every tool runs in your browser. Only the main word counter can save documents, and only in your browser's local storage, on your device."}},
+             {"@type": "Question", "name": "Which tool should I use to check a word limit?",
+              "acceptedAnswer": {"@type": "Answer", "text": "The word counter for words and characters, or the manuscript length converter when you need pages, reading time or speaking time from a word count."}},
+             {"@type": "Question", "name": "Why do two counters disagree about the same text?",
+              "acceptedAnswer": {"@type": "Answer", "text": "There is no official definition of a word. Hyphenated terms, apostrophes, numbers and emoji are handled differently by different tools. When a submission system gives you a number, trust that system."}},
+             {"@type": "Question", "name": "Do the tools work on a phone?",
+              "acceptedAnswer": {"@type": "Answer", "text": "Yes, every page is responsive. Reading aloud and voice typing depend on the browser; Chrome, Edge and Safari support them, and Firefox does not support speech recognition."}}
+         ]},
     ]
     blocks = '\n'.join('<script type="application/ld+json">%s</script>' % json.dumps(block)
                        for block in jsonld)
-    return HEAD.format(title=title, description=description, canonical=canonical, jsonld=blocks) + '''
+    return HEAD.format(title=title, description=description, canonical=canonical,
+                       alternates=head_alternates('tools.html'), jsonld=blocks) + '''
 <body>
 <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
 ''' + NAV + '''
@@ -256,6 +299,24 @@ def tools_page():
     <p class="meta">Platforms change these numbers from time to time, so check the current rules before you publish.</p>
     <h2>Which tool should I use?</h2>
     <p>For a quick count, use the <a href="index.html">word counter</a>. To check whether a page repeats one phrase too often, use the <a href="keyword-density-analyzer.html">keyword density analyzer</a>. To see whether the writing is too dense for its audience, use the <a href="readability-score-calculator.html">readability calculator</a>. Catch accidental capitals and stray formatting first with the <a href="text-cleaner.html">text cleaner</a> and the <a href="case-converter.html">case converter</a>.</p>
+    <h3>A sensible order to use them</h3>
+    <p>The tools work better in a sequence than one at a time. Clean the text first with the <a href="text-cleaner.html">text cleaner</a>: stray line breaks and doubled spaces inflate the character count and make every figure after it look worse than it is. Fix capitals next with the <a href="case-converter.html">case converter</a>, because a heading typed in capitals changes how the page reads and how a syllable count comes out. Only then measure — the <a href="index.html">word counter</a> for length and reading time, the <a href="readability-score-calculator.html">readability calculator</a> for grade level, the <a href="keyword-density-analyzer.html">keyword density analyzer</a> for repetition. Finish with the <a href="voice-proofreader.html">voice proofreader</a>, which catches the missing word that no count will ever find.</p>
+    <h3>Which number each tool gives you</h3>
+    <p>Three different numbers get used as if they were the same thing. A word count answers “will this fit the brief?”. A character count answers “will this fit the box?”. A syllable count answers “how hard is this to read?”. A page can pass the first, fail the second and still be perfectly clear, so check the number the limit actually enforces rather than the one that is easiest to find.</p>
+    <h2>What every tool has in common</h2>
+    <p>Every page on this site is a single HTML file with a little JavaScript behind it. There is no account, no upload and no server doing the work, so the tools behave the same on a locked-down work laptop as on a phone. Nothing you paste is stored unless you use auto-save in the main counter, and that storage is your own browser’s local storage on your own device. The counts are estimates in the sense that every count is: “don’t” can be one word or two depending on the tool, and syllable counts vary with accent.</p>
+    <p>The goal is not to hit a score. It is to answer one specific question about one specific draft — how long is this, how readable is this, how repetitive is this — and then get back to writing.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>Are these tools free?</h3>
+    <p>Yes. There is no account, no trial and no payment. The site is funded by advertising, which never reads your text.</p>
+    <h3>Is my text uploaded or stored?</h3>
+    <p>No. Every tool runs in your browser. Only the main word counter can save documents, and only in your browser’s local storage, on your device.</p>
+    <h3>Which tool should I use to check a word limit?</h3>
+    <p>The <a href="index.html">word counter</a> for words and characters, or the <a href="manuscript-length-converter.html">manuscript length converter</a> when you need pages, reading time or speaking time from a word count.</p>
+    <h3>Why do two counters disagree about the same text?</h3>
+    <p>There is no official definition of a word. Hyphenated terms, apostrophes, numbers and emoji are handled differently by different tools. When a submission system gives you a number, trust that system.</p>
+    <h3>Do the tools work on a phone?</h3>
+    <p>Yes, every page is responsive. Reading aloud and voice typing depend on the browser: Chrome, Edge and Safari support them, and Firefox does not support speech recognition.</p>
   </section>
 </main>
 
@@ -294,7 +355,8 @@ def sitemap_page():
              {"@type": "ListItem", "position": 2, "name": "Sitemap", "item": canonical}]},
     ]
     blocks = '\n'.join('<script type="application/ld+json">%s</script>' % json.dumps(block) for block in jsonld)
-    return HEAD.format(title=title, description=description, canonical=canonical, jsonld=blocks) + """
+    return HEAD.format(title=title, description=description, canonical=canonical,
+                       alternates=head_alternates('sitemap.html'), jsonld=blocks) + """
 <body>
 <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
 """ + NAV + """
