@@ -1,5 +1,1 @@
-# Google AdSense ownership record.
-# Replace the line below with the exact line from AdSense > Sites > ads.txt,
-# then delete these comment lines. Until then no ads are served, because
-# assets/site.js has no adsenseClient set.
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-5783852883880667, DIRECT, f08c47fec0942fa0

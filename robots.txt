@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /footer-snippet.html
 
 Sitemap: https://burrell001-max.github.io/WordCounterPro/sitemap.xml
