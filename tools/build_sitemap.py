@@ -26,7 +26,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # tools/build_indexes.py and tools/check_site.py, when the domain changes.
 BASE = 'https://burrell001-max.github.io/WordCounterPro/'
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
-SKIP = {'footer-snippet.html', '404.html'}
+# Not pages: 404 is noindex, the footer is an include, and the google*.html
+# file only proves site ownership to Search Console.
+SKIP = {'footer-snippet.html', '404.html', 'google5f62a93b2eadaffd.html'}
 
 TOOL_PAGES = {
     'keyword-density-analyzer.html',

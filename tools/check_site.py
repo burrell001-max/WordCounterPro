@@ -26,7 +26,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
 # Canonical site origin. Keep in step with tools/build_sitemap.py.
 BASE = 'https://burrell001-max.github.io/WordCounterPro/'
-SKIP = {'footer-snippet.html'}
+# Not pages: the footer is an include, and the google*.html file only proves
+# site ownership to Search Console.
+SKIP = {'footer-snippet.html', 'google5f62a93b2eadaffd.html'}
 # Analytics tag every published page must carry. Keep in step with the pages
 # and with the HEAD template in tools/build_indexes.py.
 GOATCOUNTER_SITE = 'https://wordcounterpro.goatcounter.com/count'
@@ -137,6 +139,8 @@ def check_meta():
         source = read(os.path.join(ROOT, name))
         title = re.search(r'<title>(.*?)</title>', source, re.S)
         description = re.search(r'<meta name="description" content="(.*?)"', source, re.S)
+        og_description = re.search(r'<meta property="og:description" content="(.*?)"', source, re.S)
+        twitter_description = re.search(r'<meta name="twitter:description" content="(.*?)"', source, re.S)
         canonical = re.search(r'<link rel="canonical" href="([^"]+)"', source)
         expected = BASE if name == 'index.html' else BASE + name
         if not canonical:
@@ -156,11 +160,17 @@ def check_meta():
             problem(name, 'no meta description')
         else:
             value = description.group(1).strip()
-            if not 50 <= len(value) <= 180:
-                problem(name, 'description length %d outside 50-180' % len(value))
+            if not 120 <= len(value) <= 160:
+                problem(name, 'description length %d outside 120-160' % len(value))
             if value in descriptions:
                 problem(name, 'description duplicates %s' % descriptions[value])
             descriptions.setdefault(value, name)
+            for label, match in (('og:description', og_description),
+                                 ('twitter:description', twitter_description)):
+                if not match:
+                    problem(name, 'no %s' % label)
+                elif match.group(1).strip() != value:
+                    problem(name, '%s does not match meta description' % label)
 
 
 def check_packs():
