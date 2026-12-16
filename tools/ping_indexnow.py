@@ -60,6 +60,20 @@ def normalise_url(value):
     return value
 
 
+def require_host(urls, source):
+    wrong = []
+    for url in urls:
+        parts = urllib.parse.urlsplit(url)
+        if parts.scheme.lower() not in ('http', 'https') or parts.netloc.lower() != HOST:
+            wrong.append(url)
+    if wrong:
+        shown = '\n'.join('  ' + url for url in wrong[:10])
+        more = '\n  ... and %d more' % (len(wrong) - 10) if len(wrong) > 10 else ''
+        sys.exit('%s has %d URL(s) that are not on %s:\n%s%s\n' 
+                 'Nothing was sent. Update %s to https://%s/... first.'
+                 % (source, len(wrong), HOST, shown, more, source, HOST))
+
+
 def unique(urls):
     out = []
     seen = set()
@@ -83,6 +97,7 @@ def main():
         locations = [normalise_url(value) for value in args.urls]
     else:
         locations = [value.strip() for value in sitemap_urls()]
+        require_host(locations, 'sitemap.xml')
     locations = unique(locations)
     if not locations:
         sys.exit('no URLs to submit')
