@@ -24,9 +24,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Canonical site origin. Change this one line, plus BASE in
 # tools/build_indexes.py and tools/check_site.py, when the domain changes.
-BASE = 'https://burrell001-max.github.io/WordCounterPro/'
+BASE = 'https://wordcounterpro.work/'
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
-SKIP = {'footer-snippet.html', '404.html'}
+SKIP = {'footer-snippet.html', '404.html', 'google5f62a93b2eadaffd.html'}
 
 TOOL_PAGES = {
     'keyword-density-analyzer.html',

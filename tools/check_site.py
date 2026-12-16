@@ -25,8 +25,8 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
 # Canonical site origin. Keep in step with tools/build_sitemap.py.
-BASE = 'https://burrell001-max.github.io/WordCounterPro/'
-SKIP = {'footer-snippet.html'}
+BASE = 'https://wordcounterpro.work/'
+SKIP = {'footer-snippet.html', 'google5f62a93b2eadaffd.html'}
 # Analytics tag every published page must carry. Keep in step with the pages
 # and with the HEAD template in tools/build_indexes.py.
 GOATCOUNTER_SITE = 'https://wordcounterpro.goatcounter.com/count'

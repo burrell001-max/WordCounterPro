@@ -17,7 +17,7 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HOST = 'burrell001-max.github.io'
+HOST = 'wordcounterpro.work'
 ENDPOINT = 'https://api.indexnow.org/indexnow'
 
 
@@ -46,7 +46,7 @@ def main():
     payload = {
         'host': HOST,
         'key': site_key,
-        'keyLocation': 'https://%s/WordCounterPro/%s.txt' % (HOST, site_key),
+        'keyLocation': 'https://%s/%s.txt' % (HOST, site_key),
         'urlList': locations,
     }
     print('submitting %d URL(s) with key %s' % (len(locations), site_key))
