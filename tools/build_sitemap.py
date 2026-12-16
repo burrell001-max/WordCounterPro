@@ -24,7 +24,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Canonical site origin. Change this one line, plus BASE in
 # tools/build_indexes.py and tools/check_site.py, when the domain changes.
-BASE = 'https://burrell001-max.github.io/WordCounterPro/'
+BASE = 'https://wordcounterpro.work/'
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
 # Not pages: 404 is noindex, the footer is an include, and the google*.html
 # file only proves site ownership to Search Console.

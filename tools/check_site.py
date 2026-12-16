@@ -25,7 +25,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
 # Canonical site origin. Keep in step with tools/build_sitemap.py.
-BASE = 'https://burrell001-max.github.io/WordCounterPro/'
+BASE = 'https://wordcounterpro.work/'
 # Not pages: the footer is an include, and the google*.html file only proves
 # site ownership to Search Console.
 SKIP = {'footer-snippet.html', 'google5f62a93b2eadaffd.html'}

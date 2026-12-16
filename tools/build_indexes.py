@@ -21,7 +21,7 @@ import build_sitemap  # noqa: E402 - same folder, adds the hreflang block
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Canonical site origin. Keep in step with tools/build_sitemap.py.
-BASE = 'https://burrell001-max.github.io/WordCounterPro/'
+BASE = 'https://wordcounterpro.work/'
 
 TOOLS = [
     ('index.html', 'Word Counter & Character Counter',

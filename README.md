@@ -1,7 +1,7 @@
 # WordCounterPro
 
 A free, private word counter and writing toolkit at
-[burrell001-max.github.io/WordCounterPro](https://burrell001-max.github.io/WordCounterPro/).
+[wordcounterpro.work](https://wordcounterpro.work/).
 Plain HTML, CSS and JavaScript: no build step, no backend, no database, no
 accounts. Everything runs in the visitor's browser.
 
@@ -63,14 +63,14 @@ the sitemap picks up the new commit dates, and commit the result if it changed.
 
 ## Deployment
 
-GitHub Pages serves the repository root of `main` as the project site
-`https://burrell001-max.github.io/WordCounterPro/`. That URL is the canonical
+GitHub Pages serves the repository root of `main` at the custom domain
+`https://wordcounterpro.work/` (set in `CNAME`). That URL is the canonical
 origin used by every canonical link, `og:url`, JSON-LD block and the sitemap.
 
-If the repository is renamed or moved to its own domain, change `BASE` in
-`tools/build_sitemap.py`, `tools/build_indexes.py` and `tools/check_site.py`,
-then rerun them; `check_site.py` fails until every canonical points at the
-new origin.
+If the domain changes, change `BASE` in `tools/build_sitemap.py`,
+`tools/build_indexes.py` and `tools/check_site.py` (and `HOST` in
+`tools/ping_indexnow.py`), update `CNAME`, then rerun them; `check_site.py`
+fails until every canonical points at the new origin.
 
 ### IndexNow
 
@@ -102,11 +102,10 @@ and other participating engines), then let the sitemap and last-modified
 dates do the rest.
 ### Search Console / Bing Webmaster Tools
 
-1. Verify the property: `https://burrell001-max.github.io/WordCounterPro/`.
-   Both services accept the HTML file or DNS method; a GitHub Pages project
-   site can also be verified by the URL-prefix method plus a meta tag on
-   `index.html`.
-2. Submit `https://burrell001-max.github.io/WordCounterPro/sitemap.xml`.
+1. Verify the property: `https://wordcounterpro.work/`.
+   Both services accept the HTML file or DNS method; the
+   `google5f62a93b2eadaffd.html` file at the root covers the HTML-file method.
+2. Submit `https://wordcounterpro.work/sitemap.xml`.
 3. Use URL inspection to request indexing for the home page and each new
    tool page.
 
