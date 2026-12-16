@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Temps de lecture, de parole et d'écriture – WordCounterPro",
-  "description": "Comment les temps de lecture, de parole et d'écriture sont estimés à partir d'un nombre de mots et comment les ajuster pour vous.",
+  "description": "Découvrez comment les temps de lecture, de parole et d'écriture manuscrite sont estimés à partir d'un nombre de mots, avec des vitesses typiques, des exemples concrets et comment les ajuster dans les paramètres.",
   "ogTitle": "Combien de temps cela prendra-t-il? Temps de lecture, de parole et d'écriture – WordCounterPro",
-  "ogDescription": "Comment les temps de lecture, de parole et d'écriture sont estimés à partir d'un nombre de mots et comment les ajuster pour vous."
+  "ogDescription": "Découvrez comment les temps de lecture, de parole et d'écriture manuscrite sont estimés à partir d'un nombre de mots, avec des vitesses typiques, des exemples concrets et comment les ajuster dans les paramètres.",
+  "twitterDescription": "Découvrez comment les temps de lecture, de parole et d'écriture manuscrite sont estimés à partir d'un nombre de mots, avec des vitesses typiques, des exemples concrets et comment les ajuster dans les paramètres."
  },
  "sections": [
   {

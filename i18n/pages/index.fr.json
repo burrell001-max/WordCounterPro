@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Compteur de mots et compteur de caractères – WordCounterPro",
-  "description": "Compteur de mots et compteur de caractères en ligne gratuit. Comptez les mots, les caractères, les phrases et les paragraphes au fur et à mesure que vous tapez, avec le temps de lecture, la densité des mots clés, les objectifs et le Flow Score.",
+  "description": "Collez du texte pour compter les mots, les caractères, les phrases et les paragraphes, vérifier le temps de lecture, rechercher les mots répétés, fixer des objectifs et améliorer le flux des phrases au fur et à mesure que vous écrivez.",
   "ogTitle": "Compteur de mots et compteur de caractères – WordCounterPro",
-  "ogDescription": "Compteur de mots et compteur de caractères en ligne gratuit. Comptez les mots, les caractères, les phrases et les paragraphes au fur et à mesure que vous tapez, avec le temps de lecture, la densité des mots clés, les objectifs et le Flow Score."
+  "ogDescription": "Collez du texte pour compter les mots, les caractères, les phrases et les paragraphes, vérifier le temps de lecture, rechercher les mots répétés, fixer des objectifs et améliorer le flux des phrases au fur et à mesure que vous écrivez.",
+  "twitterDescription": "Collez du texte pour compter les mots, les caractères, les phrases et les paragraphes, vérifier le temps de lecture, rechercher les mots répétés, fixer des objectifs et améliorer le flux des phrases au fur et à mesure que vous écrivez."
  },
  "sections": [
   {

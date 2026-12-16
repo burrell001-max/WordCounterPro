@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Contacto WordCounterPro",
-  "description": "Póngase en contacto con WordCounterPro si tiene alguna pregunta o sugerencia, o informe un error.",
+  "description": "Póngase en contacto con WordCounterPro por correo electrónico o mediante el formulario de contacto para hacer una pregunta, sugerir una herramienta o informar un error. Lea qué incluir y qué omitir.",
   "ogTitle": "Contacto WordCounterPro",
-  "ogDescription": "Póngase en contacto con WordCounterPro si tiene alguna pregunta o sugerencia, o informe un error."
+  "ogDescription": "Póngase en contacto con WordCounterPro por correo electrónico o mediante el formulario de contacto para hacer una pregunta, sugerir una herramienta o informar un error. Lea qué incluir y qué omitir.",
+  "twitterDescription": "Póngase en contacto con WordCounterPro por correo electrónico o mediante el formulario de contacto para hacer una pregunta, sugerir una herramienta o informar un error. Lea qué incluir y qué omitir."
  },
  "sections": [
   {

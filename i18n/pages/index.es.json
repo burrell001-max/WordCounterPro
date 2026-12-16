@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Contador de palabras y contador de caracteres – WordCounterPro",
-  "description": "Contador de palabras y contador de caracteres online gratuito. Cuente palabras, caracteres, oraciones y párrafos a medida que escribe, con tiempo de lectura, densidad de palabras clave, objetivos y puntuación de flujo.",
+  "description": "Pegue texto para contar palabras, caracteres, oraciones y párrafos, verifique el tiempo de lectura, encuentre palabras repetidas, establezca objetivos y mejore el flujo de las oraciones mientras escribe.",
   "ogTitle": "Contador de palabras y contador de caracteres – WordCounterPro",
-  "ogDescription": "Contador de palabras y contador de caracteres online gratuito. Cuente palabras, caracteres, oraciones y párrafos a medida que escribe, con tiempo de lectura, densidad de palabras clave, objetivos y puntuación de flujo."
+  "ogDescription": "Pegue texto para contar palabras, caracteres, oraciones y párrafos, verifique el tiempo de lectura, encuentre palabras repetidas, establezca objetivos y mejore el flujo de las oraciones mientras escribe.",
+  "twitterDescription": "Pegue texto para contar palabras, caracteres, oraciones y párrafos, verifique el tiempo de lectura, encuentre palabras repetidas, establezca objetivos y mejore el flujo de las oraciones mientras escribe."
  },
  "sections": [
   {

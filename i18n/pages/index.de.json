@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Wortzähler und Zeichenzähler – WordCounterPro",
-  "description": "Kostenloser Online-Wortzähler und Zeichenzähler. Zählen Sie während der Eingabe Wörter, Zeichen, Sätze und Absätze mit Lesezeit, Keyword-Dichte, Zielen und Flow Score.",
+  "description": "Fügen Sie Text ein, um Wörter, Zeichen, Sätze und Absätze zu zählen, die Lesezeit zu überprüfen, wiederholte Wörter zu finden, Ziele zu setzen und den Satzfluss beim Schreiben zu verbessern.",
   "ogTitle": "Wortzähler und Zeichenzähler – WordCounterPro",
-  "ogDescription": "Kostenloser Online-Wortzähler und Zeichenzähler. Zählen Sie während der Eingabe Wörter, Zeichen, Sätze und Absätze mit Lesezeit, Keyword-Dichte, Zielen und Flow Score."
+  "ogDescription": "Fügen Sie Text ein, um Wörter, Zeichen, Sätze und Absätze zu zählen, die Lesezeit zu überprüfen, wiederholte Wörter zu finden, Ziele zu setzen und den Satzfluss beim Schreiben zu verbessern.",
+  "twitterDescription": "Fügen Sie Text ein, um Wörter, Zeichen, Sätze und Absätze zu zählen, die Lesezeit zu überprüfen, wiederholte Wörter zu finden, Ziele zu setzen und den Satzfluss beim Schreiben zu verbessern."
  },
  "sections": [
   {

@@ -2,9 +2,10 @@
  "v": 1,
  "meta": {
   "title": "Contacter WordCounterPro",
-  "description": "Contactez WordCounterPro avec une question ou une suggestion, ou signalez un bug.",
+  "description": "Contactez WordCounterPro par email ou via le formulaire de contact pour poser une question, suggérer un outil ou signaler un bug. Lisez ce qu’il faut inclure et ce qu’il faut laisser de côté.",
   "ogTitle": "Contacter WordCounterPro",
-  "ogDescription": "Contactez WordCounterPro avec une question ou une suggestion, ou signalez un bug."
+  "ogDescription": "Contactez WordCounterPro par email ou via le formulaire de contact pour poser une question, suggérer un outil ou signaler un bug. Lisez ce qu’il faut inclure et ce qu’il faut laisser de côté.",
+  "twitterDescription": "Contactez WordCounterPro par email ou via le formulaire de contact pour poser une question, suggérer un outil ou signaler un bug. Lisez ce qu’il faut inclure et ce qu’il faut laisser de côté."
  },
  "sections": [
   {
