@@ -1,7 +1,7 @@
 /* ==== EDIT THESE FOUR VALUES BEFORE YOU PUBLISH ==== */
 window.SITE = {
   name: 'WordCounterPro',
-  email: 'WordCounterPro@outlook.com',      // shown on Contact/Privacy pages; also receives mailto messages
+  email: 'info@wordcounterpro.work',      // shown on Contact/Privacy pages; also receives mailto messages
   formEndpoint: '',                     // optional: a Formspree/Basin URL. Leave '' to use the visitor's email app
   adsenseClient: '',                    // e.g. 'ca-pub-1234567890123456' (leave '' until AdSense approves you)
   adSlots: { inarticle: '', sidebar: '' } // ad unit IDs from AdSense (numbers as text)

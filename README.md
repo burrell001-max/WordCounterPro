@@ -103,7 +103,7 @@ dates do the rest.
 ```js
 window.SITE = {
   name: 'WordCounterPro',
-  email: 'WordCounterPro@outlook.com',
+  email: 'info@wordcounterpro.work',
   formEndpoint: '',
   adsenseClient: '',
   adSlots: { inarticle: '', sidebar: '' }
