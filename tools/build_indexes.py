@@ -82,12 +82,6 @@ FOOTER = '''<footer data-i18n-region="footer"><div>
 HEAD = '''<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5SLD3JFK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){{dataLayer.push(arguments);}}
-  gtag('js', new Date());
-</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -115,8 +109,6 @@ HEAD = '''<!DOCTYPE html>
 {jsonld}
 <script data-goatcounter="https://wordcounterpro.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667"
-     crossorigin="anonymous"></script>
 </head>'''
 
 
@@ -251,8 +243,8 @@ def blog_page():
 def tools_page():
     canonical = BASE + 'tools.html'
     title = 'All Free Writing Tools – WordCounterPro'
-    description = ('Word counter, keyword density analyzer, readability calculator, syllable counter, '
-                   'case converter, text cleaner, goal tracker and voice proofreader. Free and private.')
+    description = ('Browse free WordCounterPro tools: word and character counter, keyword density, '
+                   'readability, syllables, manuscript length, case, cleaning, goals and voice.')
     items = '\n'.join(
         '    <a href="%s"><strong>%s</strong><span>%s</span></a>' % (href, html.escape(name), html.escape(desc))
         for href, name, desc in TOOLS)

@@ -127,6 +127,10 @@ details p{margin:8px 0 0}
 .adslot{display:none;margin:22px 0;text-align:center;min-height:100px}
 .adslot.live{display:block}
 .adslot small{display:block;margin:0 0 8px;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+/* Homepage sidebar slot carries the Adsterra 300x250 banner: visible, centered,
+   22px of space above and below, and no placeholder border while it loads. */
+.adslot[data-slot="sidebar"]{display:block;width:100%;max-width:300px;margin:22px auto;padding:0;border:0;background:none;box-shadow:none;text-align:center;min-height:0}
+.adslot[data-slot="sidebar"] iframe{display:block;margin:0 auto;border:0}
 
 /* forms */
 .form{display:grid;gap:12px;max-width:560px}

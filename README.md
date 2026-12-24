@@ -48,6 +48,7 @@ Run from the repository root:
 | Command | What it proves |
 | --- | --- |
 | `python tools/check_site.py` | No placeholder domains, no broken links or anchors, one `<h1>` per page, no heading jumps, JSON-LD parses, titles/descriptions in range, canonical on the live origin, every advertised language has a pack, sitemap matches the files on disk. |
+| `python tools/check_descriptions.py` | Every page has a unique meta description of 120-160 characters, and `og:description` and `twitter:description` match it. Lists missing, short and long descriptions with counts. |
 | `python tools/build_sitemap.py --check` | `sitemap.xml`, `robots.txt` and the static `hreflang` blocks are current. |
 | `python tools/build_indexes.py --check` | `blog.html`, `tools.html` and `sitemap.html` match the pages and metadata on disk. |
 | `python tools/normalize.py` | Adds the language scripts and region markers to any new page. Idempotent. |
@@ -73,20 +74,32 @@ fails until every canonical points at the new origin.
 
 ### IndexNow
 
-`tools/ping_indexnow.py` submits the URLs in `sitemap.xml` to
-`api.indexnow.org` using the key file `<key>.txt` at the repository root.
-The key is public by design: the file proves you control the host. Run it
-after a push:
+`tools/ping_indexnow.py` submits URLs to `https://api.indexnow.org/indexnow`
+using the public key file `310300c5b0d229086f55c8fe1d5d63f1.txt` at the
+repository root, served at
+`https://wordcounterpro.work/310300c5b0d229086f55c8fe1d5d63f1.txt`.
+GitHub Pages serves the repository root, so the key file stays at the web
+root after every deploy.
+
+Run it by hand after a push:
 
 ```bash
-python tools/ping_indexnow.py
+python tools/ping_indexnow.py                     # every URL in sitemap.xml
+python tools/ping_indexnow.py --dry-run           # print the payload only
+python tools/ping_indexnow.py https://wordcounterpro.work/about.html
+python tools/ping_indexnow.py --dry-run about.html tools.html
 ```
+
+Without arguments it reads every `<loc>` in `sitemap.xml` and sends at most
+10,000 URLs per POST. Extra arguments restrict the run to those URLs (full URLs
+or paths on `wordcounterpro.work`). It prints the HTTP status for each request;
+200 and 202 mean success, and any other status exits non-zero. The key is
+public by design: the file proves you control the host.
 
 Google does not participate in IndexNow. Submit the sitemap once in Google
 Search Console and in Bing Webmaster Tools (Bing forwards IndexNow to Yahoo
 and other participating engines), then let the sitemap and last-modified
 dates do the rest.
-
 ### Search Console / Bing Webmaster Tools
 
 1. Verify the property: `https://wordcounterpro.work/`.

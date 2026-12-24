@@ -26,6 +26,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # tools/build_indexes.py and tools/check_site.py, when the domain changes.
 BASE = 'https://wordcounterpro.work/'
 PAGES_DIR = os.path.join(ROOT, 'i18n', 'pages')
+# Not pages: 404 is noindex, the footer is an include, and the google*.html
+# file only proves site ownership to Search Console.
+# Not pages: 404 is noindex, the footer is an include, and the google*.html
+# file only proves site ownership to Search Console.
 SKIP = {'footer-snippet.html', '404.html', 'google5f62a93b2eadaffd.html'}
 
 TOOL_PAGES = {
