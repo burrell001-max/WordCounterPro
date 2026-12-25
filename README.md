@@ -15,7 +15,7 @@ accounts. Everything runs in the visitor's browser.
   `syllable-counter.html`, `manuscript-length-converter.html`,
   `case-converter.html`, `text-cleaner.html`, `goal-tracker.html`,
   `voice-proofreader.html`. `tools.html` is the hub.
-- `blog.html` plus 19 `blog-*.html` / standalone article pages. The index is
+- `blog.html` plus 23 `blog-*.html` / standalone article pages. The index is
   generated from the articles' own metadata, so it cannot drift.
 - `about.html`, `contact.html`, `privacy.html`, `terms.html`, `sitemap.html`,
   `404.html`.

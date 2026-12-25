@@ -48,7 +48,7 @@
 <main data-i18n-region="main">
 <article>
 <h1>Using Flow Score to Fix Monotone Writing</h1>
-<p class="meta">By Kent Williams &middot; Published November 13, 2026 &middot; 6 min read</p>
+<p class="meta">By Kent Williams &middot; Published November 13, 2026 &middot; 7 min read</p>
 
 <p>Some writing is technically correct and still tiring to read. The grammar is fine, the words are clear, but something about it feels flat, like a drum playing one beat. Very often the cause is sentence rhythm: too many sentences of about the same length in a row. This guide explains what rhythm is, how the Flow Score in WordCounterPro measures it, what the numbers mean, and how to fix a draft that sounds monotone.</p>
 
@@ -59,12 +59,24 @@
 <h2>How Flow Score works</h2>
 <p>When you turn on Flow Score in the editor, it does three things:</p>
 <ol>
-  <li><strong>Sorts every sentence into one of six length categories:</strong> very short (1&ndash;4 words), short (5&ndash;9), medium (10&ndash;17), long (18&ndash;25), very long (26&ndash;34), and extra long (35 or more). Each category gets its own color in the preview, so you can see the pattern at a glance.</li>
-  <li><strong>Flags repeated runs.</strong> If three or more sentences in a row fall in the same category, all of them are marked as a repeated pattern.</li>
-  <li><strong>Calculates a score from 0 to 100.</strong> It measures how much your sentence lengths vary compared with their average (the standard deviation divided by the mean, scaled up), then subtracts a penalty based on how much of your text sits inside flagged runs.</li>
+  <li><strong>Sorts every sentence into one of six length categories:</strong> very short (1&ndash;5 words), short (6&ndash;10), medium (11&ndash;15), long (16&ndash;25), very long (26&ndash;35), and extra long (36 or more). Each category gets its own color in the preview, so you can see the pattern at a glance.</li>
+  <li><strong>Flags repeated runs.</strong> If three or more sentences in a row fall in the same category, all of them are marked as a repeated pattern with a wavy underline.</li>
+  <li><strong>Calculates a score from 0 to 100.</strong> Three quarters of the score comes from how evenly your sentences spread across the six bands, and one quarter from how few of your sentences sit inside flagged runs. Text that uses only one band scores 0.</li>
 </ol>
-<p>The score needs at least three sentences. The result is labeled <strong>Excellent variety</strong> at 70 or above, <strong>Fairly even rhythm</strong> from 40 to 69, and <strong>Repetitive rhythm</strong> below 40.</p>
-
+<p>The score needs at least three sentences; below that the panel shows &ldquo;Write at least 3 sentences.&rdquo; The result is labeled <strong>Varied rhythm</strong> at 75 or above, <strong>Good flow</strong> from 50 to 74, <strong>Fairly even rhythm</strong> from 25 to 49, and <strong>Repetitive rhythm</strong> below 25.</p>
+<h2>What each band does in a paragraph</h2>
+<p>A band describes length, not quality. Each one does a different job in a paragraph, which is why the mix matters more than any single sentence.</p>
+<table>
+<thead><tr><th>Band (words)</th><th>What it usually does</th><th>What goes wrong when it dominates</th></tr></thead>
+<tbody>
+<tr><td>1&ndash;5</td><td>Punctuates: a verdict, a turn, an answer.</td><td>Reads as a list of fragments and loses its force.</td></tr>
+<tr><td>6&ndash;10</td><td>States a fact plainly.</td><td>Becomes a staccato run that feels impatient.</td></tr>
+<tr><td>11&ndash;15</td><td>Carries most explanation.</td><td>Turns into a metronome, which is the commonest flat draft.</td></tr>
+<tr><td>16&ndash;25</td><td>Connects an idea to its consequence.</td><td>Drifts into a paragraph that wanted to be two sentences.</td></tr>
+<tr><td>26&ndash;35</td><td>Qualifies, compares or builds an argument in one move.</td><td>Buries the point at the end of the clause.</td></tr>
+<tr><td>36+</td><td>Rare, and memorable when it lands.</td><td>Loses the reader before the verb arrives.</td></tr>
+</tbody>
+</table>
 <h2>A worked example</h2>
 <p>Here is the same scene written two ways. First, a monotone version:</p>
 <div class="ex">
@@ -73,15 +85,15 @@
 <table>
 <thead><tr><th>Sentence</th><th>Words</th><th>Category</th></tr></thead>
 <tbody>
-<tr><td>1</td><td>11</td><td>medium</td></tr>
-<tr><td>2</td><td>12</td><td>medium</td></tr>
-<tr><td>3</td><td>12</td><td>medium</td></tr>
-<tr><td>4</td><td>13</td><td>medium</td></tr>
-<tr><td>5</td><td>13</td><td>medium</td></tr>
-<tr><td>6</td><td>12</td><td>medium</td></tr>
+<tr><td>1</td><td>11</td><td>11&ndash;15</td></tr>
+<tr><td>2</td><td>12</td><td>11&ndash;15</td></tr>
+<tr><td>3</td><td>12</td><td>11&ndash;15</td></tr>
+<tr><td>4</td><td>13</td><td>11&ndash;15</td></tr>
+<tr><td>5</td><td>13</td><td>11&ndash;15</td></tr>
+<tr><td>6</td><td>12</td><td>11&ndash;15</td></tr>
 </tbody>
 </table>
-<p>Every sentence is medium length, so all six land in a single flagged run. The sentences average 12.2 words and the standard deviation is only 0.7, which gives a variation score of 11. Then the repeat penalty (all six sentences flagged) subtracts 40, which pushes the result to the floor. <strong>Flow Score: 0%, Repetitive rhythm.</strong></p>
+<p>Every sentence sits in the 11&ndash;15 band, so all six land in a single flagged run. One band out of six means no variety, and the flagged run takes away the rest. <strong>Flow Score: 0% &mdash; Repetitive rhythm.</strong></p>
 
 <p>Now the same content with the rhythm rebuilt:</p>
 <div class="ex">
@@ -90,16 +102,25 @@
 <table>
 <thead><tr><th>Sentence</th><th>Words</th><th>Category</th></tr></thead>
 <tbody>
-<tr><td>1</td><td>5</td><td>short</td></tr>
-<tr><td>2</td><td>24</td><td>long</td></tr>
-<tr><td>3</td><td>5</td><td>short</td></tr>
-<tr><td>4</td><td>7</td><td>short</td></tr>
-<tr><td>5</td><td>28</td><td>very long</td></tr>
-<tr><td>6</td><td>4</td><td>very short</td></tr>
+<tr><td>1</td><td>5</td><td>1&ndash;5</td></tr>
+<tr><td>2</td><td>24</td><td>16&ndash;25</td></tr>
+<tr><td>3</td><td>5</td><td>1&ndash;5</td></tr>
+<tr><td>4</td><td>7</td><td>6&ndash;10</td></tr>
+<tr><td>5</td><td>28</td><td>26&ndash;35</td></tr>
+<tr><td>6</td><td>4</td><td>1&ndash;5</td></tr>
 </tbody>
 </table>
-<p>The lengths now range from 4 to 28 words, averaging 12.2 with a standard deviation of 9.9. No three neighbors share a category, so there is no repeat penalty. <strong>Flow Score: 100%, Excellent variety.</strong> The facts are identical. Only the rhythm changed.</p>
-
+<p>The lengths now range from 4 to 28 words across four of the six bands. No three neighbors share a band, so nothing is flagged. <strong>Flow Score: 77% &mdash; Varied rhythm.</strong> The facts are identical. Only the rhythm changed.</p>
+<h2>When every sentence is short</h2>
+<p>The opposite failure is just as common, and the score catches it too. Here is a paragraph of five sentences, each four or five words long:</p>
+<div class="ex">
+<p>The report was long. The report was detailed. The report covered three regions. The report included eight charts. The report ended with recommendations.</p>
+</div>
+<p>All five sit in the 1&ndash;5 band and form one flagged run. Nothing stands out, because nothing is longer than anything else.</p>
+<div class="ex">
+<p>The report ran to ninety pages and covered three regions, with eight charts and a short set of recommendations at the end. Its detail was the point. Nobody who read it needed the summary twice.</p>
+</div>
+<p>The first sentence now carries the whole inventory in 22 words (the 16&ndash;25 band), the second is five and lands as a judgement, and the third is eight. Three bands, one idea, and the emphasis sits where the writer put it.</p>
 <h2>How to fix a low Flow Score</h2>
 <ol>
   <li><strong>Break up the longest run first.</strong> Find a group of flagged sentences and change one of them. Splitting a medium sentence into two short ones, or joining two into one long one, usually fixes the run.</li>
@@ -133,13 +154,13 @@
 
 <h2>Frequently asked questions</h2>
 <h3>What is a good Flow Score?</h3>
-<p>In WordCounterPro, 70 or above is labeled excellent variety, and 40 to 69 is a fairly even rhythm. Below 40 suggests a repetitive pattern worth reviewing.</p>
+<p>In WordCounterPro, 75 or above is labeled varied rhythm, 50 to 74 is good flow, and 25 to 49 is a fairly even rhythm. Below 25 suggests a repetitive pattern worth reviewing.</p>
 <h3>Why does my score say "Write at least 3 sentences"?</h3>
 <p>Measuring variety needs a few data points. With fewer than three sentences, the tool has nothing meaningful to compare.</p>
 <h3>Does Flow Score measure grammar or quality?</h3>
 <p>No. It only looks at sentence length and patterns. It can't tell whether your sentences are accurate, clear, or well argued.</p>
 <h3>Can the score reach 100?</h3>
-<p>Yes, the score is capped at 100. Text with a wide mix of very short and very long sentences, and no repeated runs, can reach it, though that mix isn't always what you want.</p>
+<p>Yes, the score is capped at 100. Text that spreads evenly across all six bands with no flagged runs can reach it, though that mix isn't always what you want.</p>
 <h3>Are fragments and one-word sentences okay?</h3>
 <p>In moderation, yes. A short fragment can add emphasis, and Flow Score counts it as a very short sentence. Too many in a row, though, will be flagged as a repeated pattern.</p>
 </article>

@@ -76,7 +76,7 @@
   <article>
     <div class="intro">
       <h1>How Reading Time Is Calculated and Why It Varies</h1>
-      <p class="meta">By Kent Williams &middot; Published December 4, 2026 &middot; 6 min read</p>
+      <p class="meta">By Kent Williams &middot; Published December 4, 2026 &middot; 7 min read</p>
       <p>That “6 min read” line above an article looks like a measurement. It is an estimate built from two numbers, one of which you control and one of which you do not. Here is how the arithmetic works, where the usual reading speeds come from, and what the badge quietly leaves out.</p>
     </div>
 
@@ -90,9 +90,8 @@
       <p>This site uses 238 words per minute for silent reading, 150 for speaking and 20 for handwriting. All three are changeable in Settings on the <a href="index.html">word counter</a>, and the figure the estimate used is named in the tooltip beside the number, so you are never guessing which assumption produced it.</p>
 
       <h2>Where 238 words per minute comes from</h2>
-      <p><p>The number is not folklore. It comes from a review and meta-analysis of reading-rate studies by Marc Brysbaert: Brysbaert, M. (2019). How many words do we read per minute? A review and meta-analysis of reading rate. Journal of Memory and Language, 109, 104047. The review concluded that adults reading English silently average a little under 250 words per minute for non-fiction, that fiction is read somewhat faster, and that reading aloud is slower still. It also argued that the much higher figures often quoted in popular writing overstate how fast most people read.</p>
-      <p><p>Two details most summaries drop. First, an average describes a crowd: individual speeds spread widely around it, so the same page can honestly take one reader half as long as another. Second, the figures describe adults reading in their first language, on task, under ordinary conditions. Children, readers over 60 and readers working in a second language all read more slowly.</p>
-      <p>
+      <p>The number is not folklore. It comes from a review and meta-analysis of reading-rate studies by Marc Brysbaert: Brysbaert, M. (2019). How many words do we read per minute? A review and meta-analysis of reading rate. Journal of Memory and Language, 109, 104047. The review concluded that adults reading English silently average a little under 250 words per minute for non-fiction, that fiction is read somewhat faster, and that reading aloud is slower still. It also argued that the much higher figures often quoted in popular writing overstate how fast most people read.</p>
+      <p>Two details most summaries drop. First, an average describes a crowd: individual speeds spread widely around it, so the same page can honestly take one reader half as long as another. Second, the figures describe adults reading in their first language, on task, under ordinary conditions. Children, readers over 60 and readers working in a second language all read more slowly.</p>
 
       <h2>What a word count cannot see</h2>
       <p>The formula prices every word the same. That is fine for running prose and wrong for almost everything else. When you estimate time from a count, these items are invisible or mispriced:</p>
@@ -118,10 +117,16 @@
       </ol>
       <p>Never use a reading-time badge where a hard limit applies. If a form rejects text past 650 words, count the words. An estimate is a courtesy to the reader; a word count is a fact about the document.</p>
 
+      <h2 id="speaking-and-handwriting">Speaking and handwriting time</h2>
+      <p>The same division answers “how long will this take to say?” and “how long will this take to write by hand?”. The only change is the speed. Presentations usually run at 130 to 170 words per minute, so this site assumes 150. Handwriting, for copying text out, is commonly quoted at around 20 words per minute.</p>
+      <p>A worked example: a 1,850-word article takes 1,850 ÷ 238 = 7.77 minutes, or 7 minutes 46 seconds, which a badge rounds up to “8 min read”. Read aloud at 150 words per minute the same text takes 1,850 ÷ 150 = 12.33 minutes, or 12 minutes 20 seconds. Written by hand at 20 words per minute it would take 92.5 minutes, which is why nobody drafts a long article twice by hand.</p>
+      <p>Working backwards is just as useful. A five-minute speaking slot at 150 words per minute is about 750 words. A four-minute silent read at 238 words per minute is about 950 words. When a brief gives you a time rather than a length, multiply instead of dividing.</p>
+      <p>To make these figures your own, read a paragraph aloud at presentation pace, time it, and divide the words by the minutes. Do the same for a page of prose you have not read before to find your silent reading speed. Enter the three speeds in Settings on the <a href="index.html">word counter</a>; the values are saved in your own browser and apply to every estimate from then on. Re-check them when the material changes, because a technical report and a light essay are read at different speeds by the same person. For a talk, aim a little under your slot so you have room to breathe, and rehearse once with a stopwatch.</p>
+
       <h2>Where the estimate does earn its place</h2>
       <p>Reading time is most useful as a triage signal. A reader deciding what to open is asking “have I got time for this?”, and “7 min read” answers that honestly enough. Editors use it to see that a piece has drifted from 900 to 1,400 words, and anyone adapting an article into audio uses it to check a script against a runtime.</p>
       <p>It is also a good diagnostic: a page making one point should not take fifteen minutes to read. The <a href="manuscript-length-converter.html">manuscript length converter</a> will show words, pages, reading time and speaking time side by side, which makes that comparison quick.</p>
-      <p>For anything spoken rather than read, use a speaking rate instead: the arithmetic is the same but the number is smaller, and it is covered in <a href="reading-time-speaking-time-and-handwriting-time.html">reading, speaking and handwriting time</a>.</p>
+      <p>For anything spoken rather than read, use a speaking rate instead: the arithmetic is the same but the number is smaller, as the next section shows.</p>
 
       <h2>A thirty-second self-check</h2>
       <p>Take an article you have already read and time yourself on it. If you finish noticeably faster or slower than the badge predicted, that is your personal speed, not an error. Enter it in Settings and every estimate afterwards will be built on your reading rather than an average. The badge is most honest when it is measuring the person who actually has to read the page.</p>
@@ -137,7 +142,6 @@
       <h2>Keep reading</h2>
       <ul>
         <li><a href="manuscript-length-converter.html">Manuscript Length Converter</a> – words to pages, reading time and speaking time.</li>
-        <li><a href="reading-time-speaking-time-and-handwriting-time.html">Reading, speaking and handwriting time</a> – the short version, with typical speeds.</li>
         <li><a href="blog-speech-writing-timing.html">Speech writing: timing and word counts</a> – how many words a slot needs.</li>
       </ul>
     </section>

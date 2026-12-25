@@ -39,7 +39,7 @@
 <script src="assets/i18n.js"></script>
 <script src="assets/site.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Character Limits for Social Media, Ads and Search Snippets","description":"Typical character limits for X, Instagram, LinkedIn, YouTube, SMS, Google Ads, page titles and meta descriptions, how to test a limit before publishing, and a drafting workflow.","datePublished":"2026-11-20","dateModified":"2026-11-20","inLanguage":"en","author":{"@type":"Person","name":"Kent Williams","url":"https://wordcounterpro.work/about.html"},"publisher":{"@type":"Organization","name":"WordCounterPro","url":"https://wordcounterpro.work/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://wordcounterpro.work/character-limits-for-social-media-and-ads.html"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do spaces count towards a character limit?","acceptedAnswer":{"@type":"Answer","text":"On most platforms, yes. Every character the field stores usually counts, including spaces, punctuation and line breaks. Count characters with spaces unless the documentation for that platform says otherwise."}},{"@type":"Question","name":"Does a link count as its full URL on X?","acceptedAnswer":{"@type":"Answer","text":"No. Links are shortened through the platform's own shortener and count as a fixed number of characters rather than the length of the address you paste, so a long URL does not use up the whole post."}},{"@type":"Question","name":"Why is my meta description cut off when it is under 160 characters?","acceptedAnswer":{"@type":"Answer","text":"Search results truncate by pixel width, not by character count. Wide letters, capitals and some symbols take more room, so a short description full of capital letters can still be cut while a longer one in lower case is shown in full."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do spaces count towards a character limit?","acceptedAnswer":{"@type":"Answer","text":"On most platforms, yes. Every character the field stores usually counts, including spaces, punctuation and line breaks. Count characters with spaces unless the documentation for that platform says otherwise."}},{"@type":"Question","name":"Does a link count as its full URL on X?","acceptedAnswer":{"@type":"Answer","text":"No. Links are shortened through the platform's own shortener and count as a fixed number of characters rather than the length of the address you paste, so a long URL does not use up the whole post."}},{"@type":"Question","name":"Why is my meta description cut off when it is under 160 characters?","acceptedAnswer":{"@type":"Answer","text":"Search results truncate by pixel width, not by character count. Wide letters, capitals and some symbols take more room, so a short description full of capital letters can still be cut while a longer one in lower case is shown in full."}},{"@type":"Question","name":"Does an emoji count as one character?","acceptedAnswer":{"@type":"Answer","text":"Not always. Many emoji are stored as two or more code points, so a counter may report two, four or more characters for one visible symbol, and some platforms weight them at two characters or more."}},{"@type":"Question","name":"Why do two counters disagree about the same text?","acceptedAnswer":{"@type":"Answer","text":"There is no single definition of a word, and counters differ on hyphens, apostrophes, numbers and emoji. Character counts can differ too, between tools that count the stored code units and tools that count the visible symbols."}}]}</script>
 <script data-goatcounter="https://wordcounterpro.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667"
@@ -81,7 +81,7 @@
   <article>
     <div class="intro" data-i18n-region="intro">
       <h1>Character Limits for Social Media, Ads and Search Snippets</h1>
-      <p class="byline">By <a href="about.html">Kent Williams</a> · <time datetime="2026-11-20">November 20, 2026</time> · 6 min read</p>
+      <p class="byline">By <a href="about.html">Kent Williams</a> · <time datetime="2026-11-20">November 20, 2026</time> · 11 min read</p>
       <p>Most publishing limits are counted in characters, not words, and the rules differ from platform to platform. Here are the numbers people hit most often, how to test a limit properly, and a workflow that avoids rewriting at the last minute.</p>
     </div>
 
@@ -94,11 +94,20 @@
         <table>
           <thead><tr><th>Where</th><th>Typical limit</th><th>What counts</th></tr></thead>
           <tbody>
-            <tr><td>X (Twitter) post, standard accounts</td><td>280 characters</td><td>Every character; links count as a fixed short length; some scripts and emoji count as two</td></tr>
-            <tr><td>Instagram caption</td><td>2,200 characters</td><td>Every character, including line breaks</td></tr>
+            <tr><td>X (Twitter) post, standard accounts</td><td>280 characters</td><td>Every character; links count as a fixed short length; scripts and emoji outside basic Latin are weighted at two</td></tr>
+            <tr><td>X (Twitter) profile bio</td><td>160 characters</td><td>Every character, including spaces</td></tr>
+            <tr><td>Bluesky post</td><td>300 characters</td><td>Every character</td></tr>
+            <tr><td>Threads post</td><td>500 characters</td><td>Characters outside basic Latin are weighted at two</td></tr>
+            <tr><td>Instagram caption</td><td>2,200 characters</td><td>Every character, including line breaks; the feed shows only the opening two lines</td></tr>
+            <tr><td>Instagram bio</td><td>150 characters</td><td>Every character, including line breaks</td></tr>
             <tr><td>LinkedIn post</td><td>3,000 characters</td><td>Every character; the feed shows the first few lines before “see more”</td></tr>
+            <tr><td>LinkedIn headline</td><td>220 characters</td><td>Every character</td></tr>
+            <tr><td>TikTok caption</td><td>2,200 characters</td><td>Every character; the feed clips the caption after a few lines</td></tr>
             <tr><td>YouTube video title</td><td>100 characters</td><td>Every character, including spaces</td></tr>
-            <tr><td>SMS text message</td><td>160 characters per segment</td><td>Basic alphabet only; characters outside it, such as curly quotes or emoji, shrink the segment to 70</td></tr>
+            <tr><td>YouTube description</td><td>5,000 characters</td><td>Every character; only the opening lines show before “more”</td></tr>
+            <tr><td>Pinterest pin title and description</td><td>100 and 500 characters</td><td>Every character</td></tr>
+            <tr><td>Facebook post</td><td>Effectively uncapped for ordinary prose</td><td>The technical cap is far above any normal post</td></tr>
+            <tr><td>SMS text message</td><td>160 characters per segment</td><td>Basic alphabet only; one character outside it, such as a curly quote or emoji, shrinks the segment to 70 and splits the message</td></tr>
             <tr><td>Google Ads headline</td><td>30 characters</td><td>Every character, including punctuation</td></tr>
             <tr><td>Google Ads description</td><td>90 characters</td><td>Every character, including punctuation</td></tr>
             <tr><td>Page title in search results</td><td>About 50–60 characters</td><td>Truncated by pixel width, so the exact cut varies</td></tr>
@@ -106,12 +115,22 @@
           </tbody>
         </table>
       </div>
-      <p>Two of those rows behave differently from the rest. A hard limit rejects or prevents text; a display limit silently hides it. A meta description that is too long is not an error, it is a description whose last sentence nobody reads. That makes display limits easier to live with and easier to get wrong.</p>
+      <p>Notice how far apart the fields sit within one platform. LinkedIn allows more than thirteen times more in a post than in a headline, and Instagram allows nearly fifteen times more in a caption than in a bio. Someone who checks one field and assumes the other is how a bio ends up cut mid-sentence on a profile page nobody edits twice.</p>
+      <p class="meta">Platforms change limits from time to time. Last checked: December 2026. Check the platform's own help page before publishing.</p>
+      <h2>Three kinds of limit</h2>
+      <p>Before the table stops being a list of numbers, it helps to know what happens when you go over, because the three cases need different habits.</p>
+      <ul>
+        <li><strong>A hard cap.</strong> The compose box refuses to accept another character. You cannot publish until you cut. X posts, Instagram bios and YouTube titles behave this way.</li>
+        <li><strong>A silent cut.</strong> The text is accepted, but the feed or the search result stops showing part of it. Instagram captions fold after the opening lines, LinkedIn posts hide behind “see more”, and a meta description that is too long is simply a description whose last sentence nobody reads. Nothing is lost; it stops being read.</li>
+        <li><strong>A segmented limit.</strong> The message is still sent, but it is split and charged as two or more messages. SMS works exactly like this, and it is the case people notice last because the phone joins the parts back together.</li>
+      </ul>
+      <p>Knowing which kind you face tells you whether being over matters at all. A hard cap must be met; a silent cut only has to be met where the words that matter sit; a segmented limit is a cost, not an error.</p>
 
       <h2>Test the limit before you write the last sentence</h2>
       <p>Almost every platform shows a counter next to the compose box, and almost every counter is the authority. Use it. A general-purpose counter is useful while drafting, but the box you publish in is the only one that knows about link shorteners, weighted scripts and hidden template text.</p>
       <h3>Count the way the platform counts</h3>
-      <p>Copy the full text, including the link you plan to paste, rather than a trimmed version. On X, a long URL is shortened and counts as a fixed number of characters, so a post with a link behaves differently from the same words without one. Some platforms count a line break as one character and some count it as two. Emoji are the usual culprit when a count looks wrong: a single pictogram can be stored as several code points.</p>
+      <p>Copy the full text, including the link you plan to paste, rather than a trimmed version. On X, a long URL is shortened and counts as a fixed number of characters, so a post with a link behaves differently from the same words without one. Elsewhere a URL usually counts at full length. Some platforms count a line break as one character and some count it as two. Emoji are the usual culprit when a count looks wrong: a single pictogram can be stored as several code points. Hashtags and mentions are a symbol plus a word each, and three hashtags on a 280-character post take a noticeable share, which is why the “three at most” advice survives.</p>
+      <p>On X and Threads, characters outside a basic Latin set, including emoji, are weighted at two apiece, so a post written in Japanese or a line of decorative emoji uses the allowance twice as fast. If a count looks wrong, remove the emoji and the link in turn and count again. One of the two is almost always the explanation.</p>
       <h3>Look at where the text gets cut</h3>
       <p>For display limits, the useful test is not the count but the preview. Search engines cut titles and descriptions at a pixel width, roughly 600 pixels for a title and 920 for a description on a desktop result. Wide characters, capitals and long words take more room, so a description of 150 characters in capitals can be cut while 160 characters of ordinary lower-case prose is shown in full.</p>
       <p>Social feeds work the same way. A caption is clipped after the first couple of lines in the feed, and the exact point depends on the device and the width of the column. Put the sentence that earns the click in the first line, before any truncation is possible.</p>
@@ -120,6 +139,15 @@
       <p>Once you accept that some limits are visual, the writing changes. Short is not automatically safe, and long is not automatically cut. A title made of short words and narrow letters fits more characters than a title made of capitals and wide letters. If you are testing in a browser, zoom out and look at a real result page rather than trusting a character count.</p>
       <p>This also explains why the “50–60 characters” guidance for titles is a rule of thumb rather than a rule. It describes what usually fits, not what is enforced. Write the important words first and let the tail be expendable.</p>
 
+      <h2>The fields nobody remembers to check</h2>
+      <p>The post is the part you look at. The text around the post is the part that stays up for years.</p>
+      <ul>
+        <li><strong>Bios and headlines.</strong> At 150 characters an Instagram bio has room for a job, a place and one line of voice. A LinkedIn headline at 220 is not a job title plus a slogan plus a location; pick two.</li>
+        <li><strong>The first line of a long caption.</strong> Instagram folds a caption after roughly the opening two lines in the feed. Write the first sentence so it works as the whole post, because for most people it is.</li>
+        <li><strong>The first lines of a YouTube description.</strong> The expanded panel shows only the opening stretch before the rest hides. Put the useful link and the summary there, not the channel boilerplate.</li>
+        <li><strong>Image descriptions.</strong> Alt text fields are short and count against nothing visible, but screen readers and search engines read them. Write them as sentences, not as keyword lists.</li>
+      </ul>
+
       <h2>Google Ads: two very short fields</h2>
       <p>Search ads are the strictest common format: headlines of 30 characters and descriptions of 90. Punctuation counts, so a headline with a comma and a full stop has two characters less room than one without. Responsive search ads mix several headlines and descriptions and the platform assembles them, which means each asset has to make sense on its own as well as next to the others.</p>
       <p>The practical approach is to write the offer in the first 30 characters and the reason to believe in the 90. If a headline only works when read after another one, it will eventually be shown somewhere else.</p>
@@ -127,15 +155,51 @@
       <h2>A workflow that avoids last-minute rewrites</h2>
       <ol>
         <li><strong>Draft to about 80 percent of the limit.</strong> Leaving room means the edit is a choice rather than a scramble when the counter turns red.</li>
-        <li><strong>Check with a counter that shows characters with spaces.</strong> The <a href="index.html">WordCounterPro word counter</a> shows characters with and without spaces and updates as you type, and the <a href="word-and-character-limits-cheat-sheet.html">limits cheat sheet</a> gives you the target.</li>
+        <li><strong>Check with a counter that shows characters with spaces.</strong> The <a href="index.html">WordCounterPro word counter</a> shows characters with and without spaces and updates as you type. The <a href="#quick-reference">quick reference</a> below gives you the target.</li>
         <li><strong>Cut at sentence level first.</strong> Dropping a whole clause saves more than trimming adverbs, and it usually reads better. If you are far over, the method in <a href="blog-cutting-word-limits.html">cutting a draft to a strict word limit</a> applies to characters too.</li>
         <li><strong>Test in the real preview.</strong> Paste into the compose box or check the search result preview, then look at the cut point rather than the number.</li>
         <li><strong>Keep a longer version.</strong> The paragraph you cut for Instagram may be the opening of the blog post, and you will not want to write it twice.</li>
       </ol>
 
+      <h2>When the limit is the brief</h2>
+      <p>A 280-character post is not a short essay. It is an argument with one move: a claim and a reason, or an observation and a consequence. If the thought genuinely needs three steps, the platform you want is the one that allows a thread or a caption, not the one that allows 280 characters.</p>
+      <p>The useful question is not “how do I fit this in?” but “what survives being 280 characters long?” An anecdote becomes an image. A list becomes the best item on it. An explanation becomes a recommendation. Decide that before writing, and the limit stops being an obstacle.</p>
+
+      <h2>Three worked examples</h2>
+      <h3>A post that will not fit</h3>
+      <p>A draft post measures 312 characters with spaces and the limit is 280. The gap is 32 characters, which is about one short clause or four hashtags. Dropping “I think that” with its trailing space saves 13; dropping “really” with its space saves 7; that leaves 292. Removing one hashtag and the space before it saves another 9, which lands at 283. The last three characters usually come from a doubled word or a space left before a full stop.</p>
+      <h3>An essay that is over by twelve words</h3>
+      <p>A draft counts 612 words against a 600-word limit. Before rewriting, check what the counter included: a title of 8 words, a heading of 4 and a reference list of 30 would explain the whole gap if the brief excludes them. If the brief counts only body text, the essay may already be inside the limit, and the only thing to fix is your habit of counting the wrong block of text.</p>
+      <h3>A text message that splits</h3>
+      <p>A 190-character message becomes two messages, because one segment holds 160 characters in the basic GSM alphabet. Messaging apps usually reveal the split only after you send. If a single message matters, cut to 160 characters including spaces. Add one emoji, a curly quote or a slash and the alphabet changes to the 70-character Unicode set, so the split arrives much sooner than expected.</p>
+      <h2>Common mistakes</h2>
+      <ul>
+        <li><strong>Counting a document instead of the text.</strong> Titles, headings, captions and reference lists are sometimes inside a limit and sometimes outside it. The instruction decides, not the software.</li>
+        <li><strong>Trusting a count that ignores spaces.</strong> A 150-character bio measured without spaces is roughly 175 characters with them, which is over a 150-character field.</li>
+        <li><strong>Recounting before the last edit.</strong> Deleting one sentence can move a count by twenty words. Count once, edit, then count again.</li>
+      </ul>
+
+      <h2 id="quick-reference">Quick reference: word and character limits</h2>
+      <p>The table at the top of this page covers character limits. Word limits follow the same logic: check the unit, check whether spaces and headings are included, and count the unit the brief names.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Where</th><th>Typical limit</th></tr></thead>
+          <tbody>
+            <tr><td>Short blog post</td><td>600–1,000 words</td></tr>
+            <tr><td>Standard article</td><td>1,000–2,000 words</td></tr>
+            <tr><td>Long guide</td><td>2,500 words or more</td></tr>
+            <tr><td>Double-spaced page</td><td>About 250–300 words</td></tr>
+            <tr><td>Single-spaced page</td><td>About 500 words</td></tr>
+            <tr><td>Common application essay</td><td>250–650 words, depending on the prompt</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>These are conventions, not rules, so always follow the brief you have been given. A 280-character post is roughly 45 words; a 650-word essay runs to several thousand characters.</p>
+
       <h2>Why these numbers change</h2>
       <p>Limits move because products change: a platform raises a cap when it adds a feature, lowers it when the feed gets crowded, or changes how it counts links and scripts. Anything you read about character limits, including this page, is a snapshot. The durable skill is knowing how to test a limit quickly, not memorising the current numbers.</p>
       <p>If a limit catches you out regularly, keep your own short reference with the date you checked it, and note which fields are hard limits and which are display cuts. That distinction is what decides whether being over matters at all.</p>
+      <p><strong>From the author:</strong> The character counter here shows characters with and without spaces side by side, and counts the way JavaScript stores text, so an emoji often reads as two. When a platform disagrees with us by a character or two, that is usually why.</p>
     </section>
 
     <section class="card prose" data-i18n-region="faq" style="margin-top:18px">
@@ -146,12 +210,15 @@
       <p>No. Links are shortened through the platform’s own shortener and count as a fixed number of characters rather than the length of the address you paste, so a long URL does not use up the whole post.</p>
       <h3>Why is my meta description cut off when it is under 160 characters?</h3>
       <p>Search results truncate by pixel width, not by character count. Wide letters, capitals and some symbols take more room, so a short description full of capitals can still be cut while a longer one in lower case is shown in full.</p>
+      <h3>Does an emoji count as one character?</h3>
+      <p>Not always. Many emoji are stored as two or more code points, so a counter may report two, four or more characters for one visible symbol, and some platforms weight them at two characters or more.</p>
+      <h3>Why do two counters disagree about the same text?</h3>
+      <p>There is no single definition of a word, and counters differ on hyphens, apostrophes, numbers and emoji. Character counts can differ too, between tools that count the stored code units and tools that count the visible symbols.</p>
     </section>
 
     <section class="card prose" data-i18n-region="more" style="margin-top:18px">
       <h2>Keep reading</h2>
       <ul>
-        <li><a href="word-and-character-limits-cheat-sheet.html">Word and character limits: a quick reference</a> – the same numbers with the essay and article counts alongside them.</li>
         <li><a href="syllables-characters-and-word-counts.html">Syllables, characters and word counts</a> – what each measure tells you and which one a limit uses.</li>
         <li><a href="seo-title-and-meta-description-lengths.html">SEO title and meta description lengths</a> – writing for the pixel cut rather than the count.</li>
         <li><a href="keyword-density-analyzer.html">Keyword density analyzer</a> – check a short post or page for repetition before it goes out.</li>

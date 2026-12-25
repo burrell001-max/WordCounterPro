@@ -2,6 +2,22 @@
 <html lang="en" dir="ltr">
 <head>
 <script src="/gfc-consent.js"></script>
+<script>
+/* Old guide URLs that were merged into a single article redirect there. */
+(function () {
+  var map = {
+    '/flow-score-and-sentence-rhythm.html': '/blog-sentence-flow-rhythm.html',
+    '/cut-a-draft-to-a-word-limit.html': '/blog-cutting-word-limits.html',
+    '/blog-meta-title-description-length.html': '/seo-title-and-meta-description-lengths.html',
+    '/blog-college-essay-word-counts.html': '/essay-and-college-application-word-limits.html',
+    '/blog-social-media-character-limits.html': '/character-limits-for-social-media-and-ads.html',
+    '/word-and-character-limits-cheat-sheet.html': '/character-limits-for-social-media-and-ads.html#quick-reference',
+    '/reading-time-speaking-time-and-handwriting-time.html': '/blog-how-reading-time-is-calculated.html#speaking-and-handwriting'
+  };
+  var target = map[location.pathname];
+  if (target) location.replace(target + location.search);
+})();
+</script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5SLD3JFK"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
