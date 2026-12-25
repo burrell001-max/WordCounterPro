@@ -19,3 +19,7 @@ footer{max-width:860px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);f
 footer a{color:var(--muted)}
 footer .fl{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 @media (max-width:600px){article{padding:20px}h1{font-size:30px}}
+.crumbs{background:transparent;color:var(--muted);font-size:14px;margin:0 0 16px;display:block}
+nav.crumbs a,nav.crumbs a:not(.logo){color:var(--muted);font-size:14px;font-weight:400;opacity:1;text-decoration:none}
+nav.crumbs a:hover,nav.crumbs a:not(.logo):hover{text-decoration:underline}
+nav.crumbs [aria-current]{color:var(--ink)}
