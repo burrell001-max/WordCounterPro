@@ -82,6 +82,7 @@ FOOTER = '''<footer data-i18n-region="footer"><div>
 HEAD = '''<!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<script src="/gfc-consent.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
